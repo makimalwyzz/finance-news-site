@@ -1,5 +1,5 @@
 {
-  "fetchTime": "2026-11-30T09:36:59.174679",
+  "fetchTime": "2026-12-01T17:09:19.845916",
   "sources": [
     {
       "name": "Reuters Business",
@@ -18,22 +18,82 @@
       "itemCount": 20,
       "items": [
         {
-          "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-          "description": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
-          "pubDate": "Mon, 30 Nov 2026 09:13:09 GMT"
+          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+          "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+          "description": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+          "pubDate": "Tue, 01 Dec 2026 17:00:47 GMT"
+        },
+        {
+          "title": "Ford to end car production in Germany after more than 100 years",
+          "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+          "description": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
+          "pubDate": "Tue, 01 Dec 2026 13:54:09 GMT"
+        },
+        {
+          "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+          "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
+          "description": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
+          "pubDate": "Tue, 01 Dec 2026 17:05:06 GMT"
+        },
+        {
+          "title": "How Nvidia became a money-making machine worth trillions",
+          "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+          "description": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+          "pubDate": "Tue, 01 Dec 2026 10:22:28 GMT"
+        },
+        {
+          "title": "Thames Water's lenders submit last ditch rescue plan",
+          "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+          "description": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
+          "pubDate": "Tue, 01 Dec 2026 10:46:08 GMT"
+        },
+        {
+          "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+          "description": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+          "pubDate": "Tue, 01 Dec 2026 08:40:34 GMT"
+        },
+        {
+          "title": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
+          "link": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
+          "description": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
+          "pubDate": "Tue, 01 Dec 2026 11:49:59 GMT"
+        },
+        {
+          "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+          "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+          "description": "The Treasury has warned government departments against offering more than they can afford next year.",
+          "pubDate": "Tue, 01 Dec 2026 16:46:54 GMT"
+        },
+        {
+          "title": "US issues rare warning over risks of doing business in China",
+          "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+          "description": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
+          "pubDate": "Tue, 01 Dec 2026 01:55:03 GMT"
         },
         {
           "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
           "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
           "description": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-          "pubDate": "Mon, 30 Nov 2026 06:02:15 GMT"
+          "pubDate": "Mon, 30 Nov 2026 10:17:10 GMT"
         },
         {
-          "title": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
-          "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
-          "description": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
-          "pubDate": "Mon, 30 Nov 2026 00:02:13 GMT"
+          "title": "Should I fix my energy bill? Four things to consider as prices soar",
+          "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+          "description": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+          "pubDate": "Mon, 30 Nov 2026 10:13:20 GMT"
+        },
+        {
+          "title": "East Midlands Railway to enter public ownership in May",
+          "link": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
+          "description": "The transfer comes as part of the government's programme to move passenger rail services into public ownership.",
+          "pubDate": "Mon, 30 Nov 2026 18:28:22 GMT"
+        },
+        {
+          "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+          "description": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+          "pubDate": "Mon, 30 Nov 2026 15:11:54 GMT"
         },
         {
           "title": "Are you paying too much tax? Here's how to check",
@@ -42,100 +102,40 @@
           "pubDate": "Mon, 30 Nov 2026 09:33:20 GMT"
         },
         {
+          "title": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
+          "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+          "description": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+          "pubDate": "Mon, 30 Nov 2026 00:02:13 GMT"
+        },
+        {
+          "title": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
+          "link": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
+          "description": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
+          "pubDate": "Mon, 30 Nov 2026 18:40:42 GMT"
+        },
+        {
+          "title": "Some Scots in higher council tax bands to get £100 energy payment",
+          "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
+          "description": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
+          "pubDate": "Mon, 30 Nov 2026 16:04:08 GMT"
+        },
+        {
           "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
           "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
           "description": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
           "pubDate": "Mon, 30 Nov 2026 06:07:45 GMT"
         },
         {
-          "title": "Why is there a shortage of 'wizard' elevator mechanics?",
-          "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
-          "description": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
-          "pubDate": "Fri, 27 Nov 2026 00:02:19 GMT"
+          "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
+          "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+          "description": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
+          "pubDate": "Mon, 30 Nov 2026 09:30:36 GMT"
         },
         {
           "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
           "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
           "description": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
           "pubDate": "Sun, 29 Nov 2026 08:54:20 GMT"
-        },
-        {
-          "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
-          "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
-          "description": "With baskets loaded full of bargains, fans of the much-loved chain tell the BBC the high street doesn't need more empty shops.",
-          "pubDate": "Sat, 28 Nov 2026 01:12:28 GMT"
-        },
-        {
-          "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
-          "link": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
-          "description": "Networks of plumbers and electricians are scamming people on a large scale, the BBC reveals.",
-          "pubDate": "Fri, 27 Nov 2026 00:58:49 GMT"
-        },
-        {
-          "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-          "link": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
-          "description": "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure.",
-          "pubDate": "Thu, 26 Nov 2026 19:55:58 GMT"
-        },
-        {
-          "title": "UK to pay 'participation' fee to deliver EU deals",
-          "link": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
-          "description": "Details of the contribution towards EU running costs have been revealed in new legal documents.",
-          "pubDate": "Thu, 26 Nov 2026 23:17:12 GMT"
-        },
-        {
-          "title": "Asia made a big AI bet on Nvidia. What happens now?",
-          "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
-          "description": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
-          "pubDate": "Thu, 26 Nov 2026 23:08:12 GMT"
-        },
-        {
-          "title": "Why solo dining is a rising self-care trend",
-          "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-          "description": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
-          "pubDate": "Sun, 29 Nov 2026 14:37:52 GMT"
-        },
-        {
-          "title": "Simon Jack: Is Poundland's US owner to blame for its collapse?",
-          "link": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss",
-          "description": "Poundland's management and MPs blame the retailer's owners, Gordon Brothers, but the US firm says without them the chain would have collapsed last year.",
-          "pubDate": "Thu, 26 Nov 2026 13:40:46 GMT"
-        },
-        {
-          "title": "Millions of people to see average monthly mortgage payments rise by £100",
-          "link": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss",
-          "description": "More people face higher mortgage repayments when they roll off a fixed deal than previously estimated.",
-          "pubDate": "Thu, 26 Nov 2026 14:00:20 GMT"
-        },
-        {
-          "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
-          "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
-          "description": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
-          "pubDate": "Mon, 30 Nov 2026 00:20:52 GMT"
-        },
-        {
-          "title": "Guitar wars - the transatlantic battle over the Stratocaster",
-          "link": "https://www.bbc.co.uk/news/articles/cqd01l9x8k48o?at_medium=RSS&at_campaign=rss",
-          "description": "US company Fender is in dispute with a German firm that makes generic versions of its key model.",
-          "pubDate": "Thu, 26 Nov 2026 00:01:37 GMT"
-        },
-        {
-          "title": "Why tiny cars are taking off across Europe",
-          "link": "https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo?at_medium=RSS&at_campaign=rss",
-          "description": "Once seen as a car for elderly, rural people, tiny cars are being embraced by a younger demographic.",
-          "pubDate": "Wed, 25 Nov 2026 00:34:05 GMT"
-        },
-        {
-          "title": "I pay £250 a month for someone else to do my life admin - it's worth it",
-          "link": "https://www.bbc.co.uk/news/articles/c6zjr3g13zkno?at_medium=RSS&at_campaign=rss",
-          "description": "Busy mothers on both sides of the Atlantic are paying companies to handle their to-do lists.",
-          "pubDate": "Tue, 24 Nov 2026 00:01:04 GMT"
-        },
-        {
-          "title": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
-          "link": "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&at_campaign=rss",
-          "description": "AI employees in the industry's epicentre - San Francisco - worry that the sector is overheated.",
-          "pubDate": "Mon, 23 Nov 2026 00:08:00 GMT"
         }
       ]
     },
@@ -147,124 +147,124 @@
       "itemCount": 20,
       "items": [
         {
-          "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-          "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-          "description": "Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
-          "pubDate": "Mon, 30 Nov 2026 09:24:57 GMT"
+          "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+          "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+          "description": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
+          "pubDate": "Tue, 01 Dec 2026 17:04:11 GMT"
         },
         {
-          "title": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
-          "link": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
-          "description": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial’s WLFI token tumbled more than 50%.",
-          "pubDate": "Mon, 30 Nov 2026 07:27:33 GMT"
+          "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+          "link": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
+          "description": "Democrats will have a solid majority of 56 seats in the Senate in January as a result of several stunning victories over Republicans in the midterm elections.",
+          "pubDate": "Tue, 01 Dec 2026 16:51:39 GMT"
         },
         {
-          "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
-          "link": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
-          "description": "Sakana AI CEO David Ha said foundation models depreciate rapidly and that AI advances could sharply reduce the cost of training large models.",
-          "pubDate": "Mon, 30 Nov 2026 07:20:26 GMT"
+          "title": "Job openings rose in October to highest level in more than two years",
+          "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+          "description": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
+          "pubDate": "Tue, 01 Dec 2026 17:01:17 GMT"
         },
         {
-          "title": "Trump, Meloni hail Sánchez defeat as Spain&apos;s conservative party wins election",
-          "link": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
-          "description": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
-          "pubDate": "Mon, 30 Nov 2026 04:12:00 GMT"
+          "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+          "link": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
+          "description": "SpaceX and CoreWeave are turning to special-purpose vehicles and chip-backed loans as AI financing expands beyond corporate bonds.",
+          "pubDate": "Tue, 01 Dec 2026 16:51:28 GMT"
         },
         {
-          "title": "&apos;Big Modi fan&apos;: Trump praises Indian prime minister for economy after calling it ‘dead’ last year",
-          "link": "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html",
-          "description": "In July last year, Trump had called the Indian economy 'dead' in a post on Truth Social and lifted tariffs on Indian goods to 50%.",
-          "pubDate": "Mon, 30 Nov 2026 05:11:28 GMT"
+          "title": "FAA head links &apos;bad&apos; router installation, faulty cable to nationwide flight halt last month",
+          "link": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html",
+          "description": "An \"incompatibility\" between network routers caused the Nov. 13 U.S. air traffic shutdown, L3Harris Technologies said Monday.",
+          "pubDate": "Tue, 01 Dec 2026 16:58:34 GMT"
         },
         {
-          "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
-          "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-          "description": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
-          "pubDate": "Sun, 29 Nov 2026 23:03:44 GMT"
+          "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+          "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+          "description": "Even with concerns about the economy, consumers continued to spend at high levels during the promotional period of Black Friday through Cyber Monday this year.",
+          "pubDate": "Tue, 01 Dec 2026 16:57:54 GMT"
         },
         {
-          "title": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
-          "link": "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html",
-          "description": "Many Americans use a smartwatch or fitness tracker to collect their health data, and doctors say the devices are increasingly becoming part of annual checkups.",
-          "pubDate": "Sat, 28 Nov 2026 13:00:02 GMT"
+          "title": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
+          "link": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
+          "description": "A bigger Nasdaq comeback from here would likely lift Treasury yields and force the Fed to act more aggressively.",
+          "pubDate": "Tue, 01 Dec 2026 13:19:09 GMT"
         },
         {
-          "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
-          "link": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
-          "description": "Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.",
-          "pubDate": "Sun, 29 Nov 2026 06:00:02 GMT"
+          "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
+          "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+          "description": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two electric vehicles for Ford.",
+          "pubDate": "Tue, 01 Dec 2026 15:07:46 GMT"
         },
         {
-          "title": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
-          "link": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
-          "description": "After the Education Department cut his PSLF count, Nicholas Yund fought to restore it, documenting his payments and seeking help from lawmakers.",
-          "pubDate": "Sat, 28 Nov 2026 14:34:57 GMT"
+          "title": "Advent calendars are bigger than ever — now that they contain wine, tinned fish and lingerie",
+          "link": "https://www.cnbc.com/2026/12/01/advent-calendars-retail-sales-trend.html",
+          "description": "Advent calendars are booming in categories like food, toys and beauty. Retail experts credit a trend toward self-gifting, social media and little indulgences.",
+          "pubDate": "Tue, 01 Dec 2026 12:01:01 GMT"
         },
         {
-          "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
-          "link": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
-          "description": "North Korean leader Kim Jong Un will pay a state visit to China at the invitation of Chinese President Xi Jinping, according to state media reports.",
-          "pubDate": "Mon, 30 Nov 2026 05:28:42 GMT"
+          "title": "Prada rebrands as 1913 Group after Versace acquisition",
+          "link": "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html",
+          "description": "Prada Group is rebranding as 1913 Group after its Versace acquisition, separating the parent company from its expanding luxury brand portfolio.",
+          "pubDate": "Tue, 01 Dec 2026 14:14:37 GMT"
         },
         {
-          "title": "Musk&apos;s SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-          "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-          "description": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
-          "pubDate": "Sun, 29 Nov 2026 23:43:42 GMT"
+          "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+          "link": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+          "description": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
+          "pubDate": "Tue, 01 Dec 2026 14:32:54 GMT"
         },
         {
-          "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-          "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-          "description": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
-          "pubDate": "Mon, 30 Nov 2026 06:43:14 GMT"
+          "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
+          "link": "https://www.cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html",
+          "description": "It comes two weeks after Trump withdrew the nomination of Heidi Overton for FDA commissioner due to insufficient support among Senate Republicans.",
+          "pubDate": "Tue, 01 Dec 2026 16:30:18 GMT"
         },
         {
-          "title": "China&apos;s factory activity contracts for a second month in November as economy falters",
-          "link": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
-          "description": "China's factory activity contracted for a second straight month in November, as weak domestic demand and elevated production costs weighed on manufacturers.",
-          "pubDate": "Mon, 30 Nov 2026 02:47:28 GMT"
+          "title": "Bidding for commercial real estate weakens, despite ample credit. Here&apos;s why",
+          "link": "https://www.cnbc.com/2026/12/01/bidding-for-commercial-real-estate-weakens-despite-ample-credit.html",
+          "description": "Two indices from JLL measuring bid intensity and credit intensity tell the inside story of how investors are thinking about future deals.",
+          "pubDate": "Tue, 01 Dec 2026 13:32:24 GMT"
         },
         {
-          "title": "Spain&apos;s Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
-          "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-          "description": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
-          "pubDate": "Sun, 29 Nov 2026 22:26:45 GMT"
+          "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+          "link": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+          "description": "Nvidia's Kyber Galaxy technology will launch into space next year with SpaceX, Nvidia said.",
+          "pubDate": "Tue, 01 Dec 2026 13:12:22 GMT"
         },
         {
-          "title": "Why Friday&apos;s market rally, which even lifted Nvidia, looks like a turning point",
-          "link": "https://www.cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html",
-          "description": "A couple of things happened that should make you think twice about the doom and gloom that brought us to this place.",
-          "pubDate": "Sun, 29 Nov 2026 21:37:56 GMT"
+          "title": "Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains",
+          "link": "https://www.cnbc.com/2026/12/01/anthropic-stock-options-traders.html",
+          "description": "Anthropic shares rebounded from a post-IPO low as heavy options trading included several large call purchases tied to further upside.",
+          "pubDate": "Tue, 01 Dec 2026 12:45:01 GMT"
         },
         {
-          "title": "K-beauty’s global boom draws investors — but can the growth last?",
-          "link": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
-          "description": "From snail mucin to salmon DNA, K-beauty has become a global superstar, and U.S. investors are testing whether the viral boom is worth cashing in on.",
-          "pubDate": "Sun, 29 Nov 2026 06:00:02 GMT"
+          "title": "Jensen Huang repeated his apologies before Congress—here’s what a truly accountable leader would do, says expert",
+          "link": "https://www.cnbc.com/make-it/2026/12/01/jensen-huang-apology-accountability.html",
+          "description": "Jensen Huang’s all-hands ‘apology’ sounded more like a victory speech, says Minda Zetlin. Here are three steps she says a truly accountable leader would take.",
+          "pubDate": "Tue, 01 Dec 2026 16:36:16 GMT"
         },
         {
-          "title": "&apos;Hunger Games&apos; feasts at lackluster Thanksgiving box office",
-          "link": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
-          "description": "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.",
-          "pubDate": "Sun, 29 Nov 2026 19:55:37 GMT"
+          "title": "Cramer says stick with this industrial AI stock. Plus, his thoughts on Jensen Huang&apos;s testimony",
+          "link": "https://www.cnbc.com/investingclub/2026/12/01/cramer-on-this-industrial-ai-stock-plus-his-thoughts-on-jensen-huang.html",
+          "description": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+          "pubDate": "Tue, 01 Dec 2026 16:45:23 GMT"
         },
         {
-          "title": "Netflix&apos;s gaming strategy is maturing. Will it pay off?",
-          "link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
-          "description": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
-          "pubDate": "Sun, 29 Nov 2026 13:00:01 GMT"
+          "title": "Gen Z is more likely to bet on sports than invest, poll finds",
+          "link": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
+          "description": "A Harris Poll commissioned by Dub found that 44% of Gen Z respondents had placed a sports bet in the past year, while just 29% invested.",
+          "pubDate": "Tue, 01 Dec 2026 13:03:57 GMT"
         },
         {
-          "title": "Sovereign wealth funds are acting more like private equity giants — and inheriting their risks",
-          "link": "https://www.cnbc.com/2026/11/27/swf-private-equity-risks.html",
-          "description": "Sovereign wealth funds are increasingly originating deals, taking controlling stakes and building their own investment platforms.",
-          "pubDate": "Fri, 27 Nov 2026 00:22:29 GMT"
+          "title": "North Korea’s Kim Jong Un holds talks with China’s Xi in historic state visit",
+          "link": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html",
+          "description": "Kim Jong Un met Xi Jinping in Beijing on his first state visit to China, the first by a North Korean leader since Kim Il Sung’s 1982 trip.",
+          "pubDate": "Tue, 01 Dec 2026 14:10:44 GMT"
         },
         {
-          "title": "AI data center boom strains construction labor across the U.S.",
-          "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-          "description": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
-          "pubDate": "Sat, 28 Nov 2026 14:00:01 GMT"
+          "title": "This charitable tax break could be a &apos;lost deduction&apos; for 2026, advisor says — how to claim it",
+          "link": "https://www.cnbc.com/2026/12/01/charitable-deduction-nonitemizers-2026.html",
+          "description": "President Donald Trump's \"big beautiful bill\" added a charitable deduction for taxpayers who don't itemize for 2026. Here's how to qualify for the tax break.",
+          "pubDate": "Tue, 01 Dec 2026 13:15:01 GMT"
         }
       ]
     },
@@ -273,79 +273,73 @@
       "category": "Finance",
       "region": "international",
       "url": "https://www.ft.com/rss/home",
-      "itemCount": 12,
+      "itemCount": 11,
       "items": [
         {
-          "title": "Spain’s far right wins chance to govern as Sánchez is defeated",
-          "link": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
-          "description": "Populist Vox and conservative People’s Party secure parliamentary majority in election that ends eight years of Socialist rule",
-          "pubDate": "Mon, 30 Nov 2026 08:09:11 GMT"
+          "title": "Huang says he did not give sensitive information to suspected Chinese spy",
+          "link": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
+          "description": "Nvidia chief to tell US Congress he did not believe the woman he had an affair with was an intelligence asset",
+          "pubDate": "Tue, 01 Dec 2026 14:52:47 GMT"
         },
         {
-          "title": "Spanish rightward shift sets tone for Europe’s election supercycle",
-          "link": "https://www.ft.com/content/f101d0d7-e80d-4d80-be8c-9eb175ad751a?syn-25a6b1a6=1",
-          "description": "Rightwing victory in general election will embolden nationalists and conservatives elsewhere in EU",
-          "pubDate": "Mon, 30 Nov 2026 00:14:52 GMT"
+          "title": "The three crucial questions facing Jensen Huang on Capitol Hill",
+          "link": "https://www.ft.com/content/2c0f5414-4a08-4a33-90c2-49c694931f2a?syn-25a6b1a6=1",
+          "description": "Nvidia chief to be grilled on his extramarital relationship with alleged Chinese spy",
+          "pubDate": "Tue, 01 Dec 2026 15:39:27 GMT"
         },
         {
-          "title": "Spain’s triumphant far-right ‘man of action’",
-          "link": "https://www.ft.com/content/3e6d3316-0063-4b69-b650-56c65c59b48c?syn-25a6b1a6=1",
-          "description": "Santiago Abascal tapped into public anger over immigration to bring the Vox party within reach of government",
-          "pubDate": "Mon, 30 Nov 2026 04:23:56 GMT"
+          "title": "Trump’s big healthcare cuts begin to bite",
+          "link": "https://www.ft.com/content/27984602-8372-400f-a71f-cd9023f26aa8",
+          "description": "Democrats say reversing Medicaid reforms will be a top priority after midterm elections rout",
+          "pubDate": "Tue, 01 Dec 2026 11:00:01 GMT"
         },
         {
-          "title": "Saudi Arabia at war",
-          "link": "https://www.ft.com/content/704f876a-6a9e-4ddd-9f5c-c50d78eaa7eb?syn-25a6b1a6=1",
-          "description": "Strikes by Yemen’s Houthis have shaken Mohammed bin Salman’s plans",
-          "pubDate": "Mon, 30 Nov 2026 05:00:18 GMT"
+          "title": "Trump and Huang can’t save each other",
+          "link": "https://www.ft.com/content/3dc57e6d-04e6-4947-a431-d9cf505592e6?syn-25a6b1a6=1",
+          "description": "Going all in on the Nvidia founder is the US president’s biggest gamble — and it might not pay off in post-midterm America",
+          "pubDate": "Tue, 01 Dec 2026 12:38:55 GMT"
         },
         {
-          "title": "Time for Warsh to be himself",
-          "link": "https://www.ft.com/content/5507b51f-d06e-4eb3-b618-df5e28fbc10f?syn-25a6b1a6=1",
-          "description": "And end the Fed’s habit of favouring Wall Street over Main Street",
-          "pubDate": "Mon, 30 Nov 2026 05:00:17 GMT"
+          "title": "The mysterious downfall of Shanghai’s party boss",
+          "link": "https://www.ft.com/content/f40035b1-c9ad-4ae5-972f-78a03acb7cd9?syn-25a6b1a6=1",
+          "description": "Chen Jining was a model technocrat on track for the highest echelons of China’s leadership",
+          "pubDate": "Tue, 01 Dec 2026 07:08:47 GMT"
         },
         {
-          "title": "Why spend retirement worrying about tax?",
-          "link": "https://www.ft.com/content/9aeea83c-afe4-4073-b233-81b2b0a52da3",
-          "description": "Relocating to minimise death duties comes with big trade-offs",
-          "pubDate": "Mon, 30 Nov 2026 04:00:05 GMT"
+          "title": "Democrats re-elect Chuck Schumer as US Senate leader",
+          "link": "https://www.ft.com/content/d39bc5b5-da8e-4fad-9876-1d940b36f434?syn-25a6b1a6=1",
+          "description": "New York senator sees off challenge from party’s progressive wing",
+          "pubDate": "Tue, 01 Dec 2026 16:27:30 GMT"
         },
         {
-          "title": "US tech stocks set to rise at end of bruising month",
-          "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
-          "description": "November has been marked by volatile trading as conviction in AI trade comes under strain",
-          "pubDate": "Mon, 30 Nov 2026 08:41:24 GMT"
+          "title": "US poised for sweeping overhaul of energy infrastructure development",
+          "link": "https://www.ft.com/content/400d40d1-96b3-442f-ba86-6247f678110e?syn-25a6b1a6=1",
+          "description": "Landmark reforms could unleash billions in investment but have divided environmental groups over weakened protections",
+          "pubDate": "Tue, 01 Dec 2026 05:00:38 GMT"
         },
         {
-          "title": "Whatever happened to the Japan repatriation trade?",
-          "link": "https://www.ft.com/content/1f7983b8-ed66-4c70-b7d6-4a8d521ebffc?syn-25a6b1a6=1",
-          "description": "Still not happening",
-          "pubDate": "Mon, 30 Nov 2026 06:30:06 GMT"
+          "title": "Eisenkot moves closer to forming government after coalition deals",
+          "link": "https://www.ft.com/content/56bce659-c810-49de-ad06-dd5ea245cd5c?syn-25a6b1a6=1",
+          "description": "Yashar party leader aims to ‘move quickly to present a government to Knesset for its approval’",
+          "pubDate": "Tue, 01 Dec 2026 14:33:17 GMT"
         },
         {
-          "title": "European petrol prices near Iran war lows as refineries crank up production",
-          "link": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1?syn-25a6b1a6=1",
-          "description": "Refiners are now well stocked with crude, while overall margins remain attractive",
-          "pubDate": "Mon, 30 Nov 2026 05:00:18 GMT"
+          "title": "Ford to end German car production after 100-year history",
+          "link": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1",
+          "description": "US carmaker will stop making cars in Cologne from mid-2028, leading to loss of 2,300 jobs",
+          "pubDate": "Tue, 01 Dec 2026 11:58:29 GMT"
         },
         {
-          "title": "Energy sector confronts $675bn bill for ‘just in case’ system to reduce disruption",
-          "link": "https://www.ft.com/content/7629f8ea-daa6-4e9d-a91a-4f48b1e1235f?syn-25a6b1a6=1",
-          "description": "Investment in pipelines, emergency reserves and shipping fleets needed to guard against disruption",
-          "pubDate": "Mon, 30 Nov 2026 05:00:08 GMT"
+          "title": "Prada Group changes its name to 1913",
+          "link": "https://www.ft.com/content/af8b2803-bfaf-45e4-90ba-2f45fe721c4f?syn-25a6b1a6=1",
+          "description": "Corporate renaming aims to differentiate brands from their parent company and pay homage to Italian luxury label’s origins",
+          "pubDate": "Tue, 01 Dec 2026 11:07:35 GMT"
         },
         {
-          "title": "China widens lead in clinical trials as west falls behind",
-          "link": "https://www.ft.com/content/4e240bc0-92bb-4b6e-9a02-ea1fe54801ab?syn-25a6b1a6=1",
-          "description": "European drugmakers warn that the continent risks losing out on medical innovation",
-          "pubDate": "Mon, 30 Nov 2026 05:00:17 GMT"
-        },
-        {
-          "title": "British official’s consultancy worked with fake C4 supplier",
-          "link": "https://www.ft.com/content/6169cbc6-654f-42d5-b5a8-df132586abda?syn-25a6b1a6=1",
-          "description": "FT investigation found the UK continued to buy explosives after testing detected no RDX, the key chemical ingredient in C4",
-          "pubDate": "Sun, 29 Nov 2026 21:00:03 GMT"
+          "title": "Louis Vuitton picks new chief after struggle to boost sales",
+          "link": "https://www.ft.com/content/a5c0cc66-5367-4ec4-8026-a728a9271d7d?syn-25a6b1a6=1",
+          "description": "Pietro Beccari will make way for Damien Bertrand, the former boss of cashmere specialist Loro Piana",
+          "pubDate": "Mon, 30 Nov 2026 18:51:35 GMT"
         }
       ]
     },
@@ -357,124 +351,124 @@
       "itemCount": 20,
       "items": [
         {
-          "title": "Global Stocks Rise as AI Trade Extends Comeback: Markets Wrap",
-          "link": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
-          "description": "Stocks rose as the artificial intelligence trade clawed back more of November’s losses, with a slate of US labor-market data due this week to help determine whether the rebound can hold.",
-          "pubDate": "Sun, 29 Nov 2026 22:03:00 GMT"
+          "title": "Adjusting for Credit Risk: Masters In Business with David Eichhorn",
+          "link": "https://www.bloomberg.com/news/videos/2026-11-20/masters-in-business-with-david-eichhorn-video",
+          "description": "Barry speaks with David Eichhorn, CEO and Head of Investment Strategies at NISA Investment Advisors. They discuss his early days as a quant at JPMorgan before returning home to St. Louis to work at NISA. They also discuss the risks and benefits of the private credit market, along with the dangers of private credit going into pension funds and 401Ks. They also discuss liability investment strategies for managing over $469 billion in client assets. \n\nCorrect: Updates AUM (Source: Bloomberg)",
+          "pubDate": "Fri, 20 Nov 2026 22:14:53 GMT"
         },
         {
-          "title": "Bain, GIC-Backed WHI Downsizes Biggest 2026 Japan IPO",
-          "link": "https://www.bloomberg.com/news/articles/2026-11-30/bain-gic-backed-whi-downsizes-japan-s-biggest-ipo-of-2026",
-          "description": "WHI Holdings Inc. and its backers are downsizing the biggest initial public offering in Japan in a year, a sign of subdued demand for the human resources software developer’s shares.",
-          "pubDate": "Mon, 30 Nov 2026 09:02:56 GMT"
+          "title": "Yen at Weakest Since July Puts Traders on Intervention Watch",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-01/yen-at-weakest-since-july-puts-traders-on-intervention-watch",
+          "description": "The yen weakened past the closely watched level of 160 per US dollar, putting traders on alert for potential steps from Japanese authorities to support the currency.",
+          "pubDate": "Tue, 01 Dec 2026 16:55:23 GMT"
         },
         {
-          "title": "Louis-Vincent Gave on the New State of US-China Relations",
-          "link": "https://www.bloomberg.com/news/articles/2026-11-30/louis-vincent-gave-on-the-new-state-of-us-china-relations-mx31f230",
-          "description": "Can policymakers revive the stock market boom?",
-          "pubDate": "Mon, 30 Nov 2026 09:00:07 GMT"
+          "title": "Dangote Sees $15 Billion Mining Foray With Copper, Bauxite Focus",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-sees-15-billion-mining-foray-with-copper-bauxite-focus",
+          "description": "Dangote Group plans to invest $15 billion in mining, expanding one of Africa’s biggest industrial conglomerates into minerals including copper and bauxite.",
+          "pubDate": "Tue, 01 Dec 2026 16:52:10 GMT"
         },
         {
-          "title": "Louis Vincent-Gave on the New State of US-China Relations",
-          "link": "https://www.bloomberg.com/news/audio/2026-11-30/louis-vincent-gave-on-the-new-state-of-us-china-relations",
-          "description": "Before Jensen Huang's reinstatement as CEO of Nvidia, the China hawks in DC were ascendant. But that no longer seems to be the case — US government officials reportedly told Nvidia's board that his “reinstatement poses no national security risk” and President Trump has repeatedly downplayed Huang's affair with an alleged Chinese intelligence asset. So where do things stand now? Will Nvidia have to change how it operates its business in Asia? Is Jensen too big to fail? And did the President's wad",
-          "pubDate": "Mon, 30 Nov 2026 09:00:00 GMT"
+          "title": "Diesel Powerhouse Russia Ramps Up Imports After Drone Strikes",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-01/diesel-powerhouse-russia-ramps-up-imports-after-drone-strikes",
+          "description": "Russia’s fuel supplies are under mounting pressure as Ukrainian attacks drive the country’s refining activity to its lowest level in almost three decades, forcing one of the world’s biggest exporters to rely increasingly on imports of fuel.",
+          "pubDate": "Tue, 01 Dec 2026 16:49:27 GMT"
         },
         {
-          "title": "China Halts Real-Time ETF Data That Tracked State Buying",
-          "link": "https://www.bloomberg.com/news/articles/2026-11-30/china-halts-real-time-etf-flow-data-that-tracked-state-buying",
-          "description": "China’s Shenzhen Stock Exchange stopped publishing four real-time gauges of exchange-traded fund subscriptions and redemptions, limiting investors’ visibility into intraday fund flows, according to people familiar with the matter.",
-          "pubDate": "Mon, 30 Nov 2026 08:13:01 GMT"
+          "title": "Advent Calendars Are a Business Lifeline",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-01/opinion-advent-calendars-are-a-business-lifeline-video",
+          "description": "Are these beauty advent calendars really worth hundreds of dollars? For businesses they’ve become a holiday staple, occupying a place somewhere between the golden age of the department store and a viral marketing campaign, Bloomberg Opinion columnist Andrea Felsted says. (Source: Bloomberg)",
+          "pubDate": "Tue, 01 Dec 2026 16:46:13 GMT"
         },
         {
-          "title": "India Gold Lenders Muthoot, Manappuram Drop as RBI Steps Up Loan Risk Checks",
-          "link": "https://www.bloomberg.com/news/articles/2026-11-30/india-gold-lenders-muthoot-manappuram-drop-as-rbi-steps-up-loan-risk-checks",
-          "description": "Shares of Indian gold lenders fell after the country’s central bank stepped up scrutiny of the sector as a sharp decline in bullion prices erodes the value of collateral backing their loans.",
-          "pubDate": "Mon, 30 Nov 2026 08:56:58 GMT"
+          "title": "Dangote Refinery to Pay $1.5 Billion of Dividends on IPO",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-refinery-to-pay-1-5-billion-in-special-dividends-on-ipo",
+          "description": "Africa’s richest man kicked off the block-buster listing of his $48 billion refinery by announcing an interim dividend of about $1.5 billion upon the continent’s biggest initial public offering to date.",
+          "pubDate": "Tue, 01 Dec 2026 09:57:48 GMT"
         },
         {
-          "title": "Latest Oil Market News and Analysis for Nov. 30",
-          "link": "https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30",
-          "description": "Oil headed for its first monthly drop since June as a continued recovery in Middle East exports raised the possibility of a global supply glut.",
-          "pubDate": "Sun, 29 Nov 2026 23:08:36 GMT"
+          "title": "Stocks Climb as AI Trade Revival Spurs Bond Losses: Markets Wrap",
+          "link": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
+          "description": "A rebound in stocks carried into a third day, with a resurgence of the artificial-intelligence trade reducing demand for the safety of bonds.",
+          "pubDate": "Mon, 30 Nov 2026 22:06:09 GMT"
         },
         {
-          "title": "Emerging-Market Bonds Buck Risk-Off Playbook During AI Rout",
-          "link": "https://www.bloomberg.com/news/articles/2026-11-29/emerging-market-bonds-prove-their-mettle-as-ai-trade-cracks",
-          "description": "Emerging-market bonds — usually among the biggest losers when stocks wilt — have been an unlikely rock of stability as the AI rout whipsaws global markets.",
-          "pubDate": "Sun, 29 Nov 2026 13:00:00 GMT"
+          "title": "Dangote Makes Historywith Africa’s BiggestDebut After Record IPO",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-01/dangote-makes-history-with-africa-s-biggest-ipo-debut-video",
+          "description": "Africa’s richest man, Aliko Dangote, made history with the trading debut of his refinery business after a blockbuster IPO. Jennifer Zabasajja explains why Dangote Refinery’s listing is a watershed moment for Nigeria and the region. (Source: Bloomberg)",
+          "pubDate": "Tue, 01 Dec 2026 16:07:33 GMT"
         },
         {
-          "title": "StanChart to Arrange Rare $600 Million Emerging-Market CLO",
-          "link": "https://www.bloomberg.com/news/articles/2026-11-30/stanchart-set-to-arrange-rare-600-million-emerging-market-clo",
-          "description": "African Power Corporation is set to appoint Standard Chartered Plc to arrange a $600 million collateralized-loan obligation backed by infrastructure deals in emerging markets.",
-          "pubDate": "Mon, 30 Nov 2026 06:00:00 GMT"
+          "title": "US Stocks Extend Tech-Driven Rally With Risk Appetite Revival",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-01/us-futures-rally-as-nvidia-s-surge-ripples-across-the-ai-complex",
+          "description": "US stocks rose for a third day on Tuesday as concern about higher Treasury yields failed to stifle optimism around a resurgent tech trade.",
+          "pubDate": "Tue, 01 Dec 2026 12:38:01 GMT"
         },
         {
-          "title": "Rheinmetall Completes First German-Made F-35 Center Fuselage",
-          "link": "https://www.bloomberg.com/news/articles/2026-11-30/rheinmetall-completes-first-german-made-f-35-center-fuselage",
-          "description": "Rheinmetall AG completed its first center fuselage for an F-35A Lightning II, in a partnership with the US fighter jet’s main contractors that could serve as a blueprint for further collaboration with American firms.",
-          "pubDate": "Mon, 30 Nov 2026 07:53:19 GMT"
+          "title": "Sanofi Weighs $35 Billion Bond Offering to Replace Insmed Loan",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-01/sanofi-weighs-35-billion-bond-offering-to-replace-insmed-loan",
+          "description": "Sanofi SA is considering a jumbo bond sale for as early as the first quarter to replace the $35 billion bridge loan it took out to finance the acquisition of Insmed Inc., according to people with knowledge of the matter.",
+          "pubDate": "Tue, 01 Dec 2026 16:27:27 GMT"
         },
         {
-          "title": "UK Shares Climb as Global Risk Appetite Returns",
-          "link": "https://www.bloomberg.com/news/newsletters/2026-11-30/uk-shares-climb-as-global-risk-appetite-returns",
-          "description": "Plus, Vistry says housing market has `weakened considerably’",
-          "pubDate": "Mon, 30 Nov 2026 07:51:40 GMT"
+          "title": "Bond Traders Eye Jobs for Fed Rate-Hike Path Clues",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-01/bond-traders-eye-jobs-for-fed-rate-hike-path-clues-video",
+          "description": "Bond traders are looking to this week’s employment report for guidance on how much further the Federal Reserve is likely to raise interest rates.\nWith the market fully pricing in expectations that the central bank will raise its benchmark rate by a quarter-percentage-point at its next meeting on Dec. 9, the focus is on whether further such moves are likely in the following months. \nTraders are positioned for a total of three more hikes this cycle.  \nBob Michele, CIO: Fixed Income at JPMorgan Ass",
+          "pubDate": "Tue, 01 Dec 2026 16:27:12 GMT"
         },
         {
-          "title": "Morgan Stanley Calls Bottom for China Stocks on Beijing Support",
-          "link": "https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-calls-bottom-for-china-stocks-on-beijing-support",
-          "description": "Chinese stocks have likely hit bottom and are set for a near-term rebound as Beijing moves more forcefully to prop up the market, according to Morgan Stanley.",
-          "pubDate": "Mon, 30 Nov 2026 07:51:09 GMT"
+          "title": "Exxon Seeks Iraq Expansion With 1 Million Barrel a Day Oil Field",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-01/exxon-seeks-iraq-expansion-with-1-million-barrel-a-day-oil-field",
+          "description": "ExxonMobil Holdings Corp. is negotiating with Iraq over a combined oil field and infrastructure development that could expand the Middle Eastern producer’s crude export capacity by a fifth.",
+          "pubDate": "Tue, 01 Dec 2026 16:26:06 GMT"
         },
         {
-          "title": "JPMorgan’s Batra Sees AI Rally Extending Into 2027",
-          "link": "https://www.bloomberg.com/news/videos/2026-11-30/jpmorgan-s-batra-sees-ai-rally-extending-into-2027-video",
-          "description": "Rajiv Batra says demand continues to outpace supply and the AI cycle shows few signs of peaking. He remains overweight Korea and Taiwan, where earnings growth is expected to outpace India. (Source: Bloomberg)",
-          "pubDate": "Mon, 30 Nov 2026 07:41:02 GMT"
+          "title": "Bloom Surges on Plan to Supply Power Systems for SpaceX Site",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-01/bloom-surges-on-deal-to-supply-power-systems-for-spacex-project",
+          "description": "Shares of Bloom Energy Corp. extended gains Tuesday, propelled by a permit application to supply power systems for a $24 billion SpaceX data center project in Texas, the company’s biggest deal to date.",
+          "pubDate": "Tue, 01 Dec 2026 15:21:11 GMT"
         },
         {
-          "title": "China Water Environment Extends Deadline for Loan Restructuring",
-          "link": "https://www.bloomberg.com/news/articles/2026-11-30/china-water-environment-extends-deadline-for-loan-restructuring",
-          "description": "China Water Environment Group, one of the nation’s largest sewage treatment firms, pushed back its deadline to restructure $410 million of offshore loans as it fell just short of winning unanimous agreement from creditors.",
-          "pubDate": "Mon, 30 Nov 2026 07:21:33 GMT"
+          "title": "California Sues Berkshire Over Alleged Gas Price Gouging",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-01/california-sues-berkshire-over-alleged-gas-manipulation-scheme",
+          "description": "California sued Berkshire Hathaway Inc. units, including Pilot Travel Centers, alleging they manipulated gasoline prices in the state in 2023 and cost consumers hundreds of millions of dollars.",
+          "pubDate": "Tue, 01 Dec 2026 15:13:22 GMT"
         },
         {
-          "title": "Retail Traders Chase APL Apollo-Tata Steel Swings With Leverage",
-          "link": "https://www.bloomberg.com/news/articles/2026-11-30/retail-traders-chase-apl-apollo-tata-steel-swings-with-leverage",
-          "description": "India’s retail traders ramped up leveraged positions in APL Apollo Tubes Ltd. and Tata Steel Ltd. last week as a proposed stake purchase deal whipsawed both stocks.",
-          "pubDate": "Mon, 30 Nov 2026 07:18:56 GMT"
+          "title": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains",
+          "description": "Treasuries fell, pushing the yield on the 10-year note back above 5%, as expectations for Federal Reserve interest-rate hikes mounted following stock-market gains, higher oil prices and a strong labor-market indicator.",
+          "pubDate": "Tue, 01 Dec 2026 14:54:01 GMT"
         },
         {
-          "title": "Gold Steadies as Risk Appetite Recovers Before US Jobs Data",
-          "link": "https://www.bloomberg.com/news/articles/2026-11-29/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data",
-          "description": "Gold steadied as a revival in risk sentiment eased liquidity pressures ahead of a slate of US jobs data that will shape interest rate expectations.",
-          "pubDate": "Sun, 29 Nov 2026 23:58:25 GMT"
+          "title": "Socar’s Refinery in Turkey Ditches Russian Crude for Iraqi Oil",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-01/socar-s-refinery-in-turkey-ditches-russian-crude-for-iraqi-oil",
+          "description": "Socar’s Star refinery in Turkey has halted seaborne imports of Russian crude in recent months and switched to alternatives including Iraqi oil, potentially opening the door for it to ramp up fuel exports to Europe.",
+          "pubDate": "Tue, 01 Dec 2026 16:10:23 GMT"
         },
         {
-          "title": "Asia's AI Stocks Rally in Unison as Tech Trade Roars Back",
-          "link": "https://www.bloomberg.com/news/videos/2026-11-30/insight-with-haslinda-amin-11-30-2026-video",
-          "description": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source: Bloomberg)",
-          "pubDate": "Mon, 30 Nov 2026 07:08:27 GMT"
+          "title": "Nvidia CEO Jensen Huang Arrives on Capitol Hill for Day One of Testimony",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-01/bloomberg-surveillance-12-1-2026-video",
+          "description": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)",
+          "pubDate": "Tue, 01 Dec 2026 16:10:17 GMT"
         },
         {
-          "title": "Dangote Refinery Raises $2.04 Billion in Africa’s Biggest IPO",
-          "link": "https://www.bloomberg.com/news/videos/2026-11-30/dangote-refinery-raises-2-04b-in-africa-s-biggest-ipo-video",
-          "description": "Almost 3.7 million investors sought shares in Dangote Petroleum Refinery and Petrochemicals FZE, prompting the company to expand the deal by 30% and raise 2.798 trillion naira ($2.04 billion), marking Africa’s biggest initial public offering to date. The listing of billionaire Aliko Dangote’s mega oil refinery on Tuesday is set to provide a template for companies seeking to tap the continent’s wealth to finance growth. Bloomberg's Jennifer Zabasajja reports. (Source: Bloomberg)",
-          "pubDate": "Mon, 30 Nov 2026 06:52:12 GMT"
+          "title": "Gold Edges Lower as Traders Weigh Fed Hike Bets, Equities Rally",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-01/gold-holds-drop-as-rate-hike-bets-offset-equity-driven-recovery",
+          "description": "Gold fell as traders weighed a rebound in equities against signs of US labor market strength that have bolstered the case for further Federal Reserve interest-rate hikes.",
+          "pubDate": "Tue, 01 Dec 2026 00:02:18 GMT"
         },
         {
-          "title": "FTSE 100 Live Updates: UK Stocks Join Global Rally",
-          "link": "https://www.bloomberg.com/news/live-blog/2026-11-30/ftse-100-live-updates-pound-gilts-oil-prices-ai-stocks-gbp-what-s-moving-uk-markets-right-now-markets-today",
-          "description": "",
-          "pubDate": "Mon, 30 Nov 2026 06:50:41 GMT"
+          "title": "US Factory Activity Holds Strong on Pickup in New Orders",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-01/us-factory-activity-holds-strong-on-pickup-in-new-orders-hiring",
+          "description": "US manufacturing activity maintained momentum in November, bolstered by a pickup in new orders and hiring.",
+          "pubDate": "Tue, 01 Dec 2026 15:00:00 GMT"
         },
         {
-          "title": "China Stocks Rally Fizzles Out After Beijing's Support Pledge",
-          "link": "https://www.bloomberg.com/news/videos/2026-11-30/the-china-show-11-30-2026-video",
-          "description": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, David Ingles gives global investors unique insight, delivering in-depth discussions with the newsmakers who matter.\" (Source: Bloomberg)",
-          "pubDate": "Mon, 30 Nov 2026 06:38:22 GMT"
+          "title": "Bloom Energy Up on SpaceX News; Cerebras Moves on Partnership | Stock Movers",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-01/bloom-energy-up-cerebras-moves-on-partnership-video",
+          "description": "On this episode of Stock Movers:\n\n- Bloom Energy (BE) is continuing its rise today after SpaceX said it plans to use Bloom Energy systems to power a super-compute facility at its main hub in Texas, according to an air quality permit filed with a regulator in the state.\n- Cerebras (CBRS) jumped after the chipmaker and Nvidia announced a multiyear partnership focused on computing for AI agents. Nvidia (NVDA) is also rising on news the US government could take a stake in the company.\n- Coinbase (CO",
+          "pubDate": "Tue, 01 Dec 2026 15:48:13 GMT"
         }
       ]
     },
@@ -492,69 +486,9 @@
       "category": "Markets",
       "region": "international",
       "url": "http://feeds.marketwatch.com/marketwatch/topstories/",
-      "itemCount": 10,
-      "items": [
-        {
-          "title": "Most Americans believe their finances will get better next year. Here&#x2019;s how to make that happen.",
-          "link": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
-          "description": "Even though more than half of people feel overwhelmed by their money worries right now, nearly 7 in 10 expect a turnaround in 2027.",
-          "pubDate": "Mon, 30 Nov 2026 05:01:00 GMT"
-        },
-        {
-          "title": "Clearing out my parents&#x2019; house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-          "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-          "description": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
-          "pubDate": "Mon, 30 Nov 2026 03:30:00 GMT"
-        },
-        {
-          "title": "I&#x2019;ve been married for 58 years. It&#x2019;s &#x2018;our&#x2019; money, not &#x2018;his&#x2019; and &#x2018;hers.&#x2019; Why do so many couples keep their finances separate?",
-          "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-          "description": "&#x201c;My wife stopped working outside the home in 1970.&#x201d;",
-          "pubDate": "Sun, 29 Nov 2026 19:15:00 GMT"
-        },
-        {
-          "title": "I hate that Jensen Huang is back at Nvidia, but I love what it&#x2019;s done for my 401(k). Am I a hypocrite?",
-          "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-          "description": "Doing nothing and maintaining an even temperament is often the work of gods.",
-          "pubDate": "Sun, 29 Nov 2026 19:00:00 GMT"
-        },
-        {
-          "title": "I&#x2019;m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-          "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-          "description": "&#x201c;Given my age, I never make a major new purchase without thinking about the future.&#x201d;",
-          "pubDate": "Sun, 29 Nov 2026 16:01:00 GMT"
-        },
-        {
-          "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who&#x2019;s to blame?",
-          "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-          "description": "&#x201c;Retirement is a financial status, not an age.&#x201d;",
-          "pubDate": "Sun, 29 Nov 2026 15:45:00 GMT"
-        },
-        {
-          "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-          "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
-          "description": "&#x201c;He explained that he wasn&#x2019;t trying to hide the payment, but his former wife lost her job in a medical billing company.&#x201d;",
-          "pubDate": "Sun, 29 Nov 2026 15:15:00 GMT"
-        },
-        {
-          "title": "A stock-market bottom could be forming &#x2014; but the Fed remains a wild card",
-          "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
-          "description": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
-          "pubDate": "Sun, 29 Nov 2026 14:00:00 GMT"
-        },
-        {
-          "title": "My friends play &#x2018;credit-card roulette&#x2019; to see who pays for dinner &#x2014; but one &#x2018;winner&#x2019; still Venmoed me afterward. Should I say something?",
-          "link": "https://www.marketwatch.com/story/my-friends-play-credit-card-roulette-to-see-who-pays-for-dinner-but-one-winner-still-venmoed-me-afterward-should-i-say-something-0a657eee?mod=mw_rss_topstories",
-          "description": "&#x2018;I was stunned! I&#x2019;ve lost my fair share, and won my fair share, and truly believe it all evens out over time.&#x2019;",
-          "pubDate": "Sun, 29 Nov 2026 13:34:00 GMT"
-        },
-        {
-          "title": "How to spot online shopping scams like &#x2018;bogus boutiques&#x2019; and AI-generated product images",
-          "link": "https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories",
-          "description": "AI tools have made it even easier for scammers to create fake storefronts and misleading product listings this holiday shopping season.",
-          "pubDate": "Sun, 29 Nov 2026 12:36:00 GMT"
-        }
-      ]
+      "itemCount": 0,
+      "items": [],
+      "error": "Failed to fetch"
     },
     {
       "name": "WSJ Markets",
@@ -693,124 +627,124 @@
       "itemCount": 20,
       "items": [
         {
-          "title": "光大期货1130热点追踪：烧碱反弹！是反转，还是“弹一下”？",
-          "link": "https://finance.sina.com.cn/money/future/2026-11-30/doc-inkapirf3189297.shtml",
-          "description": "光大期货1130热点追踪：烧碱反弹！是反转，还是“弹一下”？",
-          "pubDate": "1796030883"
+          "title": "日元兑美元跌破160关口 交易员警惕日本当局干预风险",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkascna9973689.shtml",
+          "description": "日元兑美元跌破备受关注的160关口，交易员开始警惕日本当局可能就日元走势发表评论，或出手干预以支撑日元汇率。 日元周二一度下跌0.3%，至1美元兑160.15日元...",
+          "pubDate": "1796144731"
         },
         {
-          "title": "旧金山联储：美国长期通胀预期趋稳，美联储或无需急于收紧货币政策",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapcim0088674.shtml",
-          "description": "旧金山联储发布研究报告指出，2022年以来，美国金融市场的长期通胀预期对意外货币政策变化的敏感度持续下降，表明投资者对美联储实现2%长期通胀目标的信心正在增强。",
-          "pubDate": "1796030130"
+          "title": "英伟达华盛顿GTC大会将展示太空计算机 公布美国本土制造计划",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkascna9972790.shtml",
+          "description": " 英伟达准备公布一系列人工智能（AI）技术进展，包括专为外太空设计的数据中心计算机，力图在经历数周丑闻和动荡后，将外界关注点重新拉回到技术本身。",
+          "pubDate": "1796144587"
         },
         {
-          "title": "英伟达入股的AI芯片设计企业联发科拟申请14亿美元银团贷款",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapcie8011742.shtml",
-          "description": " 知情人士透露，联发科正与多家银行磋商，计划筹集约450亿新台币（折合14亿美元）的银团贷款，加码布局面向数据中心的定制化AI芯片业务。",
-          "pubDate": "1796029759"
+          "title": "特朗普：我们必须让黄仁勋“回去忙正事”",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkascmu7311212.shtml",
+          "description": "美国总统特朗普就黄仁勋稍早发布的声明发表评论。 特朗普在白宫对记者表示：“假设一切都没问题，我们就必须让他回去忙正事。”",
+          "pubDate": "1796144325"
         },
         {
-          "title": "累计亏损超1000亿元！恒大系又一上市公司将退市",
-          "link": "https://finance.sina.com.cn/stock/s/2026-11-30/doc-inkapirf3187117.shtml",
-          "description": "来源：中国房地产报 曾经的市值最高车企，即将作别资本市场。 中房报记者 曾冬梅丨广州报道 11月27日，联交所宣布拟取消中国恒大新能源汽车集团有限公司（以下简称“恒大汽...",
-          "pubDate": "1796029200"
+          "title": "Apollo首席经济学家称美联储12月加息将是“大错” 通胀已经见顶",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkascna9970250.shtml",
+          "description": " Apollo Global Management Inc．首席经济学家Torsten Slok表示，美联储应在下周的会议上维持利率不变，以避免犯下可能损害经济增长的“大错”。",
+          "pubDate": "1796144145"
         },
         {
-          "title": "油价上涨，交易员评估OPEC+决议与供应前景",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapcie3554626.shtml",
-          "description": "周一油价走高，交易员正在研判OPEC+的决定——该组织将关键产量议题推迟至明年讨论，市场对全球原油供应过剩的担忧持续升温。",
-          "pubDate": "1796029140"
+          "title": "美国10年期国债收益率升破5% 风险资产反弹叠加油价上涨",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkascmx2877577.shtml",
+          "description": "随着投资者继续将资金转回股市，加上油价上涨，美国国债下跌，推动10年期美债收益率升破5%。 美债各期限品种遭到抛售，收益率上升2至5个基点，达到逾一周最高水平。",
+          "pubDate": "1796143837"
         },
         {
-          "title": "旧金山联储：超级厄尔尼诺或推高2027年美国通胀1个百分点",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapcie8003284.shtml",
-          "description": "旧金山联储发布研究报告指出，基于对20世纪50年代以来历次厄尔尼诺现象的分析，本轮厄尔尼诺可能已在今年4月至7月期间将美国个人消费支出（PCE）价格水平推高约0...",
-          "pubDate": "1796029119"
+          "title": "美国制造业保持扩张势头 新订单和招聘增长提供支撑",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkascmy9617018.shtml",
+          "description": "美国制造业11月延续扩张态势，新订单和招聘回升提供支撑。 美国供应管理协会（ISM）周二公布的数据显示，制造业指数微降0.1点至55.4。",
+          "pubDate": "1796138976"
         },
         {
-          "title": "COP31气候谈判破裂 摩根大通等华尔街银行仍看好电气化商机",
-          "link": "https://finance.sina.com.cn/world/2026-11-30/doc-inkapcii3294249.shtml",
-          "description": "今年最具影响力的气候谈判或许已经破裂，但与会的资深银行家们表示，他们仍发现了不少潜在交易机会。 摩根大通能源与环境中心及可持续发展战略负责人Heather Zichal表示...",
-          "pubDate": "1796028815"
+          "title": "美国10月职位空缺数量升至两年多来最高水平",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkascmu7272136.shtml",
+          "description": "美国10月职位空缺数量升至两年多来最高水平，表明进入第四季度之际，企业对劳动力的需求增强。 劳工统计局周二公布的数据显示，职位空缺数量升至774万个...",
+          "pubDate": "1796137805"
         },
         {
-          "title": "摩根士丹利优先看好AI算力赛道而非存储芯片 将博通列为首选标的",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapcie3549413.shtml",
-          "description": "随着数据中心建设面临潜在利空因素，摩根士丹利更偏向防御属性更强的AI算力个股，将博通上调为首选标的，取代英伟达。 包括约瑟夫·穆尔在内的分析师在报告中表示...",
-          "pubDate": "1796028745"
+          "title": "美国10月职位空缺数升至773.9万 高于所有预期",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkascmx2831798.shtml",
+          "description": "美国劳工统计局数据显示，10月职位空缺数增加21.4万个，至773.9万个，高于预估的743.2万个。 36位经济学家的预测区间为720万至772.5万个。",
+          "pubDate": "1796137720"
         },
         {
-          "title": "莱茵金属完成首件德国本土制造F-35机身中段",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapcie3548630.shtml",
-          "description": " 莱茵金属公司完成首件F-35A“闪电II”机身中段制造。该项目与这款美国战机主承包商合作开展，有望成为德美企业后续合作的范本。",
-          "pubDate": "1796028692"
+          "title": "美国人口今年料出现历史上首次下降 移民净流出成主因",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkascmu7268973.shtml",
+          "description": "受美国总统唐纳德·特朗普移民政策影响，美国人口今年可能出现历史上首次萎缩，比此前预期的时间提前数十年。 美国企业研究所（AEI）和布鲁金斯学会最新的一项研究显示...",
+          "pubDate": "1796137319"
         },
         {
-          "title": "季节性阻力叠加政策路径风险 美元涨势在12月面临挑战",
-          "link": "https://finance.sina.com.cn/world/2026-11-30/doc-inkapcie7996143.shtml",
-          "description": "美元涨势面临一道12月阻力：每年的这个时候，年末投资组合再平衡和市场流动性稀薄总是对美元不利。 过去10年，彭博美元即期汇率指数有8年都在12月下跌，跌幅介于0.4%至2...",
-          "pubDate": "1796028585"
+          "title": "特朗普与以色列正直党领导人艾森科特通话 讨论伊朗、哈马斯及扩大《亚伯拉罕协议》",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkascmu7268088.shtml",
+          "description": "美国总统特朗普周一首次与以色列总理内塔尼亚胡的政治对手加迪·艾森科特通话。 艾森科特感谢特朗普对以色列的支持，并表示期待与他合作“加强两国之间的战略伙伴关系”。",
+          "pubDate": "1796137174"
         },
         {
-          "title": "泰国政府称福特计划在泰投资超10亿美元",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapcie3545075.shtml",
-          "description": "泰国政府表示，福特汽车计划在泰国投资超10亿美元，泰国是福特皮卡的重要生产基地。 福特泰国公司周一称，该投资方案尚未敲定。 福特高管与泰国总理阿努廷·查恩维拉库尔周...",
-          "pubDate": "1796028398"
+          "title": "美国11月份制造业采购经理指数报53.8 初步数据为54.5",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarxea9728873.shtml",
+          "description": "S&amp;P Global发布11月份美国制造业采购经理指数。 指数从10月份的54.9下降至53.8； 上年同月52.2。 高于50表示扩张； 低于50表示萎缩。",
+          "pubDate": "1796136494"
         },
         {
-          "title": "英国商学院外籍生源骤减 当地许多高校入不敷出",
-          "link": "https://finance.sina.com.cn/world/2026-11-30/doc-inkapcie7992133.shtml",
-          "description": "美国商学院肯定在为当前这个招生周期忧心忡忡，因为华盛顿对移民的敌意使得许多研究生项目所依赖的海外申请人望而却步。特朗普政府已提出限制国际学生人数的新规。",
-          "pubDate": "1796028229"
+          "title": "开盘：12月交易开门红，AI板块带动美股走高",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarxcz2944996.shtml",
+          "description": "周二美股上涨，在经历震荡不休的11月之后，交易资金重新回流AI相关标的。 标普500指数上涨0.4%，纳斯达克综合指数上涨0.3%，道琼斯工业平均指数上涨100点，涨幅0.2%。",
+          "pubDate": "1796135777"
         },
         {
-          "title": "摩根大通：AI板块2027年有望再度实现丰厚回报",
-          "link": "https://finance.sina.com.cn/world/2026-11-30/doc-inkapcie7991500.shtml",
-          "description": "摩根大通亚洲主管、全球新兴市场股票策略联席主管拉吉夫·巴特拉在采访中表示，AI需求持续大于供给，行业暂未显现周期见顶迹象，AI交易行情有望在2027年继续带来高额正向收...",
-          "pubDate": "1796028166"
+          "title": "马斯克之弟：特斯拉与SpaceX若合并 AI赛道胜算更高",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarxcw7387066.shtml",
+          "description": " 金博尔・马斯克称，特斯拉与SpaceX若合并为一家主体，在AI竞赛中取胜的概率高于两家独立运营。这是来自特斯拉董事会内部、对合并事宜迄今为止最明确的支持表态之一。",
+          "pubDate": "1796135599"
         },
         {
-          "title": "向富人加税争论在法国引发不安 部分富裕人士萌生去意",
-          "link": "https://finance.sina.com.cn/world/2026-11-30/doc-inkapcie3542184.shtml",
-          "description": " 法国政府夹在债券市场与选民诉求之间，左右为难。该国富裕阶层则担心，政府为化解财政困境，可能要求他们承担怎样的负担。",
-          "pubDate": "1796028133"
+          "title": "亚马逊打击AI生成书籍，波及使用Stripe支付服务的初创企业",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarxcz2932990.shtml",
+          "description": " 亚马逊正加大力度打击其平台上日益泛滥的低质量AI生成书籍，其中一项措施是切断生产此类内容的创业者获取收入的重要支付渠道。",
+          "pubDate": "1796135025"
         },
         {
-          "title": "印度银行股大涨 有望创下2020年以来最佳月度表现",
-          "link": "https://finance.sina.com.cn/world/2026-11-30/doc-inkapcie3541805.shtml",
-          "description": "印度银行股指数最高上涨1.6%，权重股ICICI银行与HDFC银行领涨。 印度Nifty Bank指数11月累计上涨约17%，有望录得2020年11月以来最大单月涨幅。",
-          "pubDate": "1796028094"
+          "title": "量子计算公司Infleqtion因英伟达合作消息大涨",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarxcw2929284.shtml",
+          "description": " 美股量子计算企业Infleqtion（纽交所代码：INFQ）盘前上涨13.9%，报8.29美元。此前该公司宣布，计划在英伟达加速量子研究中心部署旗下Sqale中性原子量子计算机。",
+          "pubDate": "1796134854"
         },
         {
-          "title": "伦敦证交所高管呼吁英国政府扶持本国股市",
-          "link": "https://finance.sina.com.cn/world/2026-11-30/doc-inkapcie3541246.shtml",
-          "description": " 面对退市浪潮，这家拥有数百年历史的交易所承压，一名交易所高层表示，政府出台实质性举措吸引资金投资英国股票的需求正变得愈发紧迫。",
-          "pubDate": "1796028056"
+          "title": "超微电脑推出1U全闪存DBox 专为运行VAST AI OS打造",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarxcw7373867.shtml",
+          "description": "超微电脑今日宣布推出一款与VAST Data共同设计的新高密度存储服务器。这款新的1U全闪存DBox提供近3PB原始容量，专为驱动VAST AI操作系统而打造...",
+          "pubDate": "1796134321"
         },
         {
-          "title": "黑五消费额同比大涨近6%，电子产品成消费主力",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkapcim0060831.shtml",
-          "description": " 万事达卡消费脉搏分析显示，尽管通胀压力仍存，今年美国消费者在黑色星期五的消费力度不降反升，零售支出同比增长近6%。",
-          "pubDate": "1796028050"
+          "title": "特朗普：与以色列艾森科特进行 “非常愉快的谈话”",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarxcw2924504.shtml",
+          "description": " 特朗普周二表示，他与以色列雅沙尔党领袖加迪・艾森科特进行了一场 “非常愉快的谈话”，艾森科特有可能很快接替本雅明・内塔尼亚胡出任以色列总理。",
+          "pubDate": "1796134272"
         },
         {
-          "title": "IMF：土耳其政策收紧力度应高于市场预期",
-          "link": "https://finance.sina.com.cn/world/2026-11-30/doc-inkapcie7989708.shtml",
-          "description": " 国际货币基金组织表示，想要达成土耳其央行的降通胀目标，货币政策需要比当前市场预期更具紧缩性，降息则要看通胀以及通胀预期能否持续改善。",
-          "pubDate": "1796028026"
+          "title": "亚马逊宣布拟发行130亿美元可转换优先票据",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarxcz2922452.shtml",
+          "description": "亚马逊周二宣布，计划通过私募方式发行2030年到期的130亿美元可转换优先票据。 该公司表示，此次发行取决于市场及其他条件。 公司还可能允许初始购买人额外购买最多20亿美...",
+          "pubDate": "1796134011"
         },
         {
-          "title": "棕榈油价格创2025年4月以来最大单月跌幅",
-          "link": "https://finance.sina.com.cn/world/2026-11-30/doc-inkapcie3540371.shtml",
-          "description": "受第二大产国马来西亚库存走高、需求疲软拖累，棕榈油有望创下19个月以来最大单月跌幅。 吉隆坡棕榈油期货回落至4285林吉特附近，此前两个交易日曾上涨。",
-          "pubDate": "1796027984"
+          "title": "俄罗斯袭击击中英国驻基辅大使官邸",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarxea9696313.shtml",
+          "description": "英国首相伯纳姆表示，周二上午，英国驻基辅大使官邸被俄罗斯袭击产生的弹片击中。 据了解，所有工作人员均安全无恙、全部确认下落，建筑损坏程度轻微。",
+          "pubDate": "1796133823"
         },
         {
-          "title": "分析师：印尼盾承压，印尼央行加息或延续至2027年",
-          "link": "https://finance.sina.com.cn/world/2026-11-30/doc-inkapcie3540040.shtml",
-          "description": " 未来资产证券与联昌国际的分析师称，受印尼盾持续承压、燃油价格上调可能推升通胀风险影响，印尼央行2027年或继续加息。",
-          "pubDate": "1796027952"
+          "title": "Prada集团更名为1913集团",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkarxcw2918311.shtml",
+          "description": "意大利奢侈品牌Prada集团宣布更名为1913集团。在收购范思哲之后，集团希望借此厘清旗下多品牌矩阵带来的认知混淆。 1913年，是Prada品牌由马里奥・Prada在米兰创立的年份...",
+          "pubDate": "1796133685"
         }
       ]
     },
