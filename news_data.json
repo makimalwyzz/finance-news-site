@@ -1,5 +1,5 @@
 {
-  "fetchTime": "2026-12-19T05:59:26.516964",
+  "fetchTime": "2026-12-20T05:58:08.912052",
   "sources": [
     {
       "name": "Reuters Business",
@@ -147,10 +147,58 @@
       "itemCount": 20,
       "items": [
         {
+          "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+          "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+          "description": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+          "pubDate": "Fri, 18 Dec 2026 21:26:06 GMT"
+        },
+        {
+          "title": "Congress could take another crack at improving the U.S. retirement savings system via &apos;Secure 3.0.&apos; Here’s what may be on the table",
+          "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+          "description": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
+          "pubDate": "Sat, 19 Dec 2026 14:30:01 GMT"
+        },
+        {
+          "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+          "link": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
+          "description": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.",
+          "pubDate": "Sat, 19 Dec 2026 13:00:01 GMT"
+        },
+        {
+          "title": "&apos;Avengers: Doomsday&apos; puts CEO Josh D&apos;Amaro&apos;s &apos;One Disney&apos; strategy in focus",
+          "link": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+          "description": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
+          "pubDate": "Sat, 19 Dec 2026 12:00:01 GMT"
+        },
+        {
           "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
           "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
           "description": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
           "pubDate": "Fri, 18 Dec 2026 22:13:40 GMT"
+        },
+        {
+          "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+          "link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+          "description": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+          "pubDate": "Sat, 19 Dec 2026 06:00:01 GMT"
+        },
+        {
+          "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+          "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+          "description": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+          "pubDate": "Sat, 19 Dec 2026 04:28:46 GMT"
+        },
+        {
+          "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+          "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+          "description": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+          "pubDate": "Sat, 19 Dec 2026 14:59:19 GMT"
+        },
+        {
+          "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+          "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+          "description": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+          "pubDate": "Fri, 18 Dec 2026 15:21:21 GMT"
         },
         {
           "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
@@ -159,10 +207,34 @@
           "pubDate": "Fri, 18 Dec 2026 15:15:23 GMT"
         },
         {
-          "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-          "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-          "description": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-          "pubDate": "Sat, 19 Dec 2026 04:28:46 GMT"
+          "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+          "link": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
+          "description": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
+          "pubDate": "Sat, 19 Dec 2026 13:10:02 GMT"
+        },
+        {
+          "title": "From market rout to rally: How we navigated Wall Street&apos;s wild week in stocks",
+          "link": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+          "description": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+          "pubDate": "Sat, 19 Dec 2026 18:19:58 GMT"
+        },
+        {
+          "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
+          "link": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
+          "description": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
+          "pubDate": "Fri, 18 Dec 2026 23:14:06 GMT"
+        },
+        {
+          "title": "You&apos;re not a bad person if you feel weird about a friend&apos;s big work win, says expert—here&apos;s how to handle it",
+          "link": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
+          "description": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
+          "pubDate": "Sat, 19 Dec 2026 15:30:01 GMT"
+        },
+        {
+          "title": "The mail carrier earning $44K a year who wants to be a TikTok star: &apos;If I have a shot at creating a fulfilling life, then I want to give it my all&apos;",
+          "link": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
+          "description": "Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.",
+          "pubDate": "Sat, 19 Dec 2026 13:00:01 GMT"
         },
         {
           "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
@@ -193,78 +265,6 @@
           "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
           "description": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
           "pubDate": "Fri, 18 Dec 2026 19:25:48 GMT"
-        },
-        {
-          "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-          "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-          "description": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
-          "pubDate": "Fri, 18 Dec 2026 21:26:06 GMT"
-        },
-        {
-          "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-          "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-          "description": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
-          "pubDate": "Fri, 18 Dec 2026 15:21:21 GMT"
-        },
-        {
-          "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-          "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-          "description": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
-          "pubDate": "Fri, 18 Dec 2026 21:27:34 GMT"
-        },
-        {
-          "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
-          "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
-          "description": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
-          "pubDate": "Fri, 18 Dec 2026 17:50:23 GMT"
-        },
-        {
-          "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to &apos;Lake America&apos;",
-          "link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-          "description": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
-          "pubDate": "Fri, 18 Dec 2026 21:47:27 GMT"
-        },
-        {
-          "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-          "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-          "description": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-          "pubDate": "Fri, 18 Dec 2026 19:54:20 GMT"
-        },
-        {
-          "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-          "link": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
-          "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-          "pubDate": "Fri, 18 Dec 2026 19:31:31 GMT"
-        },
-        {
-          "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
-          "link": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
-          "description": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
-          "pubDate": "Fri, 18 Dec 2026 23:14:06 GMT"
-        },
-        {
-          "title": "Google launches Gemini Helium AI model that can cut coding costs",
-          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-          "description": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
-          "pubDate": "Fri, 18 Dec 2026 19:20:57 GMT"
-        },
-        {
-          "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
-          "link": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
-          "description": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
-          "pubDate": "Fri, 18 Dec 2026 10:34:01 GMT"
-        },
-        {
-          "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
-          "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
-          "description": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
-          "pubDate": "Fri, 18 Dec 2026 13:49:13 GMT"
-        },
-        {
-          "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here&apos;s what to know",
-          "link": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
-          "description": "Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.",
-          "pubDate": "Fri, 18 Dec 2026 15:08:54 GMT"
         }
       ]
     },
@@ -273,61 +273,55 @@
       "category": "Finance",
       "region": "international",
       "url": "https://www.ft.com/rss/home",
-      "itemCount": 9,
+      "itemCount": 8,
       "items": [
         {
-          "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
-          "link": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
-          "description": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
-          "pubDate": "Fri, 18 Dec 2026 20:44:52 GMT"
+          "title": "Vance booed by Republican activists as 2028 shadow campaign heats up",
+          "link": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
+          "description": "Tough reception at Turning Point conference highlights challenge for US vice-president and Marco Rubio as they ponder presidential runs",
+          "pubDate": "Sat, 19 Dec 2026 22:08:57 GMT"
         },
         {
-          "title": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
-          "link": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
-          "description": "Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal",
-          "pubDate": "Fri, 18 Dec 2026 23:46:30 GMT"
+          "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+          "link": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+          "description": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
+          "pubDate": "Sat, 19 Dec 2026 11:00:00 GMT"
         },
         {
-          "title": "The big cultural quiz of 2026",
-          "link": "https://www.ft.com/content/2f6caf55-1b77-4907-af05-e55d350cd152?syn-25a6b1a6=1",
-          "description": "From AI to ET, Dylan to ‘Devil Woman’, SZA to Spider-Man: how well do you remember this year’s art, books, movies and music?",
-          "pubDate": "Sat, 19 Dec 2026 05:00:20 GMT"
+          "title": "How Iran fought back",
+          "link": "https://ig.ft.com/iran-fightback?syn-25a6b1a6=1",
+          "description": "The US and Israeli assaults have left Tehran badly damaged. But these are the reasons it is still fighting",
+          "pubDate": "Sun, 20 Dec 2026 05:00:02 GMT"
         },
         {
-          "title": "Be a Buffett of ideas",
-          "link": "https://www.ft.com/content/a6e21723-1d79-45e6-90d9-bf56e62b7efb?syn-25a6b1a6=1",
-          "description": "Contempt for novelty is even more important in intellectual life than in investment",
-          "pubDate": "Sat, 19 Dec 2026 05:00:30 GMT"
+          "title": "Year in a word: P(doom)",
+          "link": "https://www.ft.com/content/79613771-f00b-4610-b659-63df6dae857a?syn-25a6b1a6=1",
+          "description": "Quasi-statistical attempt to rate humanity’s chances of surviving an AI apocalypse",
+          "pubDate": "Sun, 20 Dec 2026 05:00:02 GMT"
         },
         {
-          "title": "Santa Claude is coming to town. No more checking it twice",
-          "link": "https://www.ft.com/content/7b1ee53f-9ab6-4ac1-a88d-46a024da71a3?syn-25a6b1a6=1",
-          "description": "The end of having to fill in online forms is AI’s greatest gift to us",
-          "pubDate": "Sat, 19 Dec 2026 05:00:41 GMT"
+          "title": "Gratitude doesn’t have to be a platitude",
+          "link": "https://www.ft.com/content/c6c96241-599a-4dd7-ac33-cf2b481f24d3?syn-25a6b1a6=1",
+          "description": "This is a good time of year for remembering that your ability to make the most of your life is partly in your own hands",
+          "pubDate": "Sun, 20 Dec 2026 05:00:11 GMT"
         },
         {
-          "title": "Gabriel Attal takes aim at French pensioners in bid for presidency",
-          "link": "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1",
-          "description": "Former premier says nation risks being a ‘gerontocracy’ unless it limits spending on pensions",
-          "pubDate": "Sat, 19 Dec 2026 05:00:30 GMT"
+          "title": "Foie gras, turkey and politics: France gears up for divisive Christmas",
+          "link": "https://www.ft.com/content/25f78881-262a-4393-836e-08d777bb4e1b?syn-25a6b1a6=1",
+          "description": "Presidential candidates arm supporters for festive dinner table debates ahead of wide-open 2027 presidential election",
+          "pubDate": "Sun, 20 Dec 2026 05:00:11 GMT"
         },
         {
-          "title": "Cambridge university chancellor investigated over sexual misconduct allegations",
-          "link": "https://www.ft.com/content/a1911d95-dba4-4042-a1d8-c72cb88084d8?syn-25a6b1a6=1",
-          "description": "Lord Chris Smith has been under investigation about an incident at Pembroke College in 2018",
-          "pubDate": "Fri, 18 Dec 2026 22:25:29 GMT"
+          "title": "China pulls first screenings of ‘Dune: Part Three’",
+          "link": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
+          "description": "Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes",
+          "pubDate": "Sat, 19 Dec 2026 11:39:02 GMT"
         },
         {
-          "title": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
-          "link": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1",
-          "description": "Murder of Brian Thompson has become a flashpoint for public anger over the US healthcare system",
-          "pubDate": "Fri, 18 Dec 2026 22:58:07 GMT"
-        },
-        {
-          "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
-          "link": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
-          "description": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
-          "pubDate": "Fri, 18 Dec 2026 23:30:31 GMT"
+          "title": "Shipowners look to Indian ports for safety as Iran steps up attacks",
+          "link": "https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff?syn-25a6b1a6=1",
+          "description": "Rise in strikes off Emirati coast has increased demand for more distant locations to transfer Middle East cargoes",
+          "pubDate": "Sun, 20 Dec 2026 05:00:11 GMT"
         }
       ]
     },
@@ -339,124 +333,124 @@
       "itemCount": 20,
       "items": [
         {
-          "title": "First Brands’ Trustee Objects to Weil’s $165 Million Fees",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-19/first-brands-trustee-objects-to-weil-s-165-million-case-fees",
-          "description": "First Brands Group’s Chapter 7 trustee has objected to the $165 million in fees and expenses law firm Weil, Gotshal &amp; Manges is seeking for its work in the bankruptcy of the defunct auto-parts supplier.",
-          "pubDate": "Sat, 19 Dec 2026 03:45:46 GMT"
+          "title": "Essar Ports Wins Bid for $867-Million India Logistics Hub",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-20/essar-ports-wins-bid-for-867-million-india-logistics-hub",
+          "description": "Essar Ports Ltd. won the contract to build an integrated infrastructure hub at Dadri in northern India with an investment of about 80 billion rupees ($867 million), expanding operations beyond seaports into inland freight and logistics.",
+          "pubDate": "Sun, 20 Dec 2026 05:20:28 GMT"
         },
         {
-          "title": "VietJet to Take Delivery of 14 New Aircraft After Legal Dispute",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-19/vietjet-to-take-delivery-of-14-new-aircraft-after-legal-dispute",
-          "description": "VietJet Aviation JSC is set to take delivery of 14 new aircraft over the next two weeks as it seeks to put a long-running leasing dispute that has overshadowed its ambitious expansion plans behind it.",
-          "pubDate": "Sat, 19 Dec 2026 02:11:55 GMT"
+          "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+          "description": "Hong Kong’s biggest fundraising boom in years is losing steam, raising questions over whether the city can sustain its revival as a global listing hub as the artificial intelligence trade falters and regulatory scrutiny intensifies.",
+          "pubDate": "Sun, 20 Dec 2026 01:00:00 GMT"
         },
         {
-          "title": "China Returns to Fiscal Austerity With Growth Goal in Reach",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-18/china-returns-to-fiscal-austerity-with-2026-growth-goal-in-reach",
-          "description": "China cut budget expenditure again in November after providing a brief relief to the economy in the previous month, as policymakers likely held back resources for next year with growth on track to hit their 2026 target.",
-          "pubDate": "Fri, 18 Dec 2026 10:39:25 GMT"
+          "title": "Japan Lays Groundwork for Revival of Its Tiny Options Market",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-20/japan-lays-groundwork-for-revival-of-its-tiny-options-market",
+          "description": "Efforts to boost Japan’s tiny listed options market could finally start paying off.",
+          "pubDate": "Sun, 20 Dec 2026 00:00:00 GMT"
         },
         {
-          "title": "Blackstone Mortgage Trust Foreclosing on Debt of NYC’s Terminal Warehouse",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-19/blackstone-mortgage-trust-foreclosing-on-debt-of-nyc-s-terminal-warehouse",
-          "description": "Blackstone Mortgage Trust Inc. is foreclosing on a $244 million loan on a redevelopment project near Manhattan’s Hudson Yards where an ownership group including an affiliate of Pacific Investment Management Co. has invested roughly $2 billion.",
-          "pubDate": "Sat, 19 Dec 2026 01:42:53 GMT"
+          "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+          "description": "Hedge funds are taking a bigger role in purchasing high-grade corporate bonds as Wall Street increasingly leans on fast-money buyers to absorb an unprecedented wave of AI debt.",
+          "pubDate": "Sat, 19 Dec 2026 20:00:00 GMT"
         },
         {
-          "title": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case",
-          "description": "A US soldier who made bets on Polymarket tied to the capture of then-Venezuelan President Nicolás Maduro was found guilty of wire fraud and acquitted of other charges in the first criminal trial over alleged insider trading on a prediction market.",
-          "pubDate": "Fri, 18 Dec 2026 22:42:28 GMT"
+          "title": "Anglo Ordered to Shut Chile Mine for 10 Days After New Spill",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
+          "description": "Anglo American Plc’s Los Bronces copper mine in Chile was ordered to shut down for 10 days following a string of spills into sources of drinking water for the capital, Santiago.",
+          "pubDate": "Sat, 19 Dec 2026 14:01:45 GMT"
         },
         {
-          "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
-          "description": "The US Securities and Exchange Commission finalized a measure Friday to scrap a decades-old rule that ensured investors get the best possible price for their trades.",
-          "pubDate": "Fri, 18 Dec 2026 23:14:46 GMT"
+          "title": "Gensler Sees Office Demand Returning in 2027",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-19/gensler-sees-office-demand-returning-in-2027-video",
+          "description": "Gensler Co-CEOs Elizabeth Brink and Jordan Goldstein join Bloomberg This Weekend for C-Suite Saturday to discuss the architecture firm’s 2027 design forecast, highlighting renewed demand for office space and how artificial intelligence is transforming the design process. Speaking with Lisa Mateo, the executives explain how changing consumer preferences are shaping more collaborative workplaces, flexible housing, mixed-use sports districts and wellness-focused airports and health care facilities.",
+          "pubDate": "Sat, 19 Dec 2026 18:33:05 GMT"
         },
         {
-          "title": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance",
-          "description": "In mid-October, just weeks before hackers stole $6.3 billion from the crypto exchange Binance, a little-known startup called CITA Lab published advice on how companies could strengthen their defenses against cyberattacks.",
-          "pubDate": "Fri, 18 Dec 2026 19:00:09 GMT"
+          "title": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-19/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
+          "description": "Pointed offers a strategic twist to the news quiz format, testing not just players’ knowledge of the news but also their confidence in their answers. Join Bloomberg’s Lisa Mateo, Christina Ruffini and Tim Stenovec as they play and check out the quiz for yourself at Bloomberg.com (Source: Bloomberg)",
+          "pubDate": "Sat, 19 Dec 2026 18:06:37 GMT"
         },
         {
-          "title": "Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video",
-          "description": "This week, after the G20 Summit, questions about America’s reliability are getting harder to ignore. And, Tulsa’s economic comeback shows why rebuilding struggling cities takes more than capital alone. Plus, what does America’s milk tea boom tell us about China’s consumer economy. Later, after another year of massive AI spending, Wall Street is asking whether the revenue can justify the investment. (Source: Bloomberg)",
-          "pubDate": "Sat, 19 Dec 2026 00:12:55 GMT"
+          "title": "Sofar Sounds Looks to Expand Global Concert Footprint",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-19/sofar-sounds-looks-to-expand-global-concert-footprint-video",
+          "description": "Sofar Sounds CEO Warren Webster joins Bloomberg This Weekend to discuss how growing demand for in-person experiences is fueling the company’s expansion of intimate concerts, singles events and unconventional music venues. Speaking with hosts David Gura and Christina Ruffini, Webster explains how Sofar Sounds is helping emerging artists reach new audiences beyond streaming algorithms while capitalizing on consumers’ desire for human connection in an increasingly digital world. (Source: Bloomberg)",
+          "pubDate": "Sat, 19 Dec 2026 17:41:45 GMT"
         },
         {
-          "title": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-18/sanofi-backed-biotech-diagonal-therapeutics-files-for-us-ipo",
-          "description": "Diagonal Therapeutics Inc. filed for a US initial public offering, positioning the drug developer to potentially be among the first listings slated for the new year.",
-          "pubDate": "Fri, 18 Dec 2026 23:56:31 GMT"
+          "title": "Trump’s Asia Policy, Luigi Mangione Sentenced, ‘Dunes-Day’ Arrives",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-19/bloomberg-this-weekend-12-19-2026-video",
+          "description": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Emily Harding, Director of the Intelligence, National Security, and Technology (INT) Program, CSIS and former Deputy Staff Director, Senate Committee on Intelligence, Ann Miletti, Allspring Global Investment, Head of Equity Investments, Warren Webster, CEO Sofar Sounds, Chris Kennedy, Bloomberg Eco",
+          "pubDate": "Sat, 19 Dec 2026 17:20:22 GMT"
         },
         {
-          "title": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-18/mangione-gets-35-years-for-killing-healthcare-ceo-video",
-          "description": "Luigi Mangione was sentenced to 35 years in federal prison for killing UnitedHealthcare CEO Brian Thompson, in an act that the judge said was an “ideological assassination” designed to send a message about the healthcare system. Molly Smith has more (Source: Bloomberg)",
-          "pubDate": "Fri, 18 Dec 2026 23:28:20 GMT"
+          "title": "Esiri Brothers Bring Virginia Woolf to Nigeria",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-19/esiri-brothers-bring-virginia-woolf-to-nigeria-video",
+          "description": "Nigerian filmmakers and twin brothers Arie and Chuko Esiri join Bloomberg This Weekend to discuss Clarissa, their adaptation of Virginia Woolf’s Mrs. Dalloway set in modern-day Lagos and featuring Sophie Okonedo and Ayo Edebiri. Speaking with hosts David Gura and Christina Ruffini, the brothers explore their creative partnership, the evolution of Nollywood and the opportunities and challenges facing Nigeria’s independent film industry. (Source: Bloomberg)",
+          "pubDate": "Sat, 19 Dec 2026 17:13:35 GMT"
         },
         {
-          "title": "Mark Walter Insurers Hit by Downgrades From Credit Rater AM Best",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-18/mark-walter-s-insurers-get-credit-ratings-downgraded-by-am-best",
-          "description": "AM Best downgraded credit ratings of Mark Walter’s life insurers after analysts grew concerned about the pace of the sports mogul’s efforts to unwind billions of dollars of loans the firms funded to his other businesses.",
-          "pubDate": "Fri, 18 Dec 2026 22:19:41 GMT"
+          "title": "By The Way: Headlines You May Have Missed",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-19/by-the-way-headlines-you-may-have-missed",
+          "description": "“Cash maxxing”, “vibe schooling”, New York's Plaza Hotel closing and mounting pressure on mothers during the holidays. Join Christina Ruffini, David Gura and Lisa Mateo for a roundup of headlines you may have missed, but gotta see. (Source: Bloomberg)",
+          "pubDate": "Sat, 19 Dec 2026 16:58:10 GMT"
         },
         {
-          "title": "Michaels CEO on Seasonal Crafts and Analog Experiences",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-18/michaels-ceo-on-seasonal-crafts-and-analog-experiences-video",
-          "description": "Michaels CEO David Boone said seasonal craft sales are up 20% as consumers embrace an “analog lifestyle” and seek to reduce screen time. He described the shift, which has been developing for roughly 18 months, as an ongoing trend, with Gen Z and younger consumers among the fastest-growing age groups in Michaels’ business. He speaks with Romaine Bostick on \"The Close.\" (Source: Bloomberg)",
-          "pubDate": "Fri, 18 Dec 2026 23:15:50 GMT"
+          "title": "How Struggling Cities Become Investable Again",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-19/how-struggling-cities-become-investable-again-video",
+          "description": "Tulsa, Oklahoma lost much of the economic base that once made it the “oil capital of the world,” but years of coordinated investment have helped the city build new momentum. The George Kaiser Family Foundation, local government and private businesses have invested in everything from early childhood education and parks to talent attraction and industrial development. St. Louis, meanwhile, offers a tougher test of whether large public investments can generate enough market demand to attract sustai",
+          "pubDate": "Sat, 19 Dec 2026 15:04:35 GMT"
         },
         {
-          "title": "Paul Dergarabedian on Box Office Outlook for “Dunesday”",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-18/paul-dergarabedian-on-box-office-outlook-for-dunesday-video",
-          "description": "Paul Dergarabedian, Rentrak’s Marketplace Trends Head, says the release of Dune: Part Three and Avengers: Doomsday could produce the biggest domestic movie-theater weekend ever. The films generated a combined $75 million in Thursday previews, according to Dergarabedian, topping the cited previous preview record. He speaks with Romaine Bostick on \"The Close.\" (Source: Bloomberg)",
-          "pubDate": "Fri, 18 Dec 2026 22:56:20 GMT"
+          "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
+          "description": "In early December, crypto stocks sank to the lowest level in years, Bitcoin gave up all of the gains it experienced after the 2024 election and Bitwise Asset Management Chief Investment Officer Matt Hougan’s phone wouldn’t stop ringing.",
+          "pubDate": "Sat, 19 Dec 2026 15:00:00 GMT"
         },
         {
-          "title": "Gopuff CEO on Partnership With Influencer IShowSpeed",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-18/gopuff-ceo-on-partnership-with-influencer-ishowspeed-video",
-          "description": "Gopuff Co-Founder and Co-CEO Yakir Gola discusses the company’s partnership with streamer IShowSpeed and sneaker brand Balun to launch a $60 shoe line in the U.S. through GoPuff’s app and website. GoPuff is the retailer of record, using its fulfillment centers, delivery network, technology and customer base to sell and deliver the shoes, with some orders arriving in as little as 10 minutes. Gola speaks with Romaine Bostick on \"The Close.\" (Source: Bloomberg)",
-          "pubDate": "Fri, 18 Dec 2026 22:50:14 GMT"
+          "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
+          "description": "Iraq is offering lucrative new contracts to lure US oil companies back to its vast crude fields, a move its leaders say will boost revenue and help fund pipelines to bypass the Strait of Hormuz. It could also raise tensions with OPEC.",
+          "pubDate": "Sat, 19 Dec 2026 14:56:56 GMT"
         },
         {
-          "title": "Closing Out 2026, Riding Out Volatility, ‘Cash-Maxxxing’",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-money-12-18-2026-video",
-          "description": "Bloomberg Money takes the pulse of your financial life, powered by the reporting of our global newsroom. Today's guests: Morgan Stanley Wealth Management CIO Lisa Shalett and Datatrek Research Co-Founder Nick Colas. (Source: Bloomberg)",
-          "pubDate": "Fri, 18 Dec 2026 22:37:50 GMT"
+          "title": "‘Avengers’ and ‘Dune’ Eye Box Office Records",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-19/-avengers-and-dune-eye-box-office-records-video",
+          "description": "Bloomberg’s Chris Palmeri joins Bloomberg This Weekend to discuss how the simultaneous releases of Avengers: Doomsday and Dune: Part Three could deliver a record box office weekend and help annual ticket sales surpass $10 billion for the first time since 2019. Speaking with hosts David Gura and Christina Ruffini, Palmeri examines how disappointing reviews could affect the future of Disney’s Marvel franchise, the competition for premium IMAX screens and Hollywood’s reliance on big-budget blockbus",
+          "pubDate": "Sat, 19 Dec 2026 14:17:35 GMT"
         },
         {
-          "title": "Goldman’s Top Analysts on Why They Expect Lower Inflation in 2027",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-top-analysts-on-why-they-expect-lower-inflation-in-2027",
-          "description": "On this episode of the Odd Lots podcast, Goldman Sachs Chief Economist Jan Hatzius and Chief US Equity Strategist Ben Snider join Joe Weisenthal and Tracy Alloway to share their forecast for 2027 and why they see a much lower inflation.  (Source: Bloomberg)",
-          "pubDate": "Fri, 18 Dec 2026 22:25:39 GMT"
+          "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
+          "description": "Wall Street will remember 2026 as the year the artificial intelligence trade cracked — at least temporarily.",
+          "pubDate": "Sat, 19 Dec 2026 14:00:00 GMT"
         },
         {
-          "title": "Magnolia Bakery's Recipe for Success",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-18/magnolia-bakery-s-recipe-for-success-video",
-          "description": "Magnolia Bakery CEO Nathan Louer discusses the company's franchise business model and growth strategy with Romaine Bostick on \"Bloomberg The Close.\" (Source: Bloomberg)",
-          "pubDate": "Fri, 18 Dec 2026 22:17:14 GMT"
+          "title": "Burnham Faces Questions Over Sweeping UK Reforms",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-19/burnham-faces-questions-over-sweeping-uk-reforms-video",
+          "description": "Bloomberg Daybreak Europe Anchor Caroline Hepker joins Bloomberg This Weekend to discuss UK Prime Minister Andy Burnham’s sweeping reform agenda, including plans to abolish the House of Lords, expand social housing and devolve more powers to local governments. Speaking with hosts David Gura and Christina Ruffini, Hepker examines King Charles III’s rare intervention, the political hurdles facing constitutional reform and questions over how Burnham intends to address Britain’s fiscal challenges. (",
+          "pubDate": "Sat, 19 Dec 2026 13:50:36 GMT"
         },
         {
-          "title": "Japan's Trillion Dollar Asset Manager: Masters in Business with Shawn Lytle",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-18/masters-in-business-with-shawn-lytle-video",
-          "description": "Barry speaks with Shawn Lytle, CEO of Nomura Asset Management International. They discuss his early career in sports management, leading Nomura's purchase of Macquarie, and steering the firm as it nears $1 trillion in assets under management, and how working abroad compares to the US. (Source: Bloomberg)",
-          "pubDate": "Fri, 18 Dec 2026 22:01:08 GMT"
+          "title": "Luigi Mangione Sentenced to 35 Years in Prison",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-19/luigi-mangione-sentenced-to-35-years-in-prison-video",
+          "description": "Bloomberg News Senior Reporter Miles Miller joins Bloomberg This Weekend to discuss Luigi Mangione’s federal prison sentence of more than 35 years, emotional testimony from UnitedHealthcare CEO Brian Thompson’s family and the upcoming state murder trial. Speaking with hosts David Gura and Christina Ruffini, Miller also examines New York City’s efforts to combat subway crime and the debate over police staffing and juvenile justice. (Source: Bloomberg)",
+          "pubDate": "Sat, 19 Dec 2026 13:28:53 GMT"
         },
         {
-          "title": "Anthropic Surges 13% to Record High as Wall Street Extends Three-Day Rally | Closing Bell",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-18/anthropic-surges-13-to-record-high-closing-bell-video",
-          "description": "Comprehensive cross-platform coverage of the U.S. market close on Bloomberg Television, Bloomberg Radio, and YouTube with Romaine Bostick, Alexis Christoforous, and Tim Stenovec. (Source: Bloomberg)",
-          "pubDate": "Fri, 18 Dec 2026 21:42:43 GMT"
+          "title": "Can Trump Sustain His Embrace of Xi?",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-19/can-trump-sustain-his-embrace-of-xi-video",
+          "description": "The G20 meetings in Miami offered a fresh look at the strains running through America’s relationships with traditional allies. Former Canadian Foreign Minister Chrystia Freeland and Centerview Partners Senior Counselor Richard Haass argue that questions over Ukraine, China, tariffs and defense are increasingly centered around US reliability. (Source: Bloomberg)",
+          "pubDate": "Sat, 19 Dec 2026 13:03:07 GMT"
         },
         {
-          "title": "US Stock Futures Dip as Micron Outlook Weighs on AI-Driven Rally",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
-          "description": "US equities rose for a third straight day, extending their dramatic rebound as fears over the sustainability of the artificial intelligence trade eased.",
-          "pubDate": "Fri, 18 Dec 2026 13:04:10 GMT"
+          "title": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
+          "description": "The International Monetary Fund increased funding available to the Democratic Republic of Congo by around $530 million, bringing its two lending programs to more than $3 billion as the nation battles an Ebola outbreak and an armed conflict in its mineral-rich east.",
+          "pubDate": "Sat, 19 Dec 2026 10:57:43 GMT"
         }
       ]
     },
@@ -477,64 +471,64 @@
       "itemCount": 10,
       "items": [
         {
-          "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-          "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-          "description": "&#x201c;I cannot get my head around spending.&#x201d;",
-          "pubDate": "Sat, 19 Dec 2026 00:15:00 GMT"
+          "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+          "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+          "description": "&#x201c;He currently rents and has $30,000 in debt, which isn&#x2019;t unusual for someone his age.&#x201d;",
+          "pubDate": "Sat, 19 Dec 2026 23:00:00 GMT"
         },
         {
           "title": "&#x2018;My wife thinks I&#x2019;d be foolish to give him money&#x2019;: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
           "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
           "description": "&#x201c;He&#x2019;s promised to pay me back in full by the end of March.&#x201d;",
-          "pubDate": "Fri, 18 Dec 2026 23:45:00 GMT"
+          "pubDate": "Sat, 19 Dec 2026 22:00:00 GMT"
+        },
+        {
+          "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+          "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+          "description": "&#x201c;My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.&#x201d;",
+          "pubDate": "Sat, 19 Dec 2026 22:00:00 GMT"
         },
         {
           "title": "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
           "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-          "description": "&#x201c;I&#x2019;m referring to banks and other institutions being cyber attacked, not me being scammed personally.&#x201d;",
-          "pubDate": "Fri, 18 Dec 2026 23:32:00 GMT"
+          "description": "&#x201c;I&#x2019;m referring to banks and other institutions being cyber attacked.&#x201d;",
+          "pubDate": "Sat, 19 Dec 2026 21:30:00 GMT"
         },
         {
-          "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
-          "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
-          "description": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
-          "pubDate": "Fri, 18 Dec 2026 23:12:00 GMT"
+          "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+          "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+          "description": "&#x201c;I cannot get my head around spending.&#x201d;",
+          "pubDate": "Sat, 19 Dec 2026 20:15:00 GMT"
+        },
+        {
+          "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it&#x2019;s mine.",
+          "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+          "description": "&#x2018;I left the jewelry box at my father&#x2019;s house for personal reasons&#x2019;",
+          "pubDate": "Sat, 19 Dec 2026 20:00:00 GMT"
         },
         {
           "title": "Why cybersecurity stocks are a &#x2018;contra-AI trade&#x2019; built to win in almost any scenario, according to BofA",
           "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
           "description": "&#x201c;Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,&#x201d; an analyst says.",
-          "pubDate": "Fri, 18 Dec 2026 22:01:00 GMT"
+          "pubDate": "Sat, 19 Dec 2026 19:31:00 GMT"
         },
         {
-          "title": "How Nvidia&#x2019;s stock faded from the market&#x2019;s hottest AI trade to one of its biggest laggards",
-          "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
-          "description": "Nvidia&#x2019;s stock performance ranks second-to-last in a major chip index for the year.",
-          "pubDate": "Fri, 18 Dec 2026 21:47:00 GMT"
+          "title": "Wired headphones and digital cameras are topping wish lists again. Why the &#x2018;retro tech&#x2019; comeback is just beginning.",
+          "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+          "description": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here&#x2019;s why we&#x2019;re returning to retro devices and analog everything.",
+          "pubDate": "Sat, 19 Dec 2026 15:13:00 GMT"
         },
         {
-          "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
-          "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
-          "description": "One cannabis ETF finished down by 25% on Friday following the DEA judge&#x2019;s recommendation.",
-          "pubDate": "Fri, 18 Dec 2026 21:37:00 GMT"
+          "title": "&#x2018;I&#x2019;m so stressed&#x2019;: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who&#x2019;s right?",
+          "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+          "description": "&#x201c;She makes $40,000 a year, and I make close to $150,000.&#x201d;",
+          "pubDate": "Sat, 19 Dec 2026 15:00:00 GMT"
         },
         {
-          "title": "Perella Weinberg&#x2019;s stock plunge exposes Wall Street&#x2019;s increasing run-on-the-rainmaker risk",
-          "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
-          "description": "You&#x2019;ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
-          "pubDate": "Fri, 18 Dec 2026 20:47:00 GMT"
-        },
-        {
-          "title": "Warren Buffett&#x2019;s will is full of information &#x2014; but is it too much information?",
-          "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
-          "description": "When you&#x2019;re planning for yourself, you might choose a trust instead to protect your heirs.",
-          "pubDate": "Fri, 18 Dec 2026 18:37:00 GMT"
-        },
-        {
-          "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
-          "link": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
-          "description": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they&#x2019;re working out how to make money doing it.",
-          "pubDate": "Fri, 18 Dec 2026 18:25:00 GMT"
+          "title": "Buy-now-pay-later is a &#x2018;slippery slope&#x2019; for teens learning to use money",
+          "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+          "description": "How to prepare your kids for those pervasive consumer installment loans.",
+          "pubDate": "Sat, 19 Dec 2026 15:00:00 GMT"
         }
       ]
     },
@@ -675,124 +669,124 @@
       "itemCount": 20,
       "items": [
         {
-          "title": "奥乐齐称澳大利亚业务系统遭遇“安全事件”",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerwev8870054.shtml",
-          "description": " 在澳大利亚正遭遇一波网络攻击浪潮之际，奥乐齐（Aldi）澳大利亚分公司表示，一起“安全事件”影响了该连锁超市的部分应用程序与系统。",
-          "pubDate": "1797656928"
+          "title": "韩国政府将向中小企业发放创纪录的949亿韩元出口券",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkeufkp9698379.shtml",
+          "description": "韩国政府周日表示，明年将向中小企业提供创纪录的 949 亿韩元（约合 7000 万美元）财政援助，以支持其海外扩张。 韩国产业通商资源部与大韩贸易投资振兴公社（KOTRA）表示...",
+          "pubDate": "1797744562"
         },
         {
-          "title": "哈尔滨市政府主要负责人，今天被四部门约谈！人民日报：对濒死猪肉事件必须一查到底",
-          "link": "https://finance.sina.com.cn/china/2026-12-19/doc-inkerwcs0275358.shtml",
-          "description": "来源：华夏时报 12月19日，针对哈尔滨市濒死病猪非法屠宰销售事件，国务院食安办、公安部、农业农村部、市场监管总局约谈哈尔滨市人民政府主要负责人。",
-          "pubDate": "1797655980"
+          "title": "霍楚尔否决纽约禁止以AI取代记者的法案",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inketzcv8309227.shtml",
+          "description": "纽约州州长凯西·霍楚尔（民主党）否决了一项规范新闻媒体公司使用生成式AI、并禁止其以该技术取代人类记者的法案。 这项法案（S8451）原本将设立全美范围内针对新闻业人工...",
+          "pubDate": "1797741616"
         },
         {
-          "title": "美官员私下推动AI接管部分空中交通管制工作",
-          "link": "https://finance.sina.com.cn/world/2026-12-19/doc-inkerrvq5552135.shtml",
-          "description": " 媒体查阅到多名美国联邦航空局内部人员消息以及一份近期会议一手记录，报道称，该局局长正大力推动人工智能接手部分原本由空中交通管制员承担的工作。",
-          "pubDate": "1797651021"
+          "title": "霍楚尔否决针对纽约雇主的AI就业影响报告强制令",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inketzar9793474.shtml",
+          "description": " 纽约州州长凯西·霍楚尔（民主党）否决了一项法案，该法案原本要求纽约州企业每年向州劳工部报告使用AI工具对劳动力的影响。",
+          "pubDate": "1797740962"
         },
         {
-          "title": "机构：美国AI付费增长正在加速，但未来仍有很大空间",
-          "link": "https://finance.sina.com.cn/tech/2026-12-19/doc-inkerrvp0889766.shtml",
-          "description": "据机构a16z，数据显示，美国AI付费增长正在加速，但未来仍有很大空间。 渗透率持续提速 截至11月底，在PNC金融服务集团的抽样样本里，美国有6.1%的家庭为AI付费。",
-          "pubDate": "1797648318"
+          "title": "明年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
+          "link": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketzcv8299947.shtml",
+          "description": "人民财讯12月20日电，第18届中国经济年会（2026—2027）今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，2027年...",
+          "pubDate": "1797740520"
         },
         {
-          "title": "Anthropic将暂停下一代Opus大模型预训练工作",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerrvq5498430.shtml",
-          "description": " Anthropic将停止大语言模型预训练相关研发，涵盖数据、分词器、模型架构、优化器以及规模扩展等，先从下一代Opus模型着手。",
-          "pubDate": "1797645358"
+          "title": "韩文秀：要扎实有序化解地方政府债务风险",
+          "link": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketzcv8290936.shtml",
+          "description": "人民财讯12月20日电，第18届中国经济年会（2026—2027）今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，要有序化解存量风险...",
+          "pubDate": "1797739680"
         },
         {
-          "title": "《金融时报》年度人物：Anthropic阿莫代兄妹",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerrvq5494391.shtml",
-          "description": "在完成史上规模最大的IPO之后，Anthropic的联合创始人兄妹，正在定义人工智能的发展走向。 财富从来不是他们的初衷，即便他们已经借此收获了巨量财富。",
-          "pubDate": "1797644987"
+          "title": "朝聚眼科于12月18日斥资约69.67万港元回购30.8万股",
+          "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzea3661214.shtml",
+          "description": " 朝聚眼科（02219）发布公告，于2026年12月18日该公司斥资约69.67万港元回购30.8万股，回购价格为每股2.245至2.295港元。",
+          "pubDate": "1797737845"
         },
         {
-          "title": "特朗普政府绕过国会 向以色列推进近70亿美元军售",
-          "link": "https://finance.sina.com.cn/world/2026-12-19/doc-inkermpr0963884.shtml",
-          "description": "特朗普政府周五采取行动，不顾国会民主党高层的反对，推进向以色列出售近70亿美元进攻性武器。在议员即将放假离开华盛顿的几天前...",
-          "pubDate": "1797643115"
+          "title": "药师帮于12月18日斥资约356.84万港元回购114.46万股",
+          "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzcy9120482.shtml",
+          "description": "药师帮（09885）发布公告，于2026年12月18日斥资约356.84万港元回购114.46万股，每股回购价格为3.075至3.135港元。",
+          "pubDate": "1797737809"
         },
         {
-          "title": "江淮汽车将召回尊界V800等车型",
-          "link": "https://finance.sina.com.cn/china/2026-12-19/doc-inkermpr0967462.shtml",
-          "description": "今天（19日），工业和信息化部、中央网信办、市场监管总局联合成立的调查组公布了“尊界V800事件”的调查结果。 经调查，尊界V800制动踏板总成支架断裂发生于销轴（用于连接...",
-          "pubDate": "1797643077"
+          "title": "龙光集团完成发行4.57亿股新股份",
+          "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzcy9120087.shtml",
+          "description": " 龙光集团（03380）发布公告，于2026年12月18日按日期为2026年12月14日的认购协议根据一般授权配发及发行4.57亿股新股份。",
+          "pubDate": "1797737769"
         },
         {
-          "title": "全球基金押注“新印度” 寻找AI之外的增长机会",
-          "link": "https://finance.sina.com.cn/world/2026-12-19/doc-inkermps5605406.shtml",
-          "description": " 多年来，全球投资者通过软件出口商、银行以及必需消费品企业布局印度增长红利。如今，另一批公司在其投资组合中愈发重要。",
-          "pubDate": "1797642895"
+          "title": "泡泡玛特于12月18日斥资3994.3万港元回购29万股",
+          "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzar9754222.shtml",
+          "description": "泡泡玛特（09992）发布公告，于2026年12月18日斥资3994.3万港元回购29万股，每股回购价格为136.6至140港元。",
+          "pubDate": "1797737725"
         },
         {
-          "title": "“尊界V800事件”调查结果发布 总台记者独家采访检验机构",
-          "link": "https://finance.sina.com.cn/china/2026-12-19/doc-inkermqu8922341.shtml",
-          "description": "日前，国内某平台发布视频，三台尊界V800在每小时100公里到0紧急制动测试中，出现制动踏板支架断裂，迅速引发广泛关注。今天，工业和信息化部、中央网信办...",
-          "pubDate": "1797642520"
+          "title": "华健未来-B于12月18日斥资约15.87万港元回购6500股",
+          "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzcv8268433.shtml",
+          "description": "华健未来-B（06132）发布公告，于2026年12月18日斥资约15.87万港元回购6500股，每股回购价格为24.2至25.24港元。",
+          "pubDate": "1797737683"
         },
         {
-          "title": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布",
-          "link": "https://finance.sina.com.cn/china/2026-12-19/doc-inkermqu8912393.shtml",
-          "description": " 新华社北京12月19日电 工业和信息化部、中央网信办、市场监管总局联合调查组19日通报关于尊界V800汽车制动踏板总成支架断裂问题调查情况。",
-          "pubDate": "1797641943"
+          "title": "海王英特龙委任容诚香港为新任核数师",
+          "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzar9753306.shtml",
+          "description": "海王英特龙（08329）发布公告，致同香港已辞任本公司核数师，自2026年12月18日起生效（辞任）。 经审核委员会建议，董事会已决议委任容诚（香港）会计师事务所有限公司（容...",
+          "pubDate": "1797737638"
         },
         {
-          "title": "视频丨“尊界V800事件”调查结果公布 结构强度设计问题导致断裂",
-          "link": "https://finance.sina.com.cn/china/2026-12-19/doc-inkermqu8922803.shtml",
-          "description": "今天，三部门公布了“尊界V800事件”的联合调查结果。 先说结论：制动踏板支架断裂的原因是“结构强度设计”存在问题；制造工艺没有问题...",
-          "pubDate": "1797641939"
+          "title": "创科实业于12月18日斥资约2542.55万港元回购19万股",
+          "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzcy9117439.shtml",
+          "description": "创科实业（00669）发布公告，于2026年12月18日斥资约2542.55万港元回购19万股，每股回购价格为132.1至134.5港元。",
+          "pubDate": "1797737475"
         },
         {
-          "title": "三部门联合调查组发布“尊界V800事件”调查结果",
-          "link": "https://finance.sina.com.cn/china/2026-12-19/doc-inkermps5600961.shtml",
-          "description": "今天，工业和信息化部、中央网信办、市场监管总局联合成立的调查组公布了“尊界V800事件”的调查结果。 调查组赴涉事企业开展现场核查...",
-          "pubDate": "1797641938"
+          "title": "香港电讯-SS授出61.973万个股份合订单位奖励",
+          "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzcy9117149.shtml",
+          "description": "香港电讯-SS（06823）发布公告，于2026年12月18日，香港电讯有限公司（本公司）根据于2024年5月30日采纳的香港电讯信托与香港电讯有限公司2024年股份合订单位奖励计划（202...",
+          "pubDate": "1797737440"
         },
         {
-          "title": "八国外长发表联合声明，伊朗回应→",
-          "link": "https://finance.sina.com.cn/world/2026-12-19/doc-inkermpr0937986.shtml",
-          "description": "八国外长发表联合声明 呼吁防止海湾地区局势进一步升级 当地时间12月18日，埃及、巴基斯坦、沙特阿拉伯、土耳其、法国、德国、意大利和英国八国外长在德国柏林举行会议并就...",
-          "pubDate": "1797640942"
+          "title": "恒瑞医药于12月18日斥资约1211.97万元回购26.66万股A股",
+          "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzea3657698.shtml",
+          "description": "恒瑞医药（01276）发布公告，于2026年12月18日斥资约1211.97万元回购26.66万股A股，每股回购价格为45.3至45.54元。",
+          "pubDate": "1797737384"
         },
         {
-          "title": "亚马逊拟投资Vistra宾州核电项目",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpr0923743.shtml",
-          "description": " 亚马逊计划投资项目，在Vistra位于宾夕法尼亚州的核电站新建十余座新一代小型反应堆，以此支撑自身AI业务扩张的用电需求。",
-          "pubDate": "1797640622"
+          "title": "中国旭阳集团于12月18日斥资约126.18万港元回购95万股",
+          "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzcv8265775.shtml",
+          "description": " 中国旭阳集团（01907）发布公告，于2026年12月18日该公司斥资约126.18万港元回购95万股，回购价格为每股1.305至1.34港元。",
+          "pubDate": "1797737344"
         },
         {
-          "title": "转型不及预期 耐克计划冻结招聘、差旅管控",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpw0316338.shtml",
-          "description": "在销售颓势料将延续的背景下，耐克开始收紧开支。 耐克首席财务官戴夫·登顿在周四的全员大会上表示，在5月结束的本财年下半年，公司计划冻结招聘，同时缩减差旅。",
-          "pubDate": "1797640189"
+          "title": "中国飞机租赁附属拟出售一架空客A320-251N飞机",
+          "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzea3657091.shtml",
+          "description": "中国飞机租赁（01848）发布公告，于2026年12月18日（交易时段后），卖方（本公司的一家全资附属特殊目的实体）与买方天津津泽租赁有限公司订立《飞机买卖协议》，据此...",
+          "pubDate": "1797737299"
         },
         {
-          "title": "黄仁勋之女黄敏珊缓和行事风格 助力重塑父亲声誉",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpw0290224.shtml",
-          "description": "12月初在华盛顿举办的GTC大会上，黄仁勋并不是唯一一位高调亮相的英伟达高管。 在黄仁勋临时现身一场专题讨论会之后，他的女儿黄敏珊带领一行人穿行展会现场。",
-          "pubDate": "1797638751"
+          "title": "中国中冶于12月18日斥资154.86万港元回购120万股",
+          "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzea3656727.shtml",
+          "description": "中国中冶（01618）发布公告，于2026年12月18日该公司斥资154.86万港元回购120万股，回购价格为每股1.285至1.3港元；斥资约1997.9万元人民币回购788.93万股A股...",
+          "pubDate": "1797737248"
         },
         {
-          "title": "赛诺菲投资的生物科技公司Diagonal Therapeutics递交美国IPO申请",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpr0881945.shtml",
-          "description": " 由赛诺菲支持的生物科技企业 Diagonal Therapeutics 提交美国首次公开发行申请，这家药企有望成为新年首批上市企业之一。",
-          "pubDate": "1797638311"
+          "title": "粤港湾智算于12月18日斥资约293.53万港元回购31.1万股",
+          "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzea3656484.shtml",
+          "description": " 粤港湾智算（01396）发布公告，于2026年12月18日该公司斥资约293.53万港元回购31.1万股，回购价格为每股9.35至9.55港元。",
+          "pubDate": "1797737204"
         },
         {
-          "title": "AI推高芯片成本 Stellantis计划上调美国车型售价",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermps5526135.shtml",
-          "description": "Stellantis计划在明年上调美国全部车型售价，人工智能与汽车领域对存储芯片的需求抬升了这家吉普品牌车企的成本。 知情人士透露，调价将于1月启动，涨幅至少2%...",
-          "pubDate": "1797636935"
+          "title": "彩客新能源于12月18日斥资约47.69万港元回购50.5万股",
+          "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzcv8264595.shtml",
+          "description": "彩客新能源（01986）发布公告，于2026年12月18日斥资约47.69万港元回购50.5万股，每股回购价格为0.92至0.95港元。",
+          "pubDate": "1797737165"
         },
         {
-          "title": "甲骨文与OpenAI合作数据中心配套天然气管道延期三个月",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermpr0868213.shtml",
-          "description": "甲骨文为OpenAI在新墨西哥州建设大型数据中心，其配套天然气管道项目再度推迟三个月。 管道开发商Energy Transfer LP周五提交文件显示...",
-          "pubDate": "1797636793"
+          "title": "智汇矿业于12月18日耗资143.12万港元回购7.4万股",
+          "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-20/doc-inketzcv8264282.shtml",
+          "description": "智汇矿业（02546）公布，2026年12月18日耗资143.12万港元回购7.4万股股份。",
+          "pubDate": "1797737123"
         }
       ]
     },
