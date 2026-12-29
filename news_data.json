@@ -1,5 +1,5 @@
 {
-  "fetchTime": "2026-12-28T07:52:12.600202",
+  "fetchTime": "2026-12-29T07:57:58.512654",
   "sources": [
     {
       "name": "Reuters Business",
@@ -18,16 +18,16 @@
       "itemCount": 20,
       "items": [
         {
-          "title": "You don't need a receipt - your rights to return Christmas presents",
+          "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
           "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
           "description": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-          "pubDate": "Mon, 28 Dec 2026 00:45:30 GMT"
+          "pubDate": "Mon, 28 Dec 2026 09:25:52 GMT"
         },
         {
           "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
           "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
           "description": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-          "pubDate": "Mon, 28 Dec 2026 07:07:03 GMT"
+          "pubDate": "Mon, 28 Dec 2026 08:29:23 GMT"
         },
         {
           "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -147,22 +147,52 @@
       "itemCount": 20,
       "items": [
         {
-          "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-          "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-          "description": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
-          "pubDate": "Mon, 28 Dec 2026 07:49:31 GMT"
+          "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+          "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+          "description": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+          "pubDate": "Tue, 29 Dec 2026 02:47:37 GMT"
+        },
+        {
+          "title": "Trump says U.S. has &apos;total control&apos; of Hormuz as Iran questions Washington&apos;s commitment to talks",
+          "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+          "description": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+          "pubDate": "Tue, 29 Dec 2026 05:17:31 GMT"
+        },
+        {
+          "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+          "link": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+          "description": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
+          "pubDate": "Tue, 29 Dec 2026 06:20:47 GMT"
+        },
+        {
+          "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+          "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+          "description": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
+          "pubDate": "Tue, 29 Dec 2026 04:42:42 GMT"
+        },
+        {
+          "title": "The Iran war tested crypto. Here&apos;s how Dubai and bitcoin fared",
+          "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+          "description": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+          "pubDate": "Tue, 29 Dec 2026 03:44:43 GMT"
+        },
+        {
+          "title": "The housing market is still struggling, but prices keep rising. Here&apos;s why",
+          "link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+          "description": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
+          "pubDate": "Mon, 28 Dec 2026 19:56:55 GMT"
         },
         {
           "title": "The Federal Reserve is the &apos;most dangerous enemy&apos; of the U.S., Trump says, calling for lower rates",
           "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
           "description": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
-          "pubDate": "Mon, 28 Dec 2026 02:29:02 GMT"
+          "pubDate": "Mon, 28 Dec 2026 14:33:25 GMT"
         },
         {
-          "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-          "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-          "description": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
-          "pubDate": "Mon, 28 Dec 2026 04:04:59 GMT"
+          "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+          "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+          "description": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
+          "pubDate": "Mon, 28 Dec 2026 22:02:35 GMT"
         },
         {
           "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
@@ -171,16 +201,58 @@
           "pubDate": "Mon, 28 Dec 2026 06:00:01 GMT"
         },
         {
-          "title": "Trump says he will let export-control bill become law without his signature",
-          "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-          "description": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
-          "pubDate": "Sun, 27 Dec 2026 22:58:31 GMT"
+          "title": "China&apos;s lookalike cars are forcing Western automakers into a fight on two fronts",
+          "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+          "description": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
+          "pubDate": "Sun, 27 Dec 2026 06:00:01 GMT"
         },
         {
-          "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-          "link": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
-          "description": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
-          "pubDate": "Sun, 27 Dec 2026 22:45:36 GMT"
+          "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+          "link": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+          "description": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
+          "pubDate": "Mon, 28 Dec 2026 19:49:20 GMT"
+        },
+        {
+          "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+          "link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+          "description": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
+          "pubDate": "Mon, 28 Dec 2026 13:00:41 GMT"
+        },
+        {
+          "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+          "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+          "description": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+          "pubDate": "Mon, 28 Dec 2026 17:16:45 GMT"
+        },
+        {
+          "title": "Nvidia may be a coiled spring. Here&apos;s how Mike Khouw is trading it",
+          "link": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+          "description": "Nvidia could be the surprise 'contrarian' pick of 2027",
+          "pubDate": "Mon, 28 Dec 2026 16:59:21 GMT"
+        },
+        {
+          "title": "Trump says he will let export control bill become law without his signature",
+          "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+          "description": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+          "pubDate": "Mon, 28 Dec 2026 14:21:13 GMT"
+        },
+        {
+          "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+          "link": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+          "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+          "pubDate": "Mon, 28 Dec 2026 20:02:19 GMT"
+        },
+        {
+          "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+          "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+          "description": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+          "pubDate": "Mon, 28 Dec 2026 17:31:11 GMT"
+        },
+        {
+          "title": "Here&apos;s when it may make sense to reduce your 401(k) contributions",
+          "link": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
+          "description": "While saving as much as you can for retirement is important, there are times when it might be wise to direct some of that money toward other financial goals.",
+          "pubDate": "Mon, 28 Dec 2026 15:15:10 GMT"
         },
         {
           "title": "Iran&apos;s nuclear activities are &apos;stronger than before,&apos; atomic energy chief says",
@@ -189,82 +261,10 @@
           "pubDate": "Sun, 27 Dec 2026 13:42:06 GMT"
         },
         {
-          "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
-          "link": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
-          "description": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
-          "pubDate": "Mon, 28 Dec 2026 01:54:58 GMT"
-        },
-        {
-          "title": "China&apos;s lookalike cars are forcing Western automakers into a fight on two fronts",
-          "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
-          "description": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
-          "pubDate": "Sun, 27 Dec 2026 06:00:01 GMT"
-        },
-        {
-          "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
-          "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
-          "description": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
-          "pubDate": "Tue, 22 Dec 2026 23:45:21 GMT"
-        },
-        {
-          "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-          "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-          "description": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
-          "pubDate": "Sat, 26 Dec 2026 21:04:40 GMT"
-        },
-        {
-          "title": "Buffett&apos;s children remain in control at Berkshire... for now",
-          "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-          "description": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
-          "pubDate": "Sat, 26 Dec 2026 13:52:10 GMT"
-        },
-        {
-          "title": "Japan’s megabanks are betting billions on India’s credit boom",
-          "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-          "description": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
-          "pubDate": "Mon, 28 Dec 2026 02:01:54 GMT"
-        },
-        {
-          "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-          "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-          "description": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
-          "pubDate": "Sat, 26 Dec 2026 06:00:01 GMT"
-        },
-        {
-          "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
-          "link": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
-          "description": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
-          "pubDate": "Wed, 23 Dec 2026 13:15:02 GMT"
-        },
-        {
-          "title": "2 big things we&apos;re watching in the stock market in the week ahead",
-          "link": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-          "description": "The Federal Reserve's December meeting minutes are the main event.",
-          "pubDate": "Sun, 27 Dec 2026 22:30:10 GMT"
-        },
-        {
-          "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-          "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-          "description": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
-          "pubDate": "Fri, 25 Dec 2026 00:22:25 GMT"
-        },
-        {
-          "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
-          "link": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
-          "description": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
-          "pubDate": "Thu, 24 Dec 2026 13:15:01 GMT"
-        },
-        {
-          "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
-          "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-          "description": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
-          "pubDate": "Mon, 28 Dec 2026 03:51:54 GMT"
-        },
-        {
-          "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-          "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-          "description": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
-          "pubDate": "Thu, 24 Dec 2026 14:18:35 GMT"
+          "title": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
+          "link": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html",
+          "description": "The spread of measles in the U.S. threatens business and the economy in addition to public health, Jay Timmons and Jerome Adams write.",
+          "pubDate": "Mon, 28 Dec 2026 11:00:01 GMT"
         }
       ]
     },
@@ -273,61 +273,73 @@
       "category": "Finance",
       "region": "international",
       "url": "https://www.ft.com/rss/home",
-      "itemCount": 9,
+      "itemCount": 11,
       "items": [
         {
-          "title": "Trump says US has launched ‘precision strike’ on Cuba",
-          "link": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
-          "description": "Attack targeted drone and missile programme following days of military build-up",
-          "pubDate": "Mon, 28 Dec 2026 07:17:41 GMT"
+          "title": "Trump set for showdown with Congress over Cuba strikes",
+          "link": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
+          "description": "Democrats promise motion to curtail military force, setting up clash over president’s powers",
+          "pubDate": "Tue, 29 Dec 2026 00:52:44 GMT"
         },
         {
-          "title": "The silent epidemic unleashed by heat",
-          "link": "https://www.ft.com/content/5266486a-b26c-4ea6-8478-fa89359d4866?syn-25a6b1a6=1",
-          "description": "With 2027 set to be the hottest year on record, scientists are beginning to grasp the toll on the body",
-          "pubDate": "Mon, 28 Dec 2026 05:00:12 GMT"
+          "title": "US gives Cuba a ‘short’ window to negotiate after strikes",
+          "link": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
+          "description": "President declines to set out demands but threatens further military action if Havana resists talks",
+          "pubDate": "Mon, 28 Dec 2026 18:48:58 GMT"
         },
         {
-          "title": "America the unexceptional",
-          "link": "https://www.ft.com/content/6015468c-ddd6-43ee-bc3d-a8e295a094fa?syn-25a6b1a6=1",
-          "description": "The things that made the country unique are slowly but surely changing",
-          "pubDate": "Mon, 28 Dec 2026 05:00:12 GMT"
+          "title": "How Trump’s Cuba campaign unfolded",
+          "link": "https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1",
+          "description": "President has had communist island in his sights since US forces captured Venezuela’s Maduro in January",
+          "pubDate": "Mon, 28 Dec 2026 21:35:27 GMT"
         },
         {
-          "title": "Why sleep is a leadership superpower",
-          "link": "https://www.ft.com/content/5fde4b2c-3ccf-4a11-9dc5-293219dd1b50?syn-25a6b1a6=1",
-          "description": "Expensive coaching and courses often overlook the simplest way to boost health and judgment: more rest",
-          "pubDate": "Mon, 28 Dec 2026 04:00:01 GMT"
+          "title": "Who really is in charge in Cuba?",
+          "link": "https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1",
+          "description": "Communist regime’s complex power structure has hampered negotiations with the US",
+          "pubDate": "Tue, 29 Dec 2026 02:22:58 GMT"
         },
         {
-          "title": "China puts brakes on infrastructure spending splurge",
-          "link": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
-          "description": "Slowdown in investment comes as world’s second-largest economy relies heavily on exports for growth",
-          "pubDate": "Mon, 28 Dec 2026 05:00:02 GMT"
+          "title": "The Cuban drones that the US claimed were a threat",
+          "link": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1",
+          "description": "Washington says Havana’s programme posed a threat to national security, but experts suggest the units’ capabilities were limited",
+          "pubDate": "Mon, 28 Dec 2026 15:46:07 GMT"
         },
         {
-          "title": "Trump won’t sign China export controls bill but says it will become law",
-          "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
-          "description": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
-          "pubDate": "Sun, 27 Dec 2026 23:35:47 GMT"
+          "title": "Trump’s Cuban fireworks are a gamble",
+          "link": "https://www.ft.com/content/320edbf6-935d-4817-ae8b-ada666cb03d5?syn-25a6b1a6=1",
+          "description": "Will the leadership in Havana retaliate or dig in?",
+          "pubDate": "Mon, 28 Dec 2026 12:39:45 GMT"
         },
         {
-          "title": "Singapore charges Megaspeed over Nvidia chip transfers",
-          "link": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
-          "description": "Indictment marks first criminal action against cloud computing group suspected of aiding smuggling to China",
-          "pubDate": "Mon, 28 Dec 2026 05:54:20 GMT"
+          "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
+          "link": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
+          "description": "CSI 300 index on track for its biggest annual slide since the pandemic",
+          "pubDate": "Tue, 29 Dec 2026 01:00:01 GMT"
         },
         {
-          "title": "Ericsson boss urges consolidation in face of threat from Musk’s Starlink",
-          "link": "https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a",
-          "description": "Per Narvinger says European telecoms groups should merge to compete with larger rivals",
-          "pubDate": "Mon, 28 Dec 2026 05:00:02 GMT"
+          "title": "European IPOs buck global trend to shrink in 2026",
+          "link": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
+          "description": "Many candidates shifted plans due to volatile geopolitics and turmoil in key sectors such as software and defence",
+          "pubDate": "Tue, 29 Dec 2026 05:00:12 GMT"
         },
         {
-          "title": "Bangladesh’s Sheikh Hasina arrives at Indian border in attempted return",
-          "link": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1",
-          "description": "Former prime minister has vowed to go back despite having been sentenced to death in absentia",
-          "pubDate": "Mon, 28 Dec 2026 06:37:16 GMT"
+          "title": "Putin admits Russian missile strayed into Finnish airspace",
+          "link": "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1",
+          "description": "Projectile supposedly bound for Ukraine entered deep into Finland and Nato territory on December 23",
+          "pubDate": "Mon, 28 Dec 2026 17:37:09 GMT"
+        },
+        {
+          "title": "Gibraltar’s new leader refuses to negotiate sovereignty with Spain",
+          "link": "https://www.ft.com/content/d321217d-99f2-4c7c-a071-36e114930b6c?syn-25a6b1a6=1",
+          "description": "The Rock’s British status is a visceral issue for many on the Spanish right",
+          "pubDate": "Tue, 29 Dec 2026 05:00:12 GMT"
+        },
+        {
+          "title": "The ‘Netanyahu Intifada’",
+          "link": "https://www.ft.com/content/7215d45b-7f17-4ace-9317-7b24581d9b2d",
+          "description": "Gadi Eisenkot’s new Israeli government is facing a domestic crisis spurred on by former premier Benjamin Netanyahu",
+          "pubDate": "Tue, 29 Dec 2026 05:00:21 GMT"
         }
       ]
     },
@@ -339,124 +351,124 @@
       "itemCount": 20,
       "items": [
         {
-          "title": "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
-          "description": "US equity futures declined and the dollar gained after the US launched a “precision strike” against Cuba, ratcheting up geo-political tensions at the start of the year’s last trading week.",
-          "pubDate": "Sun, 27 Dec 2026 22:04:48 GMT"
+          "title": "Gold Rises on Weaker Dollar as Traders Look Past Cuba Strikes",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
+          "description": "Gold rose as the dollar slipped, with traders expecting limited near-term repercussions from US military strikes on Cuba.",
+          "pubDate": "Tue, 29 Dec 2026 00:07:45 GMT"
         },
         {
-          "title": "Yen Slides to Weakest Since July in Thin Holiday Trading",
+          "title": "Stocks Advance as Tech Leads, Treasuries Decline: Markets Wrap",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
+          "description": "Asian equities rose along with Nasdaq futures as investors looked past concerns over US chip-export restrictions and geopolitical tensions surrounding the airstrikes on Cuba. Treasuries declined.",
+          "pubDate": "Mon, 28 Dec 2026 22:17:00 GMT"
+        },
+        {
+          "title": "Trump’s Cuba Strikes Test US Primacy",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-29/trump-s-cuba-strikes-test-us-primacy-video",
+          "description": "President Donald Trump launched predawn airstrikes against a Cuban naval shipyard on Monday and threatened further attacks if talks with Havana stall, even as defense experts questioned his claim that the island’s fledgling drone program posed a serious danger to the US. (Source: Bloomberg)",
+          "pubDate": "Tue, 29 Dec 2026 06:48:51 GMT"
+        },
+        {
+          "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-29/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria",
+          "description": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.",
+          "pubDate": "Tue, 29 Dec 2026 06:47:40 GMT"
+        },
+        {
+          "title": "Tata Trusts Face Jan. 15 Deadline to Sort Internal Disputes",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-28/tata-trusts-face-jan-15-deadline-to-resolve-internal-disputes",
+          "description": "Tata Trusts face a Jan. 15 deadline from a state regulator to resolve a bitter internal power struggle, people familiar with the matter said, escalating pressure on the philanthropic institutions at the top of the $185 billion conglomerate.",
+          "pubDate": "Mon, 28 Dec 2026 15:06:59 GMT"
+        },
+        {
+          "title": "Saudi Prince Alwaleed’s Firm Sells $2 Billion of Global Stocks",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks",
+          "description": "Saudi Prince Alwaleed bin Talal’s Kingdom Holding Co. sold part of its stakes in more than ten of its international investments for about $2 billion as it continues to reshape its portfolio.",
+          "pubDate": "Tue, 29 Dec 2026 05:24:21 GMT"
+        },
+        {
+          "title": "Latest Oil Market News and Analysis for Dec. 29",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29",
+          "description": "Oil gained as attacks against shipping in the Middle East highlighted risks to supplies, with diplomacy between the US and Iran at an impasse following 10 months of war that’s rocked the global market.",
+          "pubDate": "Mon, 28 Dec 2026 23:08:52 GMT"
+        },
+        {
+          "title": "China Property Tycoon’s Tax Bill Is Worth More Than Her Company",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-29/china-property-tycoon-s-tax-bill-is-worth-more-than-her-company",
+          "description": "Zhang Xin rose to prominence as the co-founder of Soho China Ltd. before setting her sights on Manhattan real estate. Now she’s confronting a tax bill that eclipses what she still owns in the Chinese developer.",
+          "pubDate": "Tue, 29 Dec 2026 04:48:13 GMT"
+        },
+        {
+          "title": "China States Opposition to US Strikes on Cuba",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-29/china-states-opposition-to-us-strikes-on-cuba-video",
+          "description": "Global leaders have condemned US airstrikes on Cuba with governments from China to Brazil calling for an immediate end to military action. China called the US move a violation of international law. (Source: Bloomberg)",
+          "pubDate": "Tue, 29 Dec 2026 04:32:57 GMT"
+        },
+        {
+          "title": "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
+          "description": "Treasuries declined across the curve as the US attack on Cuba added to concerns over America’s fiscal health and inflation.",
+          "pubDate": "Tue, 29 Dec 2026 03:58:23 GMT"
+        },
+        {
+          "title": "India Boosts Duty-Free Sugar Imports After Global Prices Slump",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-29/india-boosts-duty-free-sugar-imports-after-global-prices-slump",
+          "description": "Indian sugar millers and refiners are increasingly turning to imports after a drop in global prices, as concerns mount over the outlook for the domestic crop.",
+          "pubDate": "Tue, 29 Dec 2026 03:29:04 GMT"
+        },
+        {
+          "title": "Soybeans Edge up on Strong US Exports and Brazil Weather Woes",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-edge-up-on-strong-us-exports-and-brazil-weather-woes",
+          "description": "Soybeans edged higher in Chicago, as strong US export inspections and unstable weather in top competitor Brazil supported prices.",
+          "pubDate": "Tue, 29 Dec 2026 03:19:56 GMT"
+        },
+        {
+          "title": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh",
+          "description": "Aluminum slumped alongside other industrial metals as trading resumed in London after the Christmas break, with US military strikes on Cuba adding to investor caution.",
+          "pubDate": "Tue, 29 Dec 2026 02:46:48 GMT"
+        },
+        {
+          "title": "Hong Kong’s MTR Seeks $2.2 Billion in Debut Panda Bond Offering",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
+          "description": "Hong Kong railway operator MTR Corp. is considering seeking about 15 billion yuan ($2.2 billion) in what would be its first sale of panda bonds, according to people familiar with the matter, joining a growing list of offshore borrowers tapping China’s debt market for cheaper funding.",
+          "pubDate": "Tue, 29 Dec 2026 02:37:28 GMT"
+        },
+        {
+          "title": "Nifty Likely to be Sideways Till March, Emkay Says",
+          "link": "https://www.bloomberg.com/news/newsletters/2026-12-29/nifty-likely-to-be-sideways-till-march-emkay-says",
+          "description": "Renewed weakness in the rupee could add to the pressure.",
+          "pubDate": "Tue, 29 Dec 2026 02:32:37 GMT"
+        },
+        {
+          "title": "Cuban President Warns of Being Dragged Into War",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-29/cuban-president-warns-of-being-dragged-into-war-video",
+          "description": "President Trump in a news conference has threatened further action if Havana responded militarily to the US airstrikes, which targeted what the administration said were drone and weapons facilities. Cuban President Miguel Díaz-Canel has called the attack “unjustified,” and denied American assertions of ongoing talks. He accused Washington politicians of trying to drag Cuba into a war.   (Source: Bloomberg)",
+          "pubDate": "Tue, 29 Dec 2026 02:19:31 GMT"
+        },
+        {
+          "title": "Strategists Downplay Intervention Threat Despite Yen Weakness",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness",
+          "description": "Japanese authorities will likely wait for the yen to weaken further before stepping in to support it, according to strategists, even after Monday’s slide brought the currency close to levels that prompted intervention by Japan and the US over the summer.",
+          "pubDate": "Tue, 29 Dec 2026 02:14:44 GMT"
+        },
+        {
+          "title": "Trump Says “We’re Not Finished” After US Strikes",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-28/trump-says-we-re-not-finished-after-us-strikes-video",
+          "description": "President Donald Trump launched airstrikes against Cuba on Monday and threatened further military action if talks with Havana fail to yield results, marking a major escalation in the administration’s push to weaken — and potentially topple — the country’s Communist government. Kate Sullivan has more. (Source: Bloomberg)",
+          "pubDate": "Mon, 28 Dec 2026 21:40:11 GMT"
+        },
+        {
+          "title": "Yen Falls as US Airstrikes Against Cuba Fuel Dollar Rally",
           "link": "https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading",
-          "description": "The yen slid to its weakest level since July, when Japanese and US authorities stepped in to support the currency, as thin year-end liquidity exacerbated moves in the foreign-exchange market and investors stayed on alert for official intervention.",
+          "description": "The yen slid to its weakest level since July on Monday, as US airstrikes against Cuba sparked a rush into the dollar.",
           "pubDate": "Mon, 28 Dec 2026 07:02:37 GMT"
         },
         {
-          "title": "Asia Refiners in Talks to Bolster Oil-Supply Deals as 2027 Looms",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-28/asia-refiners-oil-supply-deals-2027-wti-brent-crude",
-          "description": "Some Asian refiners are seeking better protections in term-supply deals with Middle Eastern producers for 2027 after the US-Iran war roiled the market, as talks continue in the final days before year-end.",
-          "pubDate": "Mon, 28 Dec 2026 05:36:29 GMT"
-        },
-        {
-          "title": "Latest Oil Market News and Analysis for Dec. 28",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
-          "description": "Oil steadied, erasing an early drop, as tanker attacks continued in the Persian Gulf region and tensions rose across the wider Middle East.",
-          "pubDate": "Sun, 27 Dec 2026 23:05:58 GMT"
-        },
-        {
-          "title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
-          "description": "One of the longest winning streaks in global equities needs a late rescue to survive, as Indian equities falter in their push to wipe out annual losses.",
-          "pubDate": "Mon, 28 Dec 2026 01:30:00 GMT"
-        },
-        {
-          "title": "Gold Declines With Equities as Chip Concerns Dampen Sentiment",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
-          "description": "Gold fell at the start of a holiday-shortened week, tracking a retreat in equities prompted by concerns over a potential new round of trade hostilities between the US and China.",
-          "pubDate": "Mon, 28 Dec 2026 00:06:55 GMT"
-        },
-        {
-          "title": "Japan’s Education Minister Quits Over Fundraising Scandal",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi",
-          "description": "Japan’s education minister resigned as Prime Minister Sanae Takaichi sought to deflect further fallout from a scandal over his fundraising parties, which had delayed her legislative agenda.",
-          "pubDate": "Mon, 28 Dec 2026 00:41:46 GMT"
-        },
-        {
-          "title": "Megaspeed Has Until February on Criminal Charges",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-has-until-february-on-criminal-charges-video",
-          "description": "Singapore brought criminal charges against Megaspeed and granted the company’s request for an eight-week extension before the next court hearing. Avril Hong reports. (Source: Bloomberg)",
-          "pubDate": "Mon, 28 Dec 2026 04:16:21 GMT"
-        },
-        {
-          "title": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video",
-          "description": "Donald Trump signaled he’ll allow legislation that restricts China’s ability to access artificial intelligence chips to become law but won’t sign it, as it’s ‘hostile and insulting’ to China. Bloomberg’s Avril Hong reports. (Source: Bloomberg)",
-          "pubDate": "Mon, 28 Dec 2026 02:45:57 GMT"
-        },
-        {
-          "title": "India Nifty Seeks to Defy History for 11th Straight Year of Gains",
-          "link": "https://www.bloomberg.com/news/newsletters/2026-12-28/india-nifty-seeks-to-defy-history-for-11th-straight-year-of-gains",
-          "description": "The gauge has shed more than 3% in December, undoing some of the gains from its stellar November rally.",
-          "pubDate": "Mon, 28 Dec 2026 02:43:06 GMT"
-        },
-        {
-          "title": "Japan’s SBI Leapfrogs Wall Street Giants to No. 2 Spot in IPOs",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos",
-          "description": "A relatively minor player in the Japan equity deals space is set to become the nation’s second-biggest underwriter of initial public offerings for 2026, beating Wall Street heavyweights like Goldman Sachs Group Inc. and Morgan Stanley, after a tough year for large deals.",
-          "pubDate": "Sun, 27 Dec 2026 23:27:04 GMT"
-        },
-        {
-          "title": "Malaysia PM Anwar Faces Coalition Turmoil as Zahid Pushes for Early Elections",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-pm-anwar-faces-coalition-turmoil-as-zahid-pushes-for-early-elections",
-          "description": "Malaysia is heading into another week of political uncertainty as a breakdown in relations between Prime Minister Anwar Ibrahim and one-time ally Ahmad Zahid Hamidi strains the ruling coalition, with a push to bring forward national elections adding to the pressure.",
-          "pubDate": "Sun, 27 Dec 2026 23:00:00 GMT"
-        },
-        {
-          "title": "Bangladesh Calls in Army as Violence Flares, Hasina Vows Return",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-27/bangladesh-calls-in-army-as-violence-flares-hasina-vows-return",
-          "description": "Bangladesh ordered troops into the border district of Jashore amid mounting unrest as the party of ousted leader Sheikh Hasina said she will return from exile in India.",
-          "pubDate": "Sun, 27 Dec 2026 22:59:02 GMT"
-        },
-        {
-          "title": "12 Defining Market Trades of 2026: Iran War Bets, AI Riches, Polymarket Profit",
-          "link": "https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit",
-          "description": "The story of a tumultuous year in global markets, from record-breaking IPOs and the capitulation of longtime Treasury bulls to a soldier’s prediction-market windfall.",
-          "pubDate": "Sun, 27 Dec 2026 21:00:27 GMT"
-        },
-        {
-          "title": "Japan Life Insurers Revamp Products in Battle for Savings",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-27/japan-life-insurers-revamp-products-in-battle-for-savings",
-          "description": "Japan’s life insurers are revamping their product offerings as rising interest rates and the growing popularity of tax-free investment accounts intensify competition for household savings.",
-          "pubDate": "Sun, 27 Dec 2026 21:00:00 GMT"
-        },
-        {
-          "title": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-27/us-bond-market-focus-turns-to-fed-minutes-in-last-week-of-year",
-          "description": "The US Treasury market’s focus in the final days of the year will turn toward the minutes of the Federal Reserve’s latest policy meeting, as trading winds down in a holiday-shortened week.",
-          "pubDate": "Sun, 27 Dec 2026 20:00:00 GMT"
-        },
-        {
-          "title": "Christmas Sunday Special",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
-          "description": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “Embargo” Author & Journalist Philip Delves Broughton and Banana Ball Championship League Owner Jesse Cole. (Source: Bloomberg)",
-          "pubDate": "Sun, 27 Dec 2026 16:44:22 GMT"
-        },
-        {
-          "title": "ChatGPT’s Memory Feature Raises Privacy Concerns",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
-          "description": "Bloomberg’s Davey Alba joins Bloomberg This Weekend to discuss her reporting on how ChatGPT’s memory feature retains sensitive personal information, including details about users’ health and relationships, raising questions about privacy and data security. Speaking with hosts David Gura and Christina Ruffini, Alba examines users’ awareness of data collection and the potential implications for advertising, legal proceedings and unauthorized disclosure.\nOriginal filename: 20261227_142608_Bitcoin_R",
-          "pubDate": "Sun, 27 Dec 2026 14:52:45 GMT"
-        },
-        {
-          "title": "Food and Dining Trends to Watch in 2027",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-27/food-and-dining-trends-to-watch-in-2027-video",
-          "description": "Bloomberg Pursuits Food Editor Kate Krader joins Bloomberg This Weekend to discuss the food and dining trends expected to shape 2027, including growing demand for protein, fiber and wellness-focused products. Speaking with David Gura, Christina Ruffini and Lisa Mateo, Krader also explores the resurgence of upscale buffets in the GLP-1 era, how rising beef prices could boost chicken’s popularity and the growing appeal of experiential dining. (Source: Bloomberg)",
-          "pubDate": "Sun, 27 Dec 2026 13:59:22 GMT"
-        },
-        {
-          "title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
-          "description": "Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power failure disrupted essential services in freezing temperatures.",
-          "pubDate": "Sun, 27 Dec 2026 08:19:36 GMT"
+          "title": "Dollar Jumps, EM Assets Dip as Cuba Strike Boosts Haven Bets",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-28/dollar-extends-gain-as-us-strike-on-cuba-triggers-haven-demand",
+          "description": "The dollar rose against major currencies, holding on to gains from earlier in the day as a US airstrike against Cuba fueled demand for havens and sank riskier emerging-market assets.",
+          "pubDate": "Mon, 28 Dec 2026 08:29:24 GMT"
         }
       ]
     },
@@ -477,64 +489,64 @@
       "itemCount": 10,
       "items": [
         {
-          "title": "&#x2018;I&#x2019;m no Warren Buffett&#x2019;: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-          "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-          "description": "&#x201c;I have no other income beyond Social Security, which I started receiving at 62.&#x201d;",
-          "pubDate": "Mon, 28 Dec 2026 01:02:00 GMT"
+          "title": "We fear our 401(k) will run out &#x2014; so why do we treat our paychecks as infinite?",
+          "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+          "description": "&#x201c;It&#x2019;s far easier to live off a pile of money than to wonder if you will even earn that pile.&#x201d;",
+          "pubDate": "Tue, 29 Dec 2026 05:30:00 GMT"
         },
         {
           "title": "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
           "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
           "description": "The National Security Agency warned that AI&#x2019;s ability to improve itself could overwhelm current security defenses.",
-          "pubDate": "Mon, 28 Dec 2026 00:30:00 GMT"
+          "pubDate": "Tue, 29 Dec 2026 04:25:00 GMT"
         },
         {
-          "title": "&#x2018;I&#x2019;m tired of being gouged&#x2019;: Buying an SUV could break my &#x2018;rate lock&#x2019; and double my $1,700 car insurance. What can I do?",
-          "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-          "description": "&#x201c;We have been under a rate lock with a major car-insurance company for a couple of years.&#x201d;",
-          "pubDate": "Mon, 28 Dec 2026 00:15:00 GMT"
-        },
-        {
-          "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-          "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-          "description": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
-          "pubDate": "Sun, 27 Dec 2026 22:56:00 GMT"
-        },
-        {
-          "title": "&#x2018;The house feels hostile as we age&#x2019;: We spent $35,000 making our &#x2018;forever&#x2019; home safe for our retirement",
-          "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-          "description": "Our home of 30 years isn&#x2019;t meant for aging in place, but we can&#x2019;t afford to leave it.",
-          "pubDate": "Sun, 27 Dec 2026 21:54:00 GMT"
-        },
-        {
-          "title": "The stock market hasn&#x2019;t bottomed yet. Here&#x2019;s why I&#x2019;m buying anyway.",
-          "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-          "description": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
-          "pubDate": "Sun, 27 Dec 2026 18:29:00 GMT"
-        },
-        {
-          "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+          "title": "The year&#x2019;s most popular Moneyist letter came from a Walmart worker in his 70s",
           "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
           "description": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-          "pubDate": "Sun, 27 Dec 2026 17:00:00 GMT"
+          "pubDate": "Tue, 29 Dec 2026 01:30:00 GMT"
         },
         {
-          "title": "&#x2018;I work full time&#x2019;: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-          "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-          "description": "&#x201c;I have $164,000 in equity in my home and own a piece of land valued at $60,000.&#x201d;",
-          "pubDate": "Sun, 27 Dec 2026 16:45:00 GMT"
+          "title": "My brother took in our father &#x2014; now he&#x2019;s evicting my sisters from our family home. What can I do?",
+          "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+          "description": "&#x201c;He has given them until March 2027 to move out.&#x201d;",
+          "pubDate": "Tue, 29 Dec 2026 01:15:00 GMT"
         },
         {
-          "title": "&#x2018;We&#x2019;ll never run out of money&#x2019;: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
-          "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-          "description": "&#x201c;My career was in finance, so I am savvier than many about money.&#x201d;",
-          "pubDate": "Sun, 27 Dec 2026 16:25:00 GMT"
+          "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+          "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+          "description": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+          "pubDate": "Tue, 29 Dec 2026 00:50:00 GMT"
         },
         {
-          "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
-          "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
-          "description": "Investors are often guilty of the &#x2018;gambler&#x2019;s fallacy.&#x2019; But here&#x2019;s how the odds actually work.",
-          "pubDate": "Sun, 27 Dec 2026 15:25:00 GMT"
+          "title": "Trump calls the Fed America&#x2019;s biggest enemy. Here&#x2019;s why &#x2014; and why he can&#x2019;t stop rate hikes.",
+          "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+          "description": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president&#x2019;s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
+          "pubDate": "Mon, 28 Dec 2026 20:59:00 GMT"
+        },
+        {
+          "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+          "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+          "description": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets &#x2014; any disruption could cause a supply glut",
+          "pubDate": "Mon, 28 Dec 2026 20:55:00 GMT"
+        },
+        {
+          "title": "The &#x2018;Dogs of the Dow&#x2019; have lagged the S&amp;P 500 for years. This blue-chip strategy does better.",
+          "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+          "description": "When picking dividend stocks, look beyond simply the yield",
+          "pubDate": "Mon, 28 Dec 2026 19:31:00 GMT"
+        },
+        {
+          "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins &#x2014; what&#x2019;s next?",
+          "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+          "description": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+          "pubDate": "Mon, 28 Dec 2026 19:15:00 GMT"
+        },
+        {
+          "title": "It&#x2019;s not just chips &#x2014; how new controls on exports to China could hit the broader AI trade",
+          "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+          "description": "Optical stocks are falling and rare earth stocks are rallying as Trump&#x2019;s comments about the bill to restrict AI chip exports could spark retaliation from China.",
+          "pubDate": "Mon, 28 Dec 2026 18:13:00 GMT"
         }
       ]
     },
@@ -675,124 +687,124 @@
       "itemCount": 20,
       "items": [
         {
-          "title": "美国对古巴经济的接管行动已持续数月 竟成为古巴最大贸易伙伴",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqk6105107.shtml",
-          "description": "特朗普政府向古巴施加巨大压力，试图迫使古巴政府屈服。从一个重要角度来看，这场行动已经取得成效。 尽管美国官员公开呼吁古巴政权更迭，并威胁采取军事行动...",
-          "pubDate": "1798444062"
+          "title": "日本呼吁美国和古巴避免局势进一步升级",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfuvve9758013.shtml",
+          "description": "据日本外务省的一份声明，日本呼吁美国和古巴避免局势进一步升级，并表示通过外交努力迅速缓和紧张局势至关重要。 日本正关注事态发展并收集信息...",
+          "pubDate": "1798530917"
         },
         {
-          "title": "Anthropic CEO达里奥利用Claude辅助公司决策",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqf5188160.shtml",
-          "description": "Anthropic首席执行官达里奥·阿莫代伊表示，他会向Claude征求有关公司决策的建议。 阿莫代伊称，Claude通常会向他列出相关决策的利弊。",
-          "pubDate": "1798443275"
+          "title": "智界V9车主暖心搭救游客，传递“尔滨”温度",
+          "link": "https://finance.sina.com.cn/china/gncj/2026-12-29/doc-inkfuvvn1802830.shtml",
+          "description": "数九隆冬的哈尔滨，凛冽寒风裹挟着冰雪，对于习惯温润气候的南方游客而言，这里的低温远比想象中严苛，就连电子设备都难以抵御零下二十多度的严寒。",
+          "pubDate": "1798530298"
         },
         {
-          "title": "特朗普宣布已打击古巴 美官员称“规模有限”",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqi0241362.shtml",
-          "description": "美国官员表示，在特朗普政府酝酿数周的行动之后，美国于夜间对古巴发动空袭。 特朗普在 “真实社交” 平台发文称：“我们摧毁了哈瓦那港的军事设施和造船厂。",
-          "pubDate": "1798443129"
+          "title": "美元兑日元或再现V形反弹",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfuvvh5595664.shtml",
+          "description": " 美元兑日元看来有望创下本轮周期新高，其熟悉的V形反弹走势正在再次上演。这一走势始于2023年美元上涨，此后美元兑日元虽波动剧烈，但整体仍呈上行趋势。",
+          "pubDate": "1798530261"
         },
         {
-          "title": "外交部：美国出口管制法案损人害己、不得人心",
-          "link": "https://finance.sina.com.cn/china/2026-12-28/doc-inkfsnqk6088873.shtml",
-          "description": "12月28日，外交部发言人毛宁主持例行记者会。有记者就美国出口管制法案提问。 毛宁表示，中方已经多次就有关法案阐明了立场，我们也注意到各方都对这一法案表达了反对和关...",
-          "pubDate": "1798443060"
+          "title": "赵露思品牌爆款耳机被吐槽音质差、断线开裂，线上热销已超千万元",
+          "link": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuvve9745276.shtml",
+          "description": "12月初，演员赵露思创办的生活方式品牌ROSYDOEDIAN（RDD）推出“就缠在一起” 有线耳机盲盒，依托盲盒潮玩属性与品牌流量迅速走红。",
+          "pubDate": "1798529936"
         },
         {
-          "title": "外交部：中俄在包括能源在内的各个领域都保持着良好的合作",
-          "link": "https://finance.sina.com.cn/china/2026-12-28/doc-inkfsnqc4601570.shtml",
-          "description": " #外交部回应中俄天然气合作# 【外交部：中俄在包括能源在内的各个领域都保持着良好的合作】#外交部回应中俄能源合作# 12月28日，外交部发言人毛宁主持例行记者会。",
-          "pubDate": "1798442913"
+          "title": "光大期货1229热点追踪：美军打击古巴，沥青上涨逻辑站得住吗？",
+          "link": "https://finance.sina.com.cn/money/future/fmnews/2026-12-29/doc-inkfuvvh5586657.shtml",
+          "description": "周二沥青强势，主力2702合约早盘涨超1%。核心驱动集中在12月28日美军对古巴发动精确打击，考虑到古巴和委内瑞拉在地缘、能源、军事和地区秩序上高度绑定...",
+          "pubDate": "1798529649"
         },
         {
-          "title": "特朗普重申台湾是中国的一部分，外交部回应",
-          "link": "https://finance.sina.com.cn/china/2026-12-28/doc-inkfsnqk6082170.shtml",
-          "description": " #特朗普重申台湾是中国的一部分# 【特朗普重申台湾是中国的一部分，外交部回应】#外交部回应特朗普涉台湾表态# 12月28日，外交部发言人毛宁主持例行记者会。",
-          "pubDate": "1798442737"
+          "title": "报道：IHH旗下多家新加坡医院的网站因网络安全问题而限制访问",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfuvve9735784.shtml",
+          "description": " 私营医疗服务提供商IHH Healthcare在一次网络安全审查中，发现该集团旗下的一些网站遭到未经授权的访问，海峡时报援引该集团首席信息官Linus Tham的话报道。",
+          "pubDate": "1798529426"
         },
         {
-          "title": "这个“空头”指数，缘何成为华尔街的投资风向标",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqf5179857.shtml",
-          "description": "在美国股市，除了投资者熟悉的三大股指，还有一个经常与它们反向而行的指数。过去两年，在该指数单日上涨10%及以上的57个交易日中...",
-          "pubDate": "1798442730"
+          "title": "2026年全球市场疯狂交易：AI造富、石油暴利、韩股熔断及其他",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfuvvh5582535.shtml",
+          "description": "战争颠覆了全球贸易的经济逻辑。人工智能（AI）席卷资本市场。通胀卷土重来，推动借贷成本走高。 即使以近年来市场的狂热程度衡量...",
+          "pubDate": "1798529393"
         },
         {
-          "title": "全球超级富豪2027年如何投资，又在回避什么",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqk6080568.shtml",
-          "description": "全球最富有的投资者正步入2027年，希望在保持人工智能热潮敞口的同时，不让AI资产主导整个投资组合。 部分投资者正在对AI股票和由私募股权支持的软件公司降温...",
-          "pubDate": "1798442645"
+          "title": "芬兰批准8000万欧元反无人机雷达采购计划，加快防空体系现代化",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfuvve9732928.shtml",
+          "description": "12月29日，据报道，芬兰国防部已批准一项价值约8000万欧元（不含增值税）的反无人机雷达系统采购计划。芬兰国防部长安蒂·海凯宁已授权芬兰国防军推进此次采购...",
+          "pubDate": "1798529214"
         },
         {
-          "title": "特朗普称不会签署相关芯片法案，外交部回应",
-          "link": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfsnqc4596587.shtml",
-          "description": "12月28日，外交部发言人毛宁主持例行记者会。 路透社记者提问，美国总统特朗普表示他不会签署相关芯片法案，但会任由该法案继续走完立法程序并成为法律。",
-          "pubDate": "1798442505"
+          "title": "美国对古巴发动打击，外交部：美方应停止一切形式的胁迫施压",
+          "link": "https://finance.sina.com.cn/china/2026-12-29/doc-inkfurpn1333321.shtml",
+          "description": " #中方支持古巴捍卫国家主权和尊严# 【外交部：#美方应立即停止对古巴的军事行动# ，停止一切形式的胁迫施压】12月29日，外交部发言人毛宁主持例行记者会。",
+          "pubDate": "1798528997"
         },
         {
-          "title": "荷兰、欧盟等领导人反对美出口管制法案，外交部：美方做法损人害己，不得人心",
-          "link": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfsnqc4596521.shtml",
-          "description": "12月28日，外交部发言人毛宁主持例行记者会。 有记者提问，针对美国国会日前通过《2026年出口管制现代化法案》，荷兰、欧盟等领导人纷纷表示反对...",
-          "pubDate": "1798442505"
+          "title": "壳牌成为一系列气候诉讼测试案的主要目标",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfurph9859793.shtml",
+          "description": " 壳牌正成为一系列即将审理的气候诉讼测试案的主要行业目标。这些案件由环保活动人士提起，将运用气候科学挑战其商业模式，并要求其为极端天气承担责任。",
+          "pubDate": "1798528984"
         },
         {
-          "title": "金价剧烈波动冲击印度千亿美元黄金贷款市场",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqk6071515.shtml",
-          "description": " 金价今年大幅震荡，令印度规模达1000亿美元的黄金抵押贷款市场陷入混乱。随着金价暴跌，数百万借款人被要求追加保证金，也加剧了这个全球人口最多经济体中消费者的压力。",
-          "pubDate": "1798442078"
+          "title": "外交部：美方应当立即停止对古巴的军事行动",
+          "link": "https://finance.sina.com.cn/china/2026-12-29/doc-inkfurpk5704746.shtml",
+          "description": "12月29日，外交部发言人毛宁主持例行记者会。有记者问：北京时间28日下午，美国对古巴发动打击，目标是消除古巴的进攻性无人机和导弹项目...",
+          "pubDate": "1798528704"
         },
         {
-          "title": "特朗普：已指示美军对古巴发动精准打击 摧毁了位于哈瓦那港的军事设施和海军造船厂",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqf5171082.shtml",
-          "description": "28日，美国总统特朗普发布一篇题为“美国总统声明”的贴文，声明称，“应本人指示，美国军方与美国南方司令部已对古巴发动精准打击，旨在摧毁其进攻性无人机及导弹计划。",
-          "pubDate": "1798442078"
+          "title": "收评|国内期货主力合约跌多涨少，沪锡跌超5%",
+          "link": "https://finance.sina.com.cn/money/future/fmnews/2026-12-29/doc-inkfurpk5701291.shtml",
+          "description": "2026年12月29日，午盘收盘，国内期货主力合约跌多涨少，沪锡跌超5%，集运欧线跌近4%，红枣、多晶硅、苹果跌超3%，聚乙烯、铁矿石、焦煤跌超2%。",
+          "pubDate": "1798528641"
         },
         {
-          "title": "乌克兰称国产弹道导弹首次投入实战并取得突破",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqk6071005.shtml",
-          "description": " 乌克兰在一次针对俄罗斯工厂的袭击中使用了国产弹道导弹。此次行动正值乌克兰大力推进自主弹道导弹研发、努力缩小与俄罗斯军事实力差距之际。",
-          "pubDate": "1798442052"
+          "title": "达拉斯联储调查拉响通胀警报，债市定价再加息两次半，高盛只认1月一次：预计2027年底迎降息拐点",
+          "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-29/doc-inkfuvvh5584340.shtml",
+          "description": "达拉斯联储12月28日发布的调查显示，得州企业在过去12个月把售价上调3.5%，为三年来最快涨幅，高于9月调查的3.0%；同期工资上涨3.8%、投入成本上涨5%。",
+          "pubDate": "1798528524"
         },
         {
-          "title": "沙特港口在霍尔木兹海峡航运中断期间承接货物流量",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqi0211030.shtml",
-          "description": "2026 年，霍尔木兹海峡商业航运受阻，迫使国际航运公司寻找替代航线，沙特西部港口承接了大量改道货物。 据港口运营商沙特港务局（Mawani）称，航运中断期间...",
-          "pubDate": "1798441423"
+          "title": "冲突与干旱推高运价，油轮利润飙升",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfurpk5696907.shtml",
+          "description": "全球冲突导致运价飙升，大型上市油轮公司有望在 2026 年实现利润翻倍，船东由此获得历史性财富。 霍尔木兹海峡近乎关闭、红海和黑海航运遭袭...",
+          "pubDate": "1798528415"
         },
         {
-          "title": "特朗普今年在股市里赚的钱，不及他在自家品牌上亏损的零头",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqk6057967.shtml",
-          "description": " 在经历人工智能投资热潮、科技股估值回调以及加密货币熊市之后，2026年最具反差的投资案例之一，或许来自美国总统特朗普自己的资产组合。",
-          "pubDate": "1798441412"
+          "title": "韩国拟上调低档个税门槛并引入两年一调机制",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfurpn1321505.shtml",
+          "description": "韩国总统府12月29日公布个人所得税调整方案，拟时隔四年上调两档最低税率的应税所得上限，并提高工薪族餐费补贴免税额度，同时计划每两年挂钩通胀调整一次税档...",
+          "pubDate": "1798528335"
         },
         {
-          "title": "收评|国内期货主力合约跌多涨少，苹果跌超4%",
-          "link": "https://finance.sina.com.cn/money/future/fmnews/2026-12-28/doc-inkfsnqk6057105.shtml",
-          "description": "2026年12月28日，国内期货主力合约跌多涨少，苹果跌超4%，棉花、沪锡、豆一跌超3%，棉纱跌近3%，烧碱、瓦楞原纸、氢氧化锂跌超2%。",
-          "pubDate": "1798441373"
+          "title": "印度糖厂加速免税进口原糖以弥补国内减产缺口",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfurph9843342.shtml",
+          "description": "受国际糖价回落与国内甘蔗减产双重推动，全球最大食糖消费国印度正加快采购进口原糖，打破近十年来基本不从国际市场购糖供应国内的局面。",
+          "pubDate": "1798528073"
         },
         {
-          "title": "2026年国际财经热词盘点：P（doom）、庄家、蓝潮、超级厄尔尼诺……",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqi0205093.shtml",
-          "description": "2026年国际财经热词盘点如下： “P（doom）” 2026年，对人工智能的生存性担忧，从边缘小众的顾虑变成了头版新闻。而多年以来，在湾区的聚会、AI实验室的茶水间里...",
-          "pubDate": "1798441055"
+          "title": "2026年欧洲IPO逆势萎缩",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfurpq1893047.shtml",
+          "description": " 今年，欧洲首次公开募股（IPO）表现弱于其他所有主要地区，与全球新上市热潮形成反差，也令原本期待欧洲市场回暖的交易人士感到失望。",
+          "pubDate": "1798527845"
         },
         {
-          "title": "大摩：药明生物维持“增持”评级 目标价57港元",
-          "link": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-28/doc-inkfsnqc4573879.shtml",
-          "description": "摩根士丹利发布研报称，给予药明生物（02269）目标价57港元及“增持”评级。 药明生物与临床阶段生物科技公司Bicara Therapeutics签订商业供应协议...",
-          "pubDate": "1798441055"
+          "title": "“大空头”伯里：AI泡沫已破裂，资本支出一年内或见顶，等待时机做空英伟达",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfurpq1891314.shtml",
+          "description": "电影《大空头》原型人物迈克尔·伯里认为，人工智能泡沫已经破裂，针对该技术的支出即将迎来长期的下滑。 AI资本支出或在一年内见顶 在当地时间周一发表的一篇采访中...",
+          "pubDate": "1798527764"
         },
         {
-          "title": "“十五五”开局，厚植民生福祉｜回望2026",
-          "link": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfsnqk6051311.shtml",
-          "description": "界面新闻记者 | 张倩楠界面新闻编辑 | 刘海川 2026年是“十五五”开局之年，以“投资于人”为牵引的民生投入持续加力，全国一般公共预算安排教育、社会保障和就业、卫生健康...",
-          "pubDate": "1798440900"
+          "title": "特朗普押注打击古巴能迫使对手屈服 后续行动却疑云重重",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfurpk5681245.shtml",
+          "description": " 周日晚间，佛罗里达州海峡上空乌云密布，美军已悄然行动起来，将舰艇、侦察机和空中加油机调往加勒比海地区，获取最终的目标定位数据。",
+          "pubDate": "1798527522"
         },
         {
-          "title": "微软CEO质疑AI能否让人类生活得更好",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfsnqi0202903.shtml",
-          "description": "微软首席执行官萨提亚·纳德拉周日谈及，人们未来将如何评价当前的人工智能热潮。 他在社交平台上发文，质疑AI究竟能否让人类的生活变得更好。",
-          "pubDate": "1798440868"
+          "title": "渣打银行本月第二次发生系统故障，新加坡银行业网络安全压力加剧",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfurpk5680220.shtml",
+          "description": "12月29日，渣打银行宣布恢复新加坡的网上及手机银行服务，此前一天发生的技术故障导致部分客户无法登录相关平台。这是渣打银行本月第二次遭遇数字银行服务中断。",
+          "pubDate": "1798527441"
         }
       ]
     },
@@ -835,9 +847,129 @@
       "category": "商业",
       "region": "chinese",
       "url": "https://www.huxiu.com/rss/0.xml",
-      "itemCount": 0,
-      "items": [],
-      "error": "Failed to fetch"
+      "itemCount": 20,
+      "items": [
+        {
+          "title": "五大白衣骑士排名，京东救追觅之前，有人70亿封神，有人150亿血亏",
+          "link": "https://www.huxiu.com/article/4916303.html?f=rss",
+          "description": "盘点中国商业史上最经典的五次救援",
+          "pubDate": "Tue, 29 Dec 2026 15:42:21 +0800"
+        },
+        {
+          "title": "杜世超：从《后会友期》到“大肥鱼”，年轻人在哪寻找亲密关系？",
+          "link": "https://www.huxiu.com/article/4918040.html?f=rss",
+          "description": "",
+          "pubDate": "Tue, 29 Dec 2026 15:38:57 +0800"
+        },
+        {
+          "title": "独家｜“魅族小方块”难产的两年：曾对标蔚来NOMI，如今转向WorkBuddy",
+          "link": "https://www.huxiu.com/article/4918039.html?f=rss",
+          "description": "",
+          "pubDate": "Tue, 29 Dec 2026 15:38:50 +0800"
+        },
+        {
+          "title": "51 万粉丝的账号，法院为什么判给了公司",
+          "link": "https://www.huxiu.com/article/4918035.html?f=rss",
+          "description": "",
+          "pubDate": "Tue, 29 Dec 2026 15:25:37 +0800"
+        },
+        {
+          "title": "机器人出海的新关口：从装柜发船，到参数表和代码仓",
+          "link": "https://www.huxiu.com/article/4918032.html?f=rss",
+          "description": "",
+          "pubDate": "Tue, 29 Dec 2026 15:22:24 +0800"
+        },
+        {
+          "title": "智谱与MiniMax，谁先走出增收不赚钱？",
+          "link": "https://www.huxiu.com/article/4918030.html?f=rss",
+          "description": "",
+          "pubDate": "Tue, 29 Dec 2026 15:18:01 +0800"
+        },
+        {
+          "title": "巴拿马计划曝光，AI疯狂收割全球图书",
+          "link": "https://www.huxiu.com/article/4917451.html?f=rss",
+          "description": "这个被刻意掩盖的秘密还是被掀开了",
+          "pubDate": "Tue, 29 Dec 2026 15:10:20 +0800"
+        },
+        {
+          "title": "卫星互联网百亿投入，千帆竞发何以物有所值？",
+          "link": "https://www.huxiu.com/article/4918021.html?f=rss",
+          "description": "",
+          "pubDate": "Tue, 29 Dec 2026 14:58:56 +0800"
+        },
+        {
+          "title": "拓竹“小作文”，撼不动仲裁裁决",
+          "link": "https://www.huxiu.com/article/4918018.html?f=rss",
+          "description": "",
+          "pubDate": "Tue, 29 Dec 2026 14:47:40 +0800"
+        },
+        {
+          "title": "谁在抄底超市？超市这门老生意，又被互联网盯上了",
+          "link": "https://www.huxiu.com/article/4917640.html?f=rss",
+          "description": "互联网巨头扎堆进场超市老生意",
+          "pubDate": "Tue, 29 Dec 2026 14:32:28 +0800"
+        },
+        {
+          "title": "人形机器人量产前夜，关节模组正在迎来一场变化",
+          "link": "https://www.huxiu.com/article/4918011.html?f=rss",
+          "description": "",
+          "pubDate": "Tue, 29 Dec 2026 14:27:56 +0800"
+        },
+        {
+          "title": "火腿肠巨头下场抢炸货摊生意：明档现炸，一根超长里脊成头牌",
+          "link": "https://www.huxiu.com/article/4918008.html?f=rss",
+          "description": "",
+          "pubDate": "Tue, 29 Dec 2026 14:06:19 +0800"
+        },
+        {
+          "title": "四川军哥：骑摩托车闯非洲22年，资助近百名中非孩子读书",
+          "link": "https://www.huxiu.com/article/4918009.html?f=rss",
+          "description": "",
+          "pubDate": "Tue, 29 Dec 2026 14:04:20 +0800"
+        },
+        {
+          "title": "2027：AI十倍加速",
+          "link": "https://www.huxiu.com/article/4917983.html?f=rss",
+          "description": "技术能力如何重新分配劳动、资本和组织优势",
+          "pubDate": "Tue, 29 Dec 2026 13:59:24 +0800"
+        },
+        {
+          "title": "看DAO2027",
+          "link": "https://www.huxiu.com/article/4918000.html?f=rss",
+          "description": "",
+          "pubDate": "Tue, 29 Dec 2026 13:50:18 +0800"
+        },
+        {
+          "title": "一场所有人都认为自己赢了的选举",
+          "link": "https://www.huxiu.com/article/4917996.html?f=rss",
+          "description": "",
+          "pubDate": "Tue, 29 Dec 2026 13:41:45 +0800"
+        },
+        {
+          "title": "赶在1月3日前袭击古巴，特朗普想打出一场怎样的政治豪赌？",
+          "link": "https://www.huxiu.com/article/4917995.html?f=rss",
+          "description": "",
+          "pubDate": "Tue, 29 Dec 2026 13:39:47 +0800"
+        },
+        {
+          "title": "刚从古巴回来，我镜头里的港口被美国炸了",
+          "link": "https://www.huxiu.com/article/4917993.html?f=rss",
+          "description": "",
+          "pubDate": "Tue, 29 Dec 2026 13:38:51 +0800"
+        },
+        {
+          "title": "奔驰的第二次“国产”",
+          "link": "https://www.huxiu.com/article/4917992.html?f=rss",
+          "description": "",
+          "pubDate": "Tue, 29 Dec 2026 13:35:02 +0800"
+        },
+        {
+          "title": "机器人出口管制落地，真正考验的是合规能力",
+          "link": "https://www.huxiu.com/article/4917991.html?f=rss",
+          "description": "",
+          "pubDate": "Tue, 29 Dec 2026 13:25:32 +0800"
+        }
+      ]
     }
   ],
   "regions": {
