@@ -1,5 +1,5 @@
 {
-  "fetchTime": "2026-12-30T07:44:04.151763",
+  "fetchTime": "2026-12-31T07:46:49.891902",
   "sources": [
     {
       "name": "Reuters Business",
@@ -18,10 +18,40 @@
       "itemCount": 20,
       "items": [
         {
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+          "pubDate": "Thu, 31 Dec 2026 07:20:23 GMT"
+        },
+        {
+          "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+          "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+          "description": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+          "pubDate": "Wed, 30 Dec 2026 16:27:31 GMT"
+        },
+        {
+          "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+          "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+          "description": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+          "pubDate": "Thu, 31 Dec 2026 00:07:05 GMT"
+        },
+        {
+          "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+          "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+          "description": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+          "pubDate": "Thu, 31 Dec 2026 01:52:39 GMT"
+        },
+        {
+          "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+          "description": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+          "pubDate": "Wed, 30 Dec 2026 15:32:19 GMT"
+        },
+        {
           "title": "Google says cutting-edge AI code stolen in Christmas hack",
           "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
           "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-          "pubDate": "Wed, 30 Dec 2026 03:43:45 GMT"
+          "pubDate": "Wed, 30 Dec 2026 10:47:35 GMT"
         },
         {
           "title": "The end of the world? Why some experts are worried - and others aren't",
@@ -106,36 +136,6 @@
           "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
           "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
           "pubDate": "Thu, 24 Dec 2026 16:40:54 GMT"
-        },
-        {
-          "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-          "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-          "description": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-          "pubDate": "Thu, 24 Dec 2026 03:20:17 GMT"
-        },
-        {
-          "title": "US and China agree to extend trade truce by six months",
-          "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-          "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-          "pubDate": "Thu, 24 Dec 2026 14:25:11 GMT"
-        },
-        {
-          "title": "Pet owners given more information on vet costs as reforms kick in",
-          "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-          "description": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
-          "pubDate": "Wed, 23 Dec 2026 15:14:00 GMT"
-        },
-        {
-          "title": "China warns of global economic chaos over US chip law",
-          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-          "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-          "pubDate": "Fri, 25 Dec 2026 14:01:20 GMT"
-        },
-        {
-          "title": "Giant airship company goes into administration",
-          "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-          "description": "The company says it has been unable to secure the necessary funding to take it into production.",
-          "pubDate": "Thu, 24 Dec 2026 13:34:28 GMT"
         }
       ]
     },
@@ -147,46 +147,88 @@
       "itemCount": 20,
       "items": [
         {
-          "title": "Trump says patience with &apos;Cuban dictatorship is not unlimited&apos; as UN chief condemns American strikes",
-          "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-          "description": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
-          "pubDate": "Wed, 30 Dec 2026 06:07:04 GMT"
+          "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+          "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+          "description": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
+          "pubDate": "Thu, 31 Dec 2026 05:39:43 GMT"
         },
         {
-          "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-          "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-          "description": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
-          "pubDate": "Wed, 30 Dec 2026 04:37:33 GMT"
+          "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+          "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+          "description": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
+          "pubDate": "Thu, 31 Dec 2026 03:26:20 GMT"
         },
         {
-          "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
-          "link": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
-          "description": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
-          "pubDate": "Wed, 30 Dec 2026 06:44:35 GMT"
+          "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+          "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+          "description": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
+          "pubDate": "Thu, 31 Dec 2026 06:00:01 GMT"
         },
         {
-          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-          "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-          "description": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-          "pubDate": "Tue, 29 Dec 2026 21:08:46 GMT"
+          "title": "Google says the Gemini hack was material. It hasn’t said why",
+          "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+          "description": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+          "pubDate": "Wed, 30 Dec 2026 18:24:15 GMT"
         },
         {
-          "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-          "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-          "description": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-          "pubDate": "Wed, 30 Dec 2026 06:23:11 GMT"
+          "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+          "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+          "description": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+          "pubDate": "Wed, 30 Dec 2026 23:13:14 GMT"
+        },
+        {
+          "title": "Restaurant bankruptcies hit record high in 2026",
+          "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+          "description": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+          "pubDate": "Wed, 30 Dec 2026 17:39:28 GMT"
+        },
+        {
+          "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+          "link": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+          "description": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
+          "pubDate": "Thu, 31 Dec 2026 00:24:13 GMT"
+        },
+        {
+          "title": "China&apos;s factory activity contracts for a third straight month",
+          "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+          "description": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+          "pubDate": "Thu, 31 Dec 2026 02:42:53 GMT"
+        },
+        {
+          "title": "Trump&apos;s Cuba strikes raise stakes for Rubio in 2028",
+          "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+          "description": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+          "pubDate": "Wed, 30 Dec 2026 13:48:53 GMT"
+        },
+        {
+          "title": "Prediction market traders are split on rate outlook for 2027",
+          "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+          "description": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+          "pubDate": "Wed, 30 Dec 2026 19:47:49 GMT"
+        },
+        {
+          "title": "How Trump is wielding Venezuela&apos;s oil to push for regime change in Cuba",
+          "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+          "description": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.",
+          "pubDate": "Wed, 30 Dec 2026 16:35:48 GMT"
         },
         {
           "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
           "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
           "description": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-          "pubDate": "Wed, 30 Dec 2026 06:44:16 GMT"
+          "pubDate": "Wed, 30 Dec 2026 07:50:23 GMT"
         },
         {
-          "title": "From diamonds to wine, luxury investments are in a downturn — but &apos;emotional dividends&apos; are paying out",
-          "link": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
-          "description": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
-          "pubDate": "Wed, 30 Dec 2026 06:00:01 GMT"
+          "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+          "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+          "description": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+          "pubDate": "Wed, 30 Dec 2026 13:25:09 GMT"
+        },
+        {
+          "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+          "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+          "description": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+          "pubDate": "Wed, 30 Dec 2026 10:31:09 GMT"
         },
         {
           "title": "China&apos;s stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
@@ -195,76 +237,34 @@
           "pubDate": "Wed, 30 Dec 2026 04:51:27 GMT"
         },
         {
-          "title": "The housing market is still struggling, but prices keep rising. Here&apos;s why",
-          "link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-          "description": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
-          "pubDate": "Mon, 28 Dec 2026 19:56:55 GMT"
+          "title": "Trump says patience with &apos;Cuban dictatorship is not unlimited&apos; as UN chief condemns American strikes",
+          "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+          "description": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+          "pubDate": "Wed, 30 Dec 2026 16:39:00 GMT"
         },
         {
-          "title": "Here&apos;s when it may make sense to reduce your 401(k) contributions",
-          "link": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
-          "description": "While saving as much as you can for retirement is important, there are times when it might be wise to direct some of that money toward other financial goals.",
-          "pubDate": "Mon, 28 Dec 2026 15:15:10 GMT"
+          "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+          "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+          "description": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
+          "pubDate": "Wed, 30 Dec 2026 22:21:39 GMT"
         },
         {
-          "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-          "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-          "description": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
-          "pubDate": "Tue, 29 Dec 2026 21:53:43 GMT"
+          "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+          "link": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+          "description": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
+          "pubDate": "Wed, 30 Dec 2026 06:44:35 GMT"
         },
         {
-          "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
-          "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
-          "description": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
-          "pubDate": "Tue, 29 Dec 2026 14:03:05 GMT"
+          "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
+          "link": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
+          "description": "As college students vie for internships and entry-level jobs, they're increasingly willing to wait in long lines to speak with humans at in-person career fairs.",
+          "pubDate": "Wed, 30 Dec 2026 18:14:38 GMT"
         },
         {
-          "title": "Amazon shares are doing something unusual",
-          "link": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
-          "description": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
-          "pubDate": "Tue, 29 Dec 2026 16:55:33 GMT"
-        },
-        {
-          "title": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
-          "link": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html",
-          "description": "Grantor-retained annuity trusts let investors pass stock gains to heirs with little or no gift tax.",
-          "pubDate": "Tue, 29 Dec 2026 14:12:06 GMT"
-        },
-        {
-          "title": "The Saver’s Match starts in 2027. Here&apos;s who can get up to $1,000 for retirement",
-          "link": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
-          "description": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
-          "pubDate": "Tue, 29 Dec 2026 18:28:32 GMT"
-        },
-        {
-          "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
-          "link": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
-          "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-          "pubDate": "Tue, 29 Dec 2026 19:27:36 GMT"
-        },
-        {
-          "title": "Trump says U.S. has &apos;total control&apos; of Hormuz as Iran questions Washington&apos;s commitment to talks",
-          "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-          "description": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
-          "pubDate": "Tue, 29 Dec 2026 13:00:11 GMT"
-        },
-        {
-          "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
-          "link": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
-          "description": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
-          "pubDate": "Tue, 29 Dec 2026 14:51:07 GMT"
-        },
-        {
-          "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
-          "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-          "description": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-          "pubDate": "Tue, 29 Dec 2026 13:11:50 GMT"
-        },
-        {
-          "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
-          "link": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
-          "description": "CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now.",
-          "pubDate": "Tue, 29 Dec 2026 17:56:37 GMT"
+          "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+          "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+          "description": "Investors weighed the minutes from the Federal Reserve's December meeting.",
+          "pubDate": "Wed, 30 Dec 2026 21:17:47 GMT"
         }
       ]
     },
@@ -273,61 +273,67 @@
       "category": "Finance",
       "region": "international",
       "url": "https://www.ft.com/rss/home",
-      "itemCount": 9,
+      "itemCount": 10,
       "items": [
         {
-          "title": "Trump says US in ‘extremely good talks’ with Cuba",
-          "link": "https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1",
-          "description": "President gathers Latin American allies in a show of defiance against global criticism of air strikes",
-          "pubDate": "Wed, 30 Dec 2026 02:07:42 GMT"
+          "title": "US urges companies to accelerate efforts to upgrade encryption",
+          "link": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1",
+          "description": "Latest National Security Agency warning highlights rising concerns that AI will crack technology underpinning internet security",
+          "pubDate": "Wed, 30 Dec 2026 22:27:46 GMT"
         },
         {
-          "title": "What drives Cuba’s economy?",
-          "link": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1",
-          "description": "Washington pulls Havana more tightly into its own orbit while seeking to sever the island’s connections to other nations",
-          "pubDate": "Wed, 30 Dec 2026 05:00:24 GMT"
+          "title": "The Democrats’ class warriors coming for Washington",
+          "link": "https://www.ft.com/content/a7465965-48c5-4b97-9a77-049198f990a1?syn-25a6b1a6=1",
+          "description": "The party is striking a populist tone",
+          "pubDate": "Thu, 31 Dec 2026 05:00:19 GMT"
         },
         {
-          "title": "Rubio and the political perils of Trump’s Cuba offensive",
-          "link": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5?syn-25a6b1a6=1",
-          "description": "US secretary of state’s decades-long campaign against regime could complicate campaign for presidency in 2028",
-          "pubDate": "Wed, 30 Dec 2026 05:00:23 GMT"
+          "title": "Test your knowledge of this year’s biggest corporate stories",
+          "link": "https://www.ft.com/content/c9b89682-58d8-47b9-90e5-efe8c043aca5?syn-25a6b1a6=1",
+          "description": "It was a year for blockbuster IPOs, AI disruption and high energy prices. How much attention were you paying to some of the biggest corporate news stories?",
+          "pubDate": "Thu, 31 Dec 2026 05:00:28 GMT"
         },
         {
-          "title": "Data centres are the Mundaneums of the modern age",
-          "link": "https://www.ft.com/content/a0bc9bc9-ec34-49d8-b9fa-d1bcb8903b89",
-          "description": "Then as now, cataloguing the world’s knowledge requires consent from local communities",
-          "pubDate": "Wed, 30 Dec 2026 05:00:04 GMT"
+          "title": "Communist Cuba isolated as Latin allies turn rightwing",
+          "link": "https://www.ft.com/content/b5eccd91-de6c-4454-9084-1755a6db3487?syn-25a6b1a6=1",
+          "description": "Traditional supporters in the region have given the island little more than warm words and rhetoric",
+          "pubDate": "Thu, 31 Dec 2026 05:00:36 GMT"
         },
         {
-          "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
-          "link": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
-          "description": "Remarks by Luca de Meo could increase pressure on the company as it battles to win back wealthy shoppers",
-          "pubDate": "Tue, 29 Dec 2026 19:28:17 GMT"
+          "title": "Oil rises on fears of fresh Iran attack",
+          "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
+          "description": "Trump reported to be seriously weighing return to major military strikes",
+          "pubDate": "Thu, 31 Dec 2026 06:06:35 GMT"
         },
         {
-          "title": "Europe struggles to secure place at talks on Russia-Ukraine war",
-          "link": "https://www.ft.com/content/d119bced-b325-4cf8-be99-5f53151d0abd?syn-25a6b1a6=1",
-          "description": "EU member states balk at proposed Moscow venue and insist on choosing their own representatives",
-          "pubDate": "Wed, 30 Dec 2026 05:00:04 GMT"
+          "title": "Copper surges after Trump imposes new tariff",
+          "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+          "description": "15% levy on refined metal to take effect in January",
+          "pubDate": "Thu, 31 Dec 2026 06:15:06 GMT"
         },
         {
-          "title": "A7’s route to becoming the Kremlin’s favourite money launderer",
-          "link": "https://www.ft.com/content/70e3d1df-0d74-40a1-848f-1680c4747a46?syn-25a6b1a6=1",
-          "description": "Payments group plays a crucial part in funding Russia’s war in Ukraine and evading western sanctions",
-          "pubDate": "Wed, 30 Dec 2026 05:00:04 GMT"
+          "title": "Activist short sellers enjoy revival as AI trade unravels",
+          "link": "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1",
+          "description": "Biggest fall since 2022 in shares of companies targeted by campaigners",
+          "pubDate": "Thu, 31 Dec 2026 05:00:09 GMT"
         },
         {
-          "title": "Biggest hedge funds thrive in banner fundraising year for sector",
-          "link": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1",
-          "description": "Industry benefited from investor fatigue with the private equity sector after years of low distributions",
-          "pubDate": "Wed, 30 Dec 2026 05:00:13 GMT"
+          "title": "‘Beaten and exhausted’: hedge funds suffer in AI rout",
+          "link": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1",
+          "description": "Managers are on track for their worst year since 2022 tech stock sell-off",
+          "pubDate": "Thu, 31 Dec 2026 05:00:27 GMT"
         },
         {
-          "title": "How China’s illicit Nvidia chip trade intersects with its AI industry",
-          "link": "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31?syn-25a6b1a6=1",
-          "description": "Corporate ties reveal how companies selling smuggled Nvidia chips are building legitimate technology businesses",
-          "pubDate": "Wed, 30 Dec 2026 05:00:04 GMT"
+          "title": "Offshore wind developers threaten to cancel or delay European projects",
+          "link": "https://www.ft.com/content/59741e49-37ce-4e22-8287-28c6b276aa04?syn-25a6b1a6=1",
+          "description": "Companies including BP and TotalEnergies that previously won development rights are reviewing their projects after a surge in costs",
+          "pubDate": "Thu, 31 Dec 2026 05:00:19 GMT"
+        },
+        {
+          "title": "Law firm fired lawyer accused of targeting US diplomats for China",
+          "link": "https://www.ft.com/content/5b8c4e9c-73f3-4a28-a268-1627f53329ef?syn-25a6b1a6=1",
+          "description": "WilmerHale says it is co-operating with an official investigation",
+          "pubDate": "Wed, 30 Dec 2026 18:43:56 GMT"
         }
       ]
     },
@@ -339,124 +345,124 @@
       "itemCount": 20,
       "items": [
         {
-          "title": "South Africa Needs Another $715 Million for Student Funding",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-30/south-africa-needs-another-715-million-for-student-funding",
-          "description": "South Africa’s government needs to find 12.8 billion rand ($715 million) in its budget to finance the state student-funding program for 2027.",
-          "pubDate": "Wed, 30 Dec 2026 07:25:48 GMT"
+          "title": "Chinese Holdings of Overseas Debt Climb 7% to New All-Time High",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-holdings-of-overseas-debt-climb-7-to-new-all-time-high",
+          "description": "Chinese holdings of debt securities issued by overseas entities rose to another record high last quarter, signaling increased demand among local investors to diversify their assets.",
+          "pubDate": "Thu, 31 Dec 2026 07:23:51 GMT"
         },
         {
-          "title": "Cupid Stock Plunges 26% as India Derivatives Debut Spurs Bearish Bets",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-30/cupid-stock-plunges-26-as-india-derivatives-debut-spurs-bearish-bets",
-          "description": "Cupid Ltd., an Indian maker of condoms and other sexual wellness products, lost more than a quarter of its market value as the launch of derivatives gave traders a new way to bet against one of the world’s best-performing healthcare stocks.",
-          "pubDate": "Wed, 30 Dec 2026 07:19:51 GMT"
+          "title": "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+          "description": "Crude oil jumped and US stock-index futures slipped after reports that President Donald Trump is weighing renewed military strikes on Iran, raising geopolitical risks. Copper and other metals climbed after the US announced new import tariffs.",
+          "pubDate": "Wed, 30 Dec 2026 22:16:28 GMT"
         },
         {
-          "title": "Gold Climbs as Dollar Consolidates Ahead of Fed Meeting Minutes",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
-          "description": "Gold rose, clawing back some losses from the previous session, as investors took positions ahead of Federal Reserve meeting minutes due later on Wednesday.",
-          "pubDate": "Tue, 29 Dec 2026 23:32:32 GMT"
+          "title": "West African Stocks Seen Cooling in 2027 After 19-Year Record",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-31/west-african-stocks-seen-cooling-in-2027-after-19-year-record",
+          "description": "A rally in West African stocks that delivered the regional market’s best annual performance in almost two decades is set to stall in 2027 as financial conditions tighten, according to analysts.",
+          "pubDate": "Thu, 31 Dec 2026 07:00:00 GMT"
         },
         {
-          "title": "Stocks Edge Up as 2026 Nears End, Yen Advances: Markets Wrap",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
-          "description": "Stocks and US equity-index futures gained traction on the penultimate trading day of the year, as buyers returned despite uncertainty over potential curbs on AI heading into 2027. The yen strengthened.",
-          "pubDate": "Tue, 29 Dec 2026 22:20:55 GMT"
+          "title": "Yes Bank Shares Fall After SMFG’s $5.7 Billion Control Deal",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal",
+          "description": "Shares of Yes Bank Ltd. declined after Sumitomo Mitsui Financial Group Inc. agreed to acquire a controlling stake in a $5.7 billion deal, which marks a major expansion of the Japanese lender’s presence in India and the biggest foreign investment in the country’s financial sector.",
+          "pubDate": "Thu, 31 Dec 2026 05:03:29 GMT"
         },
         {
-          "title": "Samsung Shares Post Worst Quarter in 26 Years as AI Doubts Grow",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-30/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts",
-          "description": "Samsung Electronics Co. shares notched their worst quarter since 2000, as deteriorating sentiment on artificial intelligence clouds the outlook for memory-chip profits.",
-          "pubDate": "Wed, 30 Dec 2026 03:03:43 GMT"
+          "title": "Turbulent Year for European Stocks Hinged on Iran War and AI",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-31/turbulent-year-for-european-stocks-hinged-on-iran-war-and-ai",
+          "description": "War in the Middle East and artificial intelligence-related spending drove a 12% gain for Europe’s benchmark index in 2026.",
+          "pubDate": "Thu, 31 Dec 2026 06:00:00 GMT"
         },
         {
-          "title": "Top India State Refiners Shift All Dollar Buying to Open Market",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-30/top-india-state-refiners-shift-all-dollar-buying-to-open-market",
-          "description": "India’s two biggest state-run refiners — Indian Oil Corp. and Bharat Petroleum Corp. — are now sourcing all the dollars they need for crude purchases from the open market, according to people familiar with the matter.",
-          "pubDate": "Wed, 30 Dec 2026 06:28:58 GMT"
+          "title": "US to Impose 15% Tariff on Refined Copper Imports",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-video",
+          "description": "The Trump administration will impose a 15% tariff on imports of refined copper from Jan. 1. The tariff, which includes copper alloys, is set to rise to 30% a year later on Jan. 1, 2028, the White House said in a fact sheet. (Source: Bloomberg)",
+          "pubDate": "Thu, 31 Dec 2026 05:40:29 GMT"
         },
         {
-          "title": "Yen’s Sudden Spike Puts Traders on Alert for Intervention",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-30/yen-s-sudden-spike-puts-traders-on-alert-for-intervention",
-          "description": "The yen spiked, strengthening briefly as much as 0.4% against the dollar in thin year-end trading on Wednesday, fueling speculation that Japanese authorities had intervened to support the currency.",
-          "pubDate": "Wed, 30 Dec 2026 05:37:19 GMT"
+          "title": "India Stocks Head for First Annual Loss Since 2015 After Decade of Gains",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-31/india-stocks-head-for-first-annual-loss-since-2015-after-decade-of-gains",
+          "description": "Indian stocks are set to end a decade-long streak of annual gains, as a late-year recovery proves insufficient to negate the fallout from foreign capital flight, trade tensions and elevated oil prices.",
+          "pubDate": "Thu, 31 Dec 2026 05:30:56 GMT"
         },
         {
-          "title": "War, Extreme Weather Put Crops on Track for Best Year Since 2021",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-30/war-extreme-weather-put-crops-on-track-for-best-year-since-2021",
-          "description": "Crop prices are set to end 2026 with their biggest annual rally in five years as geopolitical tensions and extreme weather disrupted supplies, raising the risk of faster food inflation in the new year.",
-          "pubDate": "Wed, 30 Dec 2026 06:00:00 GMT"
+          "title": "Wheat Set for First Annual Gain Since 2022 on War Disruptions",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-31/wheat-set-for-first-annual-gain-since-2022-on-war-disruptions",
+          "description": "Wheat prices were on track for the first annual rise since 2022, as conflicts in Europe and the Middle East disrupted supplies of the staple grain to buyers worldwide.",
+          "pubDate": "Thu, 31 Dec 2026 05:06:41 GMT"
         },
         {
-          "title": "Chinese Chip Suppliers Pop More Than 100% in Hong Kong Debuts",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts",
-          "description": "Two Chinese chip suppliers capped Hong Kong’s biggest year for initial public offerings since 2010 with blockbuster trading debuts.",
-          "pubDate": "Wed, 30 Dec 2026 03:41:36 GMT"
+          "title": "China Extends Tariff Relief on Canada Under Deal With Carney",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-31/china-extends-tariff-relief-on-canada-under-deal-with-carney",
+          "description": "China extended tariff relief on some Canadian agricultural imports for another two years, following through on a November agreement aimed at promoting trade between the two nations.",
+          "pubDate": "Thu, 31 Dec 2026 04:52:25 GMT"
         },
         {
-          "title": "Latest Oil Market News and Analysis for Dec. 30",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30",
-          "description": "Oil fell as traders looked past a spate of ship attacks in the Middle East and a report showed a substantial rise in US stockpiles.",
-          "pubDate": "Tue, 29 Dec 2026 23:13:09 GMT"
+          "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
+          "description": "Gold was heading for its biggest annual loss since 2013, capping a tumultuous year in which the US-Iran war, the unraveling of artificial intelligence bets and a global shift toward tighter monetary policy fueled an extraordinary reversal for precious metals.",
+          "pubDate": "Thu, 31 Dec 2026 00:22:11 GMT"
         },
         {
-          "title": "China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits",
-          "description": "China plans to scale back the range of goods covered by its flagship consumer subsidy program, underscoring the limits of the stimulus effort as its impact on economic growth wanes.",
-          "pubDate": "Wed, 30 Dec 2026 05:12:39 GMT"
+          "title": "Oil Braces for 2027 Surplus as Year Ends on Fresh Iran Threats",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
+          "description": "Oil is closing out 2026 with a jolt, as prices were lifted on the last day of trading by a report the US may resume attacks on Iran, leaving the market to brace for a new year that promises both tumult and oversupply.",
+          "pubDate": "Wed, 30 Dec 2026 23:01:59 GMT"
         },
         {
-          "title": "Panama President Pushes Back on Trump's Canal Remark",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-30/panama-president-pushes-back-on-trump-s-canal-remark-video",
-          "description": "“The canal is Panamanian and will continue to be Panamanian.”\n\nPanama’s President José Raúl Mulino pushed back after Trump mused that the Latin American country had bought the Panama Canal for $1 and “made perhaps the greatest real estate deal in history.” (Source: Bloomberg)",
-          "pubDate": "Wed, 30 Dec 2026 05:08:10 GMT"
+          "title": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-31/copper-spikes-after-us-announces-tariffs-on-imports-of-the-metal",
+          "description": "Copper surged after the US announced it will impose a 15% tariff on imports of the refined metal from Jan. 1.",
+          "pubDate": "Thu, 31 Dec 2026 02:52:22 GMT"
         },
         {
-          "title": "Expiring IPO Lockups Trigger 40% Drops for Three HK Stocks",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-30/hong-kong-tech-stocks-tumble-as-year-old-ipo-lockups-expire",
-          "description": "A wave of lockup expirations triggered steep selloffs in three Hong Kong-listed technology stocks on Wednesday as early backers gained the right to cash out roughly a year after their initial public offerings.",
-          "pubDate": "Wed, 30 Dec 2026 03:31:19 GMT"
+          "title": "India Rupee Posts Longest Losing Streak in 25 Years on Dollar Demand",
+          "link": "https://www.bloomberg.com/news/newsletters/2026-12-31/india-rupee-posts-longest-losing-streak-in-25-years-on-dollar-demand",
+          "description": "Despite the recent slide, the rupee remains Asia’s best-performing currency this quarter.",
+          "pubDate": "Thu, 31 Dec 2026 02:33:37 GMT"
         },
         {
-          "title": "Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-30/aluminum-slumps-to-18-month-low-on-glut-forecast-and-ai-jitters",
-          "description": "Aluminum fell to an 18-month low as the supply outlook continued to improve, just as renewed doubts about the artificial intelligence buildout dampened demand for industrial metals.",
-          "pubDate": "Wed, 30 Dec 2026 04:32:09 GMT"
+          "title": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-lng-imports-set-for-eight-year-low-as-war-curbs-demand",
+          "description": "Chinese liquefied natural gas imports are poised to fall to the lowest in eight years, after elevated prices triggered by the US-Iran war curbed demand from one of the world’s biggest buyers.",
+          "pubDate": "Thu, 31 Dec 2026 02:12:25 GMT"
         },
         {
-          "title": "Trump Suggests Iran May Be Source of Cuba Weapons Tech",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-30/trump-suggests-iran-may-be-source-of-cuba-weapons-tech",
-          "description": "President Trump has suggested that Iran may have provided Cuba with new weapons technology. Trump made the comments at a gathering of representatives from the Shield of the Americas, a US-led alliance to bolster security cooperation. (Source: Bloomberg)",
-          "pubDate": "Wed, 30 Dec 2026 04:22:38 GMT"
+          "title": "Copper to Cap Turbulent Year With First Annual Drop Since 2022",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-31/copper-to-cap-turbulent-year-with-first-annual-drop-since-2022",
+          "description": "Copper is heading for its first annual decline since 2022, even as buyers scramble for supplies, capping a turbulent year in which trade barriers and wild swings in enthusiasm over artificial intelligence have upended the global market.",
+          "pubDate": "Thu, 31 Dec 2026 00:58:55 GMT"
         },
         {
-          "title": "Pharma Leads India’s 2026 Winners as IT Takes a Hit",
-          "link": "https://www.bloomberg.com/news/newsletters/2026-12-30/pharma-leads-india-s-2026-winners-as-it-takes-a-hit",
-          "description": "Reliance Industries is headed for its worst year since 2011, shedding more than 20%.",
-          "pubDate": "Wed, 30 Dec 2026 02:30:58 GMT"
+          "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+          "description": "The US Treasury market’s benchmark yield is set to end the year above 5% for the first time since 2001, capping a yearly increase driven by inflationary angst and higher interest rates.",
+          "pubDate": "Thu, 31 Dec 2026 00:23:28 GMT"
         },
         {
-          "title": "Dollar Caps Best Year Since 2024 as Investors Bet on More Gains",
+          "title": "Singapore Fines CIMB $1.7 Million for Anti-Laundering Lapses",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-fines-cimb-1-7-million-for-anti-laundering-lapses",
+          "description": "The Monetary Authority of Singapore has fined CIMB Bank Bhd’s Singapore branch S$2.2 million ($1.7 million) for breaching “anti-money laundering and countering the financing of terrorism” rules.",
+          "pubDate": "Thu, 31 Dec 2026 00:01:17 GMT"
+        },
+        {
+          "title": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags",
+          "description": "Chinese stocks are ending the year on a dour note, as early optimism fueled by AI-driven gains gave way to pressure from a sluggish economy, geopolitical concerns, and stiff competition from other Asian markets.",
+          "pubDate": "Thu, 31 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "title": "Optimizing Women's Portfolios for \"Wealth Care\": Masters in Business with Sylvia Kwan",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-30/masters-in-business-with-sylvia-kwan-video",
+          "description": "Barry speaks with Sylvia Kwan, CEO of Ellevest. They discuss her early career as a quant, the downsides of a mathematically-optimized portfolio,  the great wealth transfer, and how women approach investing differently than men.  (Source: Bloomberg)",
+          "pubDate": "Wed, 30 Dec 2026 22:01:05 GMT"
+        },
+        {
+          "title": "Dollar Caps Best Year Since 2024 as Investors See More Gains",
           "link": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains",
-          "description": "The dollar is wrapping up its best year since 2024 and investors are positioned for more gains ahead on expectations of a hawkish Federal Reserve and strong economic growth.",
+          "description": "The dollar is wrapping up its best year since 2024 and investors are positioned for more strength ahead on expectations of a hawkish Federal Reserve and solid economic growth.",
           "pubDate": "Tue, 29 Dec 2026 23:57:14 GMT"
-        },
-        {
-          "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff: Markets Wrap",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
-          "description": "Stocks dropped on concern about a more aggressive US approach to reining in artificial intelligence model developers amid cybersecurity risks. Bond yields rose.",
-          "pubDate": "Mon, 28 Dec 2026 22:17:00 GMT"
-        },
-        {
-          "title": "Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-29/tech-lifts-emerging-market-stocks-as-dollar-haven-bid-fades",
-          "description": "Emerging-market stocks bounced back from Monday’s losses, led by technology shares, as concerns over the US strike on Cuba and chip-export controls eased.",
-          "pubDate": "Tue, 29 Dec 2026 10:31:20 GMT"
-        },
-        {
-          "title": "Stocks Close Lower on Cuba, Tech as S&P 500 Forms Death Cross",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
-          "description": "US stocks ended the trading session lower on Tuesday, dragged down by investor anxieties over the impact of US military strikes on Cuba and the risk of potential Chinese retaliation over a US law that restricts its purchases of high-powered AI chips.",
-          "pubDate": "Tue, 29 Dec 2026 13:41:04 GMT"
         }
       ]
     },
@@ -477,64 +483,64 @@
       "itemCount": 10,
       "items": [
         {
+          "title": "Is the stock market open on New Year&#x2019;s Eve and New Year&#x2019;s Day?",
+          "link": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
+          "description": "Wall Street enjoys another three-day holiday weekend this year as New Year&#x2019;s Day falls on a Friday.",
+          "pubDate": "Thu, 31 Dec 2026 05:01:00 GMT"
+        },
+        {
           "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
           "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
           "description": "&#x201c;Both of my brothers have struggled with mental illness throughout their lives.&#x201d;",
-          "pubDate": "Wed, 30 Dec 2026 01:45:00 GMT"
+          "pubDate": "Thu, 31 Dec 2026 02:15:00 GMT"
         },
         {
-          "title": "Dow and S&amp;P 500 see their first &#x2018;death crosses&#x2019; since April 2025",
-          "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-          "description": "The &#x2018;death cross&#x2019; is more often than not a lagging indicator. But it is still worth watching, analysts say.",
-          "pubDate": "Wed, 30 Dec 2026 01:33:00 GMT"
-        },
-        {
-          "title": "My brother kindly took in our father &#x2014; but now he&#x2019;s evicting my sisters from our family home. What can I do?",
+          "title": "My brother took in our father &#x2014; but now he&#x2019;s evicting my two sisters from our family home. What can I do?",
           "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
           "description": "&#x201c;He has given them until March 2027 to move out.&#x201d;",
-          "pubDate": "Wed, 30 Dec 2026 00:00:00 GMT"
+          "pubDate": "Thu, 31 Dec 2026 02:00:00 GMT"
         },
         {
-          "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-          "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-          "description": "&#x201c;It&#x2019;s far easier to live off a pile of money than to wonder if you will even earn that pile.&#x201d;",
-          "pubDate": "Tue, 29 Dec 2026 23:45:00 GMT"
+          "title": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
+          "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+          "description": "&#x201c;I don&#x2019;t like the idea of him being retired while I&#x2019;m still working.&#x201d;",
+          "pubDate": "Thu, 31 Dec 2026 01:45:00 GMT"
         },
         {
-          "title": "AI&#x2019;s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-          "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
-          "description": "Some experts see the coming hearings as just &#x2018;political theater,&#x2019; while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
-          "pubDate": "Tue, 29 Dec 2026 23:11:00 GMT"
+          "title": "Kering CEO&#x2019;s remarks about &#x2018;crazy&#x2019; consumers show the luxury industry is losing its way",
+          "link": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+          "description": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn&#x2019;t care so much about its wealthiest customers.",
+          "pubDate": "Thu, 31 Dec 2026 00:22:00 GMT"
         },
         {
-          "title": "Gifting $19,000 tax-free sounds simple &#x2014; until family expectations and strings attached get in the way",
-          "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-          "description": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
-          "pubDate": "Tue, 29 Dec 2026 19:33:00 GMT"
+          "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the &#x2018;tip of the iceberg&#x2019;",
+          "link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+          "description": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
+          "pubDate": "Wed, 30 Dec 2026 22:42:00 GMT"
         },
         {
-          "title": "Net-zero economy? GDP could show no growth at the end of 2026 &#x2014; but don&#x2019;t be fooled.",
-          "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
-          "description": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
-          "pubDate": "Tue, 29 Dec 2026 18:43:00 GMT"
+          "title": "Stocks got cheaper in 2026 without falling. But don&#x2019;t get too excited yet.",
+          "link": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+          "description": "Surprisingly, the stock market became more overvalued this year despite posting a decent gain",
+          "pubDate": "Wed, 30 Dec 2026 20:21:00 GMT"
         },
         {
-          "title": "What if there&#x2019;s no &#x2018;Santa Claus rally&#x2019; again this year? Why investors shouldn&#x2019;t panic about 2027.",
-          "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
-          "description": "Stock-market declines between Christmas and New Year&#x2019;s aren&#x2019;t the kiss of death",
-          "pubDate": "Tue, 29 Dec 2026 18:05:00 GMT"
+          "title": "&#x2018;I have no financial safety net&#x2019;: I&#x2019;m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
+          "link": "https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories",
+          "description": "&#x201c;Sometimes I wonder whether wealthier Americans should trade places with people like me.&#x201d;",
+          "pubDate": "Wed, 30 Dec 2026 20:15:00 GMT"
         },
         {
-          "title": "Want to work less but not ready to retire? Here&#x2019;s how to make the shift.",
-          "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
-          "description": "Author of &#x201c;The Shift Playbook&#x201d; and others who have made the switch share their advice on this big move.",
-          "pubDate": "Tue, 29 Dec 2026 17:52:00 GMT"
+          "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+          "link": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
+          "description": "Annualized revenue run-rate for Palantir&#x2019;s Mavin AI battlefield-management system has crossed $1 billion, and will likely reach $2 billion next year, says William Blair&#x2019;s Louie DiPalma.",
+          "pubDate": "Wed, 30 Dec 2026 20:11:00 GMT"
         },
         {
-          "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
-          "link": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
-          "description": "Aptiv&#x2019;s stock selloff this year just got it booted from the S&amp;P 500 &#x2014; it is going all the way down to the S&amp;P SmallCap 600.",
-          "pubDate": "Tue, 29 Dec 2026 17:26:00 GMT"
+          "title": "&#x2018;I work full time&#x2019;: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+          "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+          "description": "&#x201c;I have $164,000 in equity in my home and own a piece of land valued at $60,000.&#x201d;",
+          "pubDate": "Wed, 30 Dec 2026 20:00:00 GMT"
         }
       ]
     },
@@ -675,124 +681,124 @@
       "itemCount": 20,
       "items": [
         {
-          "title": "利洁时将支付4.25亿美元和解美赞臣相关15000起索赔",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwyuk0832343.shtml",
-          "description": "利洁时（Reckitt）周三表示，将支付最高4.25亿美元，以和解在美国针对其婴幼儿配方奶粉业务部门——美赞臣（Mead Johnson）——提出的超过15000项索赔。",
-          "pubDate": "1798616453"
+          "title": "欧洲海上风电产业再陷困境，超半数已授标产能面临取消风险",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzizk0912194.shtml",
+          "description": "高利率、原材料成本上涨以及电力需求不及预期，正在动摇欧洲海上风电项目的经济可行性。据报道，包括英国石油（BP）和法国道达尔能源（TotalEnergies）在内的能源巨头...",
+          "pubDate": "1798703101"
         },
         {
-          "title": "高盛：AI 安全支出年增速或达 50%，网络安全成为企业刚性成本",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwyun1412592.shtml",
-          "description": "高盛销售与交易部门最新评估认为，全球网络安全支出正从可推迟的 IT 升级，转变为难以延期的刚性投资。该行预计，全球网络安全市场规模将从 2026 年的 3080 亿美元增长至...",
-          "pubDate": "1798616425"
+          "title": "国防部：爱好和平的国家要用坚决有力的行动遏阻日本“新型军国主义”妄动",
+          "link": "https://finance.sina.com.cn/china/2026-12-31/doc-inkfzize4704560.shtml",
+          "description": "12月31日下午，国防部举行例行记者会，国防部新闻发言人张晓刚大校发布消息。记者：日本高市早苗内阁18日正式通过新版“安保三文件”...",
+          "pubDate": "1798702702"
         },
         {
-          "title": "Niles清仓英伟达后再发声：“我对它不感兴趣”",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwyuk0829572.shtml",
-          "description": "最近清仓英伟达的Niles Investment Management 创始人Dan Niles表示，他看好微处理器和存储芯片领域；与此同时，英伟达正面临市场份额流失以及行业向“芯片租赁”模式转变的...",
-          "pubDate": "1798616265"
+          "title": "AI投资狂潮之下，最克制的苹果成了最大赢家",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfziza8845667.shtml",
+          "description": "2026年，当美国科技巨头争相投入数千亿美元建设人工智能基础设施时，一度因AI布局滞后而备受华尔街质疑的苹果，却以相对克制的资本支出策略...",
+          "pubDate": "1798702430"
         },
         {
-          "title": "印度能源巨头入局委内瑞拉，特朗普的百年石油布局正在扩大",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwyue9354677.shtml",
-          "description": "随着美国推动委内瑞拉石油产业重建，印度能源巨头也开始加码对这个全球石油储量最丰富国家的投资。对于高度依赖进口原油的印度而言...",
-          "pubDate": "1798616151"
+          "title": "微软AI负责人展望2027年：超级智能加速到来，人类或面临重大AI失控事件",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzize4688967.shtml",
+          "description": "微软人工智能业务首席执行官穆斯塔法·苏莱曼（Mustafa Suleyman）近日发布了对2027年人工智能行业的15项预测。他认为，到2027年底...",
+          "pubDate": "1798702235"
         },
         {
-          "title": "波士顿动力拟增资1万亿韩元，为2028年人形机器人量产铺路",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwyuk0825021.shtml",
-          "description": " 现代汽车集团旗下机器人公司波士顿动力（Boston Dynamics）拟最早于2027年初实施规模约1万亿韩元的增资，为人形机器人Atlas在2028年实现量产筹集研发及生产设施建设资金。",
-          "pubDate": "1798615970"
+          "title": "特朗普签署法案禁止预测市场提供战争、暗杀等投注产品",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfziza8841172.shtml",
+          "description": "美国总统唐纳德・特朗普已签署《死亡赌注法案》（Death Bets Act），正式成为法律。这意味着预测市场不得再提供与战争、其他军事行动、恐怖主义...",
+          "pubDate": "1798702204"
         },
         {
-          "title": "ST航图股价连续5日低于1元，前期立案索赔持续征集",
-          "link": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-30/doc-inkfwyuk0830410.shtml",
-          "description": "2026年12月30日，ST航图（688066）公告称，12月28日、29日两个交易日公司股票收盘价涨幅偏离值累计超过30%。 截至12月29日，该股收盘报0.80元，对应总市值2.49亿元...",
-          "pubDate": "1798615910"
+          "title": "外交部：愿同包括俄罗斯在内的各国开展航天合作",
+          "link": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzize4687653.shtml",
+          "description": "转自：证券时报人民财讯12月31日电，12月31日，外交部发言人毛宁主持例行记者会。有记者问，俄罗斯和中国最近在航天领域开展了积极合作，请问从国家和民间外交的角度来看...",
+          "pubDate": "1798702020"
         },
         {
-          "title": "双杰电气延迟披露引索赔，投资者索赔持续征集",
-          "link": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-30/doc-inkfwyuh5202314.shtml",
-          "description": "双杰电气被国家电网暂停中标资格一事，公司3月已知悉，7月才公告。四年预计减收超12亿元，股价应声跌停。刘佳律师认为或涉嫌信披违规，受损股民可依法索赔。",
-          "pubDate": "1798615908"
+          "title": "外交部：人工智能发展得越快，越需要解决好如何发展、如何治理的问题",
+          "link": "https://finance.sina.com.cn/china/2026-12-31/doc-inkfzizk0886019.shtml",
+          "description": "12月31日，外交部发言人毛宁主持例行记者会。 有记者提问，临近年底许多国内外辞典期刊和机构评审的年度词汇都与AI有关，聚焦AI发展的机遇风险以及AI时代的人的主体性...",
+          "pubDate": "1798701654"
         },
         {
-          "title": "*ST益通被立案，投资者索赔启动",
-          "link": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-30/doc-inkfwyuk0828025.shtml",
-          "description": "12月29日，*ST益通（300430）披露公告：公司近日收到证监会《立案告知书》（证监立案字0142026061号），因涉嫌信息披露违法违规被立案调查。",
-          "pubDate": "1798615906"
+          "title": "ST兴化披露内控整改进展，股民索赔持续征集",
+          "link": "https://finance.sina.com.cn/stock/observe/2026-12-31/doc-inkfzize4694328.shtml",
+          "description": "2026年12月31日，ST兴化（002109）发布进展公告称，因2025年度内控被华兴会计师事务所出具否定意见，公司股票自2026年5月6日开市起被实施其他风险警示...",
+          "pubDate": "1798701627"
         },
         {
-          "title": "ST人福申请撤销风险警示，百亿占资索赔仍可登记",
-          "link": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-30/doc-inkfwyun1408190.shtml",
-          "description": "12月30日，ST人福（600079）披露公告：公司触及的其他风险警示情形已消除，董事会审议通过并向上海证券交易所申请撤销对公司股票实施的其他风险警示...",
-          "pubDate": "1798615905"
+          "title": "利欧股份索赔递交立案，符合要求还可加入",
+          "link": "https://finance.sina.com.cn/stock/observe/2026-12-31/doc-inkfzizh0319988.shtml",
+          "description": "近日，上海沪紫律师事务所刘鹏律师团队近日递交了一部分案件至法院立案，符合要求还可加入。（刘鹏律师专栏） 回溯该案，2026年1月31日...",
+          "pubDate": "1798701625"
         },
         {
-          "title": "ST航图股价连续5日低于1元，仍处监管立案索赔启动",
-          "link": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-30/doc-inkfwyue9353949.shtml",
-          "description": "12月30日，ST航图（688066）披露公告：12月28日、29日公司股票收盘价涨幅偏离值累计超过30%；截至12月29日，收盘价0.80元，总市值2.49亿元...",
-          "pubDate": "1798615903"
+          "title": "*ST益通已被立案，股民索赔持续征集",
+          "link": "https://finance.sina.com.cn/stock/observe/2026-12-31/doc-inkfzizk0900256.shtml",
+          "description": "*ST益通因涉嫌信息披露违法违规被证监会立案，叠加2025年年报“无法表示意见”与内控“否定意见”，公司同时面临财务类退市与重大违法强制退市双重风险。",
+          "pubDate": "1798701623"
         },
         {
-          "title": "ST人福申请摘帽，曾被处罚索赔持续征集",
-          "link": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-30/doc-inkfwyue9353568.shtml",
-          "description": "2026年12月30日，ST人福（600079）公告称，公司触及的其他风险警示情形已消除，董事会审议通过并向上海证券交易所申请撤销其他风险警示；上交所将在收到申请后15个交易日内...",
-          "pubDate": "1798615901"
+          "title": "利欧股份索赔递交立案，业绩预告修正引发索赔",
+          "link": "https://finance.sina.com.cn/stock/observe/2026-12-31/doc-inkfzizk0899862.shtml",
+          "description": " 近日，上海家语理律师事务所刘佳律师团队递交了20位投资者索赔案件至法院立案，目前符合要求的还可加入。（刘佳律师专栏）",
+          "pubDate": "1798701622"
         },
         {
-          "title": "双杰电气索赔递交立案，符合要求还可加入",
-          "link": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-30/doc-inkfwyue9351807.shtml",
-          "description": "双杰电气于2026年3月1日即已知悉子公司被国家电网暂停中标三年的重大事项，却拖延至7月13日晚间才对外公告。次日股价跌停，区间跌幅近18%。",
-          "pubDate": "1798615899"
+          "title": "立案后拟改聘审计机构，*ST益通索赔持续推进",
+          "link": "https://finance.sina.com.cn/stock/observe/2026-12-31/doc-inkfziza8845515.shtml",
+          "description": "12月26日，*ST益通（300430）披露公告：公司董事会审议通过拟聘任北京炎黄会计师事务所（特殊普通合伙）为2026年度审计机构，原聘信永中和会计师事务所已服务一年...",
+          "pubDate": "1798701620"
         },
         {
-          "title": "*ST益通被立案，涉信披违规",
-          "link": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-30/doc-inkfwyuk0824675.shtml",
-          "description": "12月29日晚间，*ST益通（300430）公告收到证监会《立案告知书》，因涉嫌信息披露违法违规，证监会决定对公司立案。 不过这并不意外，因为早在今年4月30日年报披露的时候...",
-          "pubDate": "1798615898"
+          "title": "ST百傲股东千万股司法拍卖过户，股民索赔持续推进",
+          "link": "https://finance.sina.com.cn/stock/observe/2026-12-31/doc-inkfzizk0898983.shtml",
+          "description": " 2026年12月30日，ST百傲（603360）公告称，5%以上股东光曜致新所持的10，000，000股无限售流通股因司法拍卖已于12月28日过户。",
+          "pubDate": "1798701619"
         },
         {
-          "title": "中东咽喉封锁引爆全球油轮运价，前20大航运巨头9个月狂赚270亿美元",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwyun1402839.shtml",
-          "description": "2026年，全球能源海运市场经历了现代航运史上最剧烈的一次运力重构与价格狂飙。受中东战事引发的霍尔木兹海峡（Strait of Hormuz）长期封锁以及红海...",
-          "pubDate": "1798615779"
+          "title": "内控否定被ST后再遭立案，ST兴化索赔持续征集",
+          "link": "https://finance.sina.com.cn/stock/observe/2026-12-31/doc-inkfzize4691907.shtml",
+          "description": "12月31日，ST兴化（002109）披露进展公告：公司2025年度内部控制被华兴会计师事务所出具否定意见，股票自5月6日起被实施其他风险警示；若2026年度内控审计再被出具无法表示...",
+          "pubDate": "1798701617"
         },
         {
-          "title": "特朗普支持的加拿大矿企寻求重启古巴业务",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwyuh5195024.shtml",
-          "description": "谢里特国际临时首席执行官表示，该集团正寻求“尽快”获得美国财政部的批准。 加拿大矿业公司谢里特国际（Sherritt International）正寻求美国批准其重启在古巴的业务...",
-          "pubDate": "1798615685"
+          "title": "大股东1000万股拍卖过户，ST百傲索赔持续推进",
+          "link": "https://finance.sina.com.cn/stock/observe/2026-12-31/doc-inkfzize4691515.shtml",
+          "description": " 12月30日，ST百傲（603360）披露公告：持股5%以上股东光曜致新被司法拍卖的10，000，000股无限售流通股于12月28日完成过户登记。",
+          "pubDate": "1798701615"
         },
         {
-          "title": "多家国际机构上调全年中国经济增速预期 外交部回应",
-          "link": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwyuk0822162.shtml",
-          "description": "人民财讯12月30日电，12月30日，外交部发言人毛宁主持例行记者会。有记者问：临近年终，世界银行、经合组织等多家国际机构上调全年中国经济增速预期。",
-          "pubDate": "1798615680"
+          "title": "特朗普签署法案禁止中国汽车进入美国市场，中方：强烈不满，坚决反对",
+          "link": "https://finance.sina.com.cn/china/2026-12-31/doc-inkfzizh0302132.shtml",
+          "description": "#中方回应特朗普签署中国汽车禁令# 【特朗普签署法案禁止中国汽车进入美国市场，中方：强烈不满，坚决反对】#特朗普禁止中国汽车进入美国市场# 12月31日...",
+          "pubDate": "1798701467"
         },
         {
-          "title": "俄罗斯12月服务业PMI降至47.6，新订单创四年来最大降幅",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwyue9345015.shtml",
-          "description": " 标普全球12月30日公布的数据显示，俄罗斯12月服务业采购经理人指数（PMI）由11月的49.2降至47.6，连续两个月低于50荣枯线，服务业活动创下2025年9月以来最大降幅。",
-          "pubDate": "1798615517"
+          "title": "外交部回应特朗普签署法案禁止中国汽车进入美国市场：强烈不满 坚决反对",
+          "link": "https://finance.sina.com.cn/china/2026-12-31/doc-inkfzizk0889900.shtml",
+          "description": "12月31日，外交部发言人毛宁主持例行记者会。有记者就特朗普签署《联网汽车安全法案》提问。 毛宁表示，美方违背市场经济规律，泛化国家安全概念，将经贸问题政治化...",
+          "pubDate": "1798701251"
         },
         {
-          "title": "印度两大国有炼油商恢复市场购汇，央行逐步退出美元供应支持",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwyuh5188548.shtml",
-          "description": "随着印度卢比近期企稳，印度央行正在逐步撤回此前为国有炼油企业提供的紧急美元供应支持。据外媒援引知情人士消息，印度石油公司（IOC）和巴拉特石油公司（BPCL）已停止使...",
-          "pubDate": "1798615302"
+          "title": "德意志银行预测明年市场两大主题：黄金和电力基础设施",
+          "link": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzize4674403.shtml",
+          "description": "来源：财联社 财联社12月31日讯（编辑 马兰）德意志银行在其最新年度展望报告中提出了明年的两大主线：黄金和电力基础设施。该机构认为，到明年年底...",
+          "pubDate": "1798701240"
         },
         {
-          "title": "Meta斥资10亿美元大规模搜罗全球图书的内幕",
-          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwyuk0814461.shtml",
-          "description": " 近期披露的法庭文件揭示了Meta大规模获取盗版图书的行为，以及该公司为追赶人工智能领域的竞争对手而转向扫描实体书籍的过程。",
-          "pubDate": "1798615291"
+          "title": "荷兰ASN Bank暂停为新客户开立账户 因出于对网络犯罪风险的考虑",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzizk0878867.shtml",
+          "description": "荷兰银行ASN Bank周四发布公告称，由于存在网络犯罪风险，该银行已暂停为新客户开设活期或储蓄账户。 目前新客户也无法购买保险产品。",
+          "pubDate": "1798701234"
         },
         {
-          "title": "郑商所：暂停强麦、粳稻期货新合约挂牌",
-          "link": "https://finance.sina.com.cn/money/future/fmnews/2026-12-30/doc-inkfwyuk0813642.shtml",
-          "description": "郑商所：经研究决定，自即日起，暂停强麦、粳稻期货新合约挂牌，当日闭市后已挂牌的强麦、粳稻期货合约暂停交易，仓单、交割等业务暂停...",
-          "pubDate": "1798615230"
+          "title": "一家不靠AI概念的公司，摘下美股大盘股年度桂冠",
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfzizh0297718.shtml",
+          "description": "2026年，人工智能投资热潮贯穿美股市场，芯片、算力、数据中心及软件公司一度轮番领涨。然而，临近年末，一家曾因新冠疫情而声名鹊起...",
+          "pubDate": "1798701204"
         }
       ]
     },
@@ -835,9 +841,129 @@
       "category": "商业",
       "region": "chinese",
       "url": "https://www.huxiu.com/rss/0.xml",
-      "itemCount": 0,
-      "items": [],
-      "error": "Failed to fetch"
+      "itemCount": 20,
+      "items": [
+        {
+          "title": "融资超5亿的肿瘤检测企业破产",
+          "link": "https://www.huxiu.com/article/4918810.html?f=rss",
+          "description": "",
+          "pubDate": "Thu, 31 Dec 2026 15:36:29 +0800"
+        },
+        {
+          "title": "人形粗吸管",
+          "link": "https://www.huxiu.com/article/4918796.html?f=rss",
+          "description": "我们对一个事物的享受似乎越来越少，追逐它的渴望却越来越强烈？",
+          "pubDate": "Thu, 31 Dec 2026 15:33:48 +0800"
+        },
+        {
+          "title": "马化腾创办腾讯28年，又要重新创业了？",
+          "link": "https://www.huxiu.com/article/4918807.html?f=rss",
+          "description": "",
+          "pubDate": "Thu, 31 Dec 2026 15:20:06 +0800"
+        },
+        {
+          "title": "小红书投的咖啡，卖了",
+          "link": "https://www.huxiu.com/article/4918806.html?f=rss",
+          "description": "",
+          "pubDate": "Thu, 31 Dec 2026 15:14:40 +0800"
+        },
+        {
+          "title": "2026地产老板的科技赌局：杨国强错过500亿，孙宏斌押注AI，张玉良困于“保壳”",
+          "link": "https://www.huxiu.com/article/4918805.html?f=rss",
+          "description": "",
+          "pubDate": "Thu, 31 Dec 2026 15:13:04 +0800"
+        },
+        {
+          "title": "美国《出口管制现代化法案》，一炮四响：中日欧和白宫一起反对",
+          "link": "https://www.huxiu.com/article/4918804.html?f=rss",
+          "description": "",
+          "pubDate": "Thu, 31 Dec 2026 15:06:37 +0800"
+        },
+        {
+          "title": "“全球资产定价之锚”，年末料定格“5时代”",
+          "link": "https://www.huxiu.com/article/4918802.html?f=rss",
+          "description": "",
+          "pubDate": "Thu, 31 Dec 2026 15:00:16 +0800"
+        },
+        {
+          "title": "“发起一次攻击，成本比一杯咖啡还便宜”，AI攻击潮来了",
+          "link": "https://www.huxiu.com/article/4918799.html?f=rss",
+          "description": "",
+          "pubDate": "Thu, 31 Dec 2026 14:54:35 +0800"
+        },
+        {
+          "title": "举报谭秦东的女校友，可能另有其人",
+          "link": "https://www.huxiu.com/article/4918793.html?f=rss",
+          "description": "",
+          "pubDate": "Thu, 31 Dec 2026 14:48:00 +0800"
+        },
+        {
+          "title": "闭源模型想把人类决胜机制也做成闭源的",
+          "link": "https://www.huxiu.com/article/4918790.html?f=rss",
+          "description": "",
+          "pubDate": "Thu, 31 Dec 2026 14:44:38 +0800"
+        },
+        {
+          "title": "券商迈入“两融困局”，谁更受困其中？",
+          "link": "https://www.huxiu.com/article/4918789.html?f=rss",
+          "description": "",
+          "pubDate": "Thu, 31 Dec 2026 14:38:30 +0800"
+        },
+        {
+          "title": "今年买车厘子为什么像开盲盒？",
+          "link": "https://www.huxiu.com/article/4918786.html?f=rss",
+          "description": "",
+          "pubDate": "Thu, 31 Dec 2026 14:36:44 +0800"
+        },
+        {
+          "title": "从地铁广告到企业工位，AI办公的钱被谁赚了？",
+          "link": "https://www.huxiu.com/article/4918100.html?f=rss",
+          "description": "AI办公怎么赚钱？",
+          "pubDate": "Thu, 31 Dec 2026 14:32:56 +0800"
+        },
+        {
+          "title": "冷酷世界，有情有义",
+          "link": "https://www.huxiu.com/article/4918784.html?f=rss",
+          "description": "",
+          "pubDate": "Thu, 31 Dec 2026 14:26:54 +0800"
+        },
+        {
+          "title": "回望2026，我们眼中的AI这一年",
+          "link": "https://www.huxiu.com/article/4918781.html?f=rss",
+          "description": "",
+          "pubDate": "Thu, 31 Dec 2026 14:23:24 +0800"
+        },
+        {
+          "title": "上下文是不是护城河，创业公司还有没有机会？一场Personal Agent 闭门会的八个争议",
+          "link": "https://www.huxiu.com/article/4918760.html?f=rss",
+          "description": "",
+          "pubDate": "Thu, 31 Dec 2026 14:20:54 +0800"
+        },
+        {
+          "title": "具身智能产业吹牛的人有点多？英伟达机器人研究员，回顾2026年1162篇论文之后",
+          "link": "https://www.huxiu.com/article/4918771.html?f=rss",
+          "description": "",
+          "pubDate": "Thu, 31 Dec 2026 14:20:38 +0800"
+        },
+        {
+          "title": "董一洲等为精神分裂症开发mRNA候选药物，一针改善小鼠异常行为",
+          "link": "https://www.huxiu.com/article/4918775.html?f=rss",
+          "description": "",
+          "pubDate": "Thu, 31 Dec 2026 14:10:36 +0800"
+        },
+        {
+          "title": "国内最大宠物医疗集团48岁副总裁去世，高瓴、腾讯曾投资但盈利承压",
+          "link": "https://www.huxiu.com/article/4918769.html?f=rss",
+          "description": "",
+          "pubDate": "Thu, 31 Dec 2026 13:53:15 +0800"
+        },
+        {
+          "title": "AI资本开支狂飙，会重演19世纪铁路泡沫吗？",
+          "link": "https://www.huxiu.com/article/4918766.html?f=rss",
+          "description": "",
+          "pubDate": "Thu, 31 Dec 2026 13:40:49 +0800"
+        }
+      ]
     }
   ],
   "regions": {
